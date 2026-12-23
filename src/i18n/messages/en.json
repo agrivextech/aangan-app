@@ -231,7 +231,9 @@
     "printerAddress": "Enter the printer's IP and port.",
     "moreThanOwed": "That's more than they owe.",
     "positive": "Enter more than zero.",
-    "creditReason": "Say why, in at least 3 characters."
+    "creditReason": "Say why, in at least 3 characters.",
+    "moreThanRefundable": "That's more than is left to give back.",
+    "voucherCode": "Enter the voucher code."
   },
   "auth": {
     "roles": {
@@ -260,7 +262,9 @@
       "stock": "Stock",
       "bookings": "Bookings",
       "today": "Today",
-      "more": "More"
+      "more": "More",
+      "reports": "Reports",
+      "bills": "Sales bills"
     },
     "officeTitle": "Your work is in the back office",
     "officeHint": "Accounts, reports and staff records are kept there. Open it on a computer to do your work.",
@@ -1776,5 +1780,345 @@
     },
     "addMore": "Add more",
     "course": "When to cook it"
+  },
+  "reports": {
+    "range": {
+      "label": "Dates",
+      "today": "Today",
+      "yesterday": "Yesterday",
+      "week": "Last 7 days",
+      "month": "This month",
+      "lastMonth": "Last month",
+      "custom": "Chosen dates",
+      "from": "From",
+      "to": "To",
+      "until": "to",
+      "days30": "Last 30 days"
+    },
+    "againstBefore": "Against the same number of days before",
+    "nothing": "Nothing in these dates",
+    "nothingAbout": "Pick a wider range, or check back once bills are rung up.",
+    "sales": {
+      "stats": {
+        "net": "Net sales",
+        "before": "{amount} the period before",
+        "bills": "Bills",
+        "average": "Average bill {amount}",
+        "discounts": "Discounts given",
+        "returns": "{count, plural, =0 {No returns} one {# return, {amount}} other {# returns, {amount}}}",
+        "vat": "VAT collected",
+        "service": "Service charge {amount}"
+      },
+      "trend": {
+        "byDay": "Sales by day",
+        "byDayAbout": "Net sales on each business day, after discounts and with VAT.",
+        "byHour": "Sales by hour",
+        "byHourAbout": "When the bills were printed, in Kathmandu time.",
+        "detail": "{amount} from {count, plural, one {# bill} other {# bills}}",
+        "hour": "{hour}:00",
+        "noSales": "No sales yet"
+      },
+      "payments": {
+        "title": "Payments",
+        "about": "Money taken by method, less refunds.",
+        "method": "Method",
+        "count": "Payments",
+        "tips": "Tips",
+        "refunds": "Refunds",
+        "net": "Net",
+        "times": "{count, plural, one {# payment} other {# payments}}"
+      },
+      "categories": {
+        "title": "Categories",
+        "about": "Item sales after discounts, before charges and VAT.",
+        "category": "Category",
+        "sold": "Sold",
+        "share": "Share",
+        "amount": "Sales"
+      },
+      "discounts": {
+        "title": "Discounts",
+        "about": "What was taken off bills, and who gave it.",
+        "reason": "Reason",
+        "givenBy": "Given by",
+        "count": "Times",
+        "amount": "Amount",
+        "noReason": "No reason given",
+        "source": {
+          "MANUAL": "Given at the till",
+          "PROMOTION": "Promotion",
+          "COUPON": "Coupon",
+          "LOYALTY": "Loyalty points"
+        }
+      },
+      "partners": {
+        "title": "Delivery apps",
+        "about": "Sales through each app and the commission it keeps.",
+        "partner": "App",
+        "bills": "Bills",
+        "net": "Sales",
+        "commission": "Commission"
+      }
+    },
+    "items": {
+      "title": "Dishes sold",
+      "about": "Best sellers first. Sales are after discounts, before charges and VAT.",
+      "search": "Search dish or category",
+      "dish": "Dish",
+      "category": "Category",
+      "noCategory": "No category",
+      "sold": "Sold",
+      "free": "Free",
+      "discount": "Discount",
+      "share": "Share of sales",
+      "amount": "Sales",
+      "soldCount": "{count} sold"
+    },
+    "staff": {
+      "title": "Staff",
+      "about": "Bills each person printed, tables they served, tips they earned, and what they took off or voided.",
+      "person": "Name",
+      "bills": "Bills printed",
+      "served": "Orders served",
+      "guests": "Guests",
+      "discounts": "Discounts",
+      "voids": "Items voided",
+      "tips": "Tips"
+    },
+    "profit": {
+      "uncosted": "{amount} of these sales are dishes without a recipe, so their food cost isn't counted and profit reads high. Add recipes from each dish's page.",
+      "stats": {
+        "netSales": "Net sales",
+        "foodCost": "Food cost",
+        "high": "High",
+        "foodCostAbout": "{amount} of stock used",
+        "grossProfit": "Gross profit",
+        "netProfit": "Net profit",
+        "margin": "{margin} of sales",
+        "loss": "Loss"
+      },
+      "statement": {
+        "title": "Profit and loss",
+        "about": "Before VAT. Stock is costed at its average buying price.",
+        "lines": {
+          "foodSales": "Food and drink sales",
+          "serviceCharge": "Service charge",
+          "deliveryCharge": "Delivery charges",
+          "returns": "Credit notes",
+          "netSales": "Net sales",
+          "stockUsed": "Stock used by sales",
+          "grossProfit": "Gross profit",
+          "waste": "Waste",
+          "countLoss": "Stock count differences",
+          "partnerCommission": "Delivery app commission",
+          "expense": "Expense",
+          "netProfit": "Net profit"
+        }
+      },
+      "dishes": {
+        "title": "Dish margins",
+        "about": "Each dish's recipe priced at today's stock costs, against what it sold for.",
+        "dish": "Dish",
+        "sold": "Sold",
+        "sales": "Sales",
+        "cost": "Recipe cost",
+        "profit": "Profit",
+        "foodCost": "Food cost",
+        "noRecipe": "No recipe"
+      }
+    },
+    "title": "Reports",
+    "pickDates": "Choose dates",
+    "apply": "Show",
+    "tabsLabel": "Report",
+    "tabs": {
+      "sales": "Sales",
+      "dishes": "Dishes",
+      "money": "Money",
+      "staff": "Staff",
+      "profit": "Profit"
+    }
+  },
+  "sales": {
+    "status": {
+      "cancelled": "Cancelled",
+      "PAID": "Paid",
+      "PARTIAL": "Part paid",
+      "UNPAID": "Unpaid"
+    },
+    "place": {
+      "tables": "Table {tables}",
+      "DINE_IN": "Dine-in",
+      "TAKEAWAY": "Takeaway",
+      "DELIVERY": "Delivery"
+    },
+    "stats": {
+      "sales": "Billed",
+      "bills": "{count, plural, one {# bill} other {# bills}}",
+      "vat": "VAT charged",
+      "vatDetail": "On bills still standing",
+      "unpaid": "Still owed",
+      "owing": "{count, plural, one {# bill} other {# bills}}",
+      "unpaidDetail": "Credit sales and part payments",
+      "credited": "Credited back",
+      "cancelled": "{count, plural, =0 {No bills cancelled} one {# bill cancelled} other {# bills cancelled}}"
+    },
+    "list": {
+      "search": "Bill number, buyer or PAN",
+      "state": "State",
+      "allStates": "Any state",
+      "number": "Bill",
+      "order": "Order",
+      "orderNumber": "Order {number}",
+      "buyer": "Buyer",
+      "walkIn": "Walk-in",
+      "cashier": "Cashier",
+      "status": "State",
+      "total": "Total",
+      "creditedPart": "{amount} credited",
+      "noMatchTitle": "No bills match",
+      "emptyTitle": "No bills on these days",
+      "emptyDescription": "Bills appear here as soon as the till prints them.",
+      "more": "Show more",
+      "dates": "Dates"
+    },
+    "bill": {
+      "back": "Sales bills",
+      "title": "Bill {number}",
+      "line": "{when}, {place}, order {order}, by {cashier}. Fiscal year {year}.",
+      "print": "Print",
+      "reprint": "Print copy",
+      "printed": "Sent to the bill printer",
+      "credit": "Credit note",
+      "linesTitle": "On the bill",
+      "item": "Item",
+      "quantity": "Qty",
+      "rate": "Rate",
+      "discount": "Discount",
+      "amount": "Amount",
+      "complimentary": "On the house",
+      "exempt": "VAT exempt",
+      "totals": {
+        "subtotal": "Subtotal",
+        "discountTotal": "Discount",
+        "serviceCharge": "Service charge",
+        "taxableAmount": "Taxable amount",
+        "exemptAmount": "Exempt amount",
+        "vatAmount": "VAT 13%",
+        "deliveryCharge": "Delivery",
+        "roundingAdjustment": "Rounding",
+        "total": "Total"
+      },
+      "noLines": "Nothing on this bill."
+    },
+    "buyer": {
+      "title": "Buyer",
+      "name": "Name",
+      "walkIn": "Walk-in guest",
+      "pan": "PAN",
+      "phone": "Phone",
+      "address": "Address"
+    },
+    "payments": {
+      "title": "Payments",
+      "paid": "{paid} of {total} paid",
+      "none": "Nothing paid yet."
+    },
+    "credits": {
+      "title": "Credit notes",
+      "cancelsBill": "Cancels the bill",
+      "refundLine": "Given back by {method}, {when}",
+      "toRefund": "{amount} still to give back",
+      "refund": "Refund",
+      "print": "Print",
+      "printed": "Credit note sent to the printer"
+    },
+    "credit": {
+      "title": "Credit note on bill {number}",
+      "description": "A bill can't be changed once printed. A credit note takes part or all of it back and goes in the sales return register.",
+      "scope": "What to take back",
+      "whole": "Whole bill",
+      "lines": "Some items",
+      "wholeNote": "The bill is cancelled. If the order is still open, the till can bill it again.",
+      "item": "Item",
+      "billed": "Billed",
+      "quantity": "Take back",
+      "quantityOf": "How many {name} to take back",
+      "reason": "Reason",
+      "reasonHint": "It prints on the credit note, like Wrong buyer PAN.",
+      "submit": "Raise credit note",
+      "done": "Credit note {number} raised"
+    },
+    "refund": {
+      "title": "Refund on {number}",
+      "description": "Up to {amount} can go back to the guest.",
+      "amount": "Amount",
+      "method": "Give it back by",
+      "pickMethod": "Pick a method",
+      "reference": "Reference",
+      "voucherCode": "Gift voucher code",
+      "submit": "Record refund",
+      "done": "Refund of {amount} recorded",
+      "hint": {
+        "cash": "Taken from your till drawer if you have one open, otherwise recorded outside the drawers.",
+        "credit": "Lowers what the customer owes, or adds to their balance.",
+        "voucher": "The amount is loaded back onto this voucher.",
+        "other": "Put the transaction ID in the reference."
+      }
+    },
+    "title": "Sales bills",
+    "methods": {
+      "CASH": "Cash",
+      "CARD": "Card",
+      "BANK": "Bank transfer",
+      "FONEPAY": "Fonepay",
+      "ESEWA": "eSewa",
+      "KHALTI": "Khalti",
+      "CUSTOMER_CREDIT": "Customer credit",
+      "GIFT_VOUCHER": "Gift voucher",
+      "OTHER": "Other",
+      "DEPOSIT": "Booking deposit"
+    }
+  },
+  "today": {
+    "title": "Dashboard",
+    "seeReport": "See report",
+    "today": {
+      "sales": "Sales today",
+      "lastWeek": "{amount} last {day}",
+      "bills": "Bills today",
+      "average": "Average bill {amount}",
+      "open": "Open orders",
+      "toApprove": "{count} to approve",
+      "onFloor": "{amount} on the floor",
+      "oldest": "Open longest",
+      "none": "None open",
+      "noneAbout": "Every order is settled",
+      "order": "Order {number}"
+    },
+    "attention": {
+      "title": "Needs you",
+      "about": "Things to sort out today.",
+      "clear": "Nothing needs you right now.",
+      "approve": "{count, plural, one {# guest order to approve} other {# guest orders to approve}}",
+      "out": "{count, plural, one {# item out of stock} other {# items out of stock}}",
+      "low": "{count, plural, one {# item below its reorder level} other {# items below their reorder level}}",
+      "unpaid": "{count, plural, one {# supplier bill not paid} other {# supplier bills not paid}}",
+      "unhappy": "{count, plural, one {# unhappy guest to follow up} other {# unhappy guests to follow up}}"
+    },
+    "hourly": {
+      "title": "Today by hour",
+      "about": "Net sales as the bills were printed."
+    },
+    "daily": {
+      "title": "Last {days} days",
+      "about": "Net sales on each business day."
+    },
+    "top": {
+      "title": "Best sellers",
+      "about": "The last 7 days, by sales.",
+      "none": "Nothing sold this week yet.",
+      "sold": "{count} sold"
+    }
   }
 }
