@@ -1,10 +1,8 @@
-import { Search, X } from 'lucide-react-native';
 import { useState } from 'react';
-import { Pressable } from 'react-native';
 import { useTranslations } from 'use-intl';
 import { ChipGroup } from '@/components/ui/chip-group';
 import { EmptyState } from '@/components/ui/empty-state';
-import { Input } from '@/components/ui/input';
+import { SearchBox } from '@/components/ui/search-box';
 import { Stack } from '@/components/ui/stack';
 import { TileGrid } from '@/components/ui/tile-grid';
 import { toast } from '@/components/ui/toast-store';
@@ -19,7 +17,6 @@ import {
 } from '@/features/menu';
 import { useLocalName } from '@/i18n/use-local-name';
 import { space } from '@/theme/tokens';
-import { useColors } from '@/theme/use-colors';
 import { ItemTile } from './item-tile';
 import { ScanButton } from './scan-button';
 
@@ -119,8 +116,6 @@ interface MenuSearchProps {
 
 function MenuSearch({ value, onChange, items, onPick }: MenuSearchProps) {
   const t = useTranslations('order.menu');
-  const ta = useTranslations('app');
-  const colors = useColors();
   const localName = useLocalName();
   const pickCode = (code: string) => {
     const item = findByCode(items, code);
@@ -130,23 +125,12 @@ function MenuSearch({ value, onChange, items, onPick }: MenuSearchProps) {
   };
   return (
     <Stack style={{ paddingHorizontal: space(4) }}>
-      <Input
-        accessibilityLabel={t('search')}
+      <SearchBox
+        label={t('search')}
         value={value}
-        onChangeText={onChange}
+        onChange={onChange}
         placeholder={t('searchPlaceholder')}
-        autoCorrect={false}
-        returnKeyType="search"
-        before={<Search size={18} color={colors.inkFaint} />}
-        after={
-          value ? (
-            <Pressable accessibilityLabel={ta('clear')} hitSlop={12} onPress={() => onChange('')}>
-              <X size={18} color={colors.inkMuted} />
-            </Pressable>
-          ) : (
-            <ScanButton onCode={pickCode} />
-          )
-        }
+        action={<ScanButton onCode={pickCode} />}
       />
     </Stack>
   );

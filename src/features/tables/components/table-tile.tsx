@@ -6,8 +6,7 @@ import { useTranslations } from 'use-intl';
 import { Amount } from '@/components/ui/amount';
 import { Row, Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
-import { newTableOrderPath, orderPath, type Order } from '@/features/orders';
-import { useMinutesSince } from '@/hooks/use-minutes-since';
+import { newTableOrderPath, orderPath, type Order, useOpenTime } from '@/features/orders';
 import { radius, space } from '@/theme/tokens';
 import { useColors } from '@/theme/use-colors';
 import type { Table } from '../types';
@@ -94,10 +93,9 @@ function TileStatus({ table, order, extra }: TileStatusProps) {
   );
 }
 
-/** Minutes since the order opened, ticking once a minute. */
+/** Ticks once a minute. */
 function OpenFor({ since }: { since: string }) {
-  const t = useTranslations('tables');
-  return t('openFor', { minutes: useMinutesSince(since) });
+  return useOpenTime(since).label;
 }
 
 const styles = StyleSheet.create({

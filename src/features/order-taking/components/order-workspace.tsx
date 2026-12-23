@@ -10,10 +10,9 @@ import {
   type PosItem,
   type PosMenu,
 } from '@/features/menu';
-import { HOME_PATHS, type Order } from '@/features/orders';
+import { HOME_PATHS, type Order, useOpenTime } from '@/features/orders';
 import { useTableLabel } from '@/features/tables';
 import { useBackHandler } from '@/hooks/use-back-handler';
-import { useMinutesSince } from '@/hooks/use-minutes-since';
 import { useColors } from '@/theme/use-colors';
 import { useOrderTicket, type OrderTicket } from '../api/use-order-ticket';
 import { buildLine } from '../lib/build-line';
@@ -82,11 +81,11 @@ function OrderFrame({ ticket, target, action, children }: OrderFrameProps) {
   const t = useTranslations('order.bar');
   const { order, type } = ticket;
   const tables = useTableLabel(order?.tableIds ?? ('tableId' in target ? [target.tableId] : []));
-  const minutes = useMinutesSince(order?.openedAt ?? new Date());
+  const openFor = useOpenTime(order?.openedAt ?? new Date()).label;
   return (
     <Screen
       title={type === 'DINE_IN' ? tables || t('table') : t(`kind.${type}`)}
-      detail={order ? t('orderAge', { number: order.number, minutes }) : t('newOrder')}
+      detail={order ? t('orderAge', { number: order.number, age: openFor }) : t('newOrder')}
       backTo={HOME_PATHS[type]}
       actions={
         <>

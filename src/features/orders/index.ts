@@ -41,3 +41,6 @@ export {
 } from './cart/cart-lines';
 export type { DeliveryDetails, DeliveryStatus, Order, OrderLine, OrderType } from './types';
 export { localOrders } from './lib/local-orders';
+export { useOpenTime } from './hooks/use-open-time';
+export { OrderBoard } from './components/order-board';
+export { OpenTime, PaymentBadge } from './components/order-facts';
