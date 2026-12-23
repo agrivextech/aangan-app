@@ -3,6 +3,7 @@ import { publicApi } from '@/lib/api/client';
 import { unwrap } from '@/lib/api/unwrap';
 import { endSession, readRefreshToken, saveSession } from '@/lib/auth/session';
 import { markSignedIn } from '@/lib/auth/session-state';
+import { forgetPhone } from '@/features/notifications';
 import { emptyOutbox } from '@/lib/offline/outbox';
 import type { ForgotValues, SignInValues } from '../schemas/sign-in.schema';
 
@@ -24,6 +25,7 @@ export function useSignOut() {
   const queryClient = useQueryClient();
   return useMutation({
     mutationFn: async () => {
+      await forgetPhone().catch(() => undefined);
       const refreshToken = await readRefreshToken();
       if (refreshToken) await publicApi.POST('/v1/auth/logout', { body: { refreshToken } });
     },

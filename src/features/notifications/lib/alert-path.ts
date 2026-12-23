@@ -1,0 +1,12 @@
+const PATHS: Record<string, string> = {
+  'table.call': '/tables',
+  'order.guest': '/tables',
+  'order.online': '/orders',
+  'kot.ready': '/orders',
+  'reservation.online': '/bookings',
+  'cash.difference': '/drawer',
+  'qr_payment.review': '/qr-payments',
+};
+
+/** Where tapping an alert outside the app should land. */
+export const alertPath = (type: unknown): string => PATHS[String(type)] ?? '/alerts';

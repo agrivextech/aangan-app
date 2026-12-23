@@ -7,7 +7,9 @@ import { EmptyState } from '@/components/ui/empty-state';
 import { SkeletonList } from '@/components/ui/skeleton';
 import { useMe } from '@/features/auth';
 import { useLiveUpdates } from '@/features/live-updates';
+import { usePhoneAlerts } from '@/features/notifications';
 import { PlanBanner } from '@/features/plan';
+import { PrintTroubleBanner } from '@/features/printing';
 import { useErrorMessage } from '@/i18n/use-error-message';
 import { useOutboxSync } from '@/lib/offline/use-outbox';
 import { useColors } from '@/theme/use-colors';
@@ -20,6 +22,7 @@ export function AppShell() {
   const me = useMe();
   useLiveUpdates(!!me.data);
   useOutboxSync();
+  usePhoneAlerts(!!me.data);
   if (!me.data) return <Opening me={me} />;
   return (
     <View style={styles.fill}>
@@ -30,6 +33,7 @@ export function AppShell() {
       </View>
       <View style={{ marginBottom: 0, paddingBottom: 0, maxHeight: bottom + 160 }}>
         <PlanBanner />
+        <PrintTroubleBanner />
         <OfflineBanner />
       </View>
     </View>
