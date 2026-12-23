@@ -1,0 +1,39 @@
+import { useRouter } from 'expo-router';
+import { useTranslations } from 'use-intl';
+import { ListRow } from '@/components/ui/list-row';
+import { Panel } from '@/components/ui/panel';
+import { ScrollBody } from '@/components/ui/scroll-body';
+import { AccountPanels, useMe } from '@/features/auth';
+import { useColors } from '@/theme/use-colors';
+import { MORE_ITEMS } from './nav-items';
+import { Screen } from './screen';
+import { useNavItems } from './use-nav-items';
+
+/** The sections without a tab, then the account and this phone's settings. */
+export function MoreScreen() {
+  const t = useTranslations('shell.nav');
+  const router = useRouter();
+  const colors = useColors();
+  const { data: me } = useMe();
+  const items = useNavItems(MORE_ITEMS);
+  return (
+    <Screen title={t('more')} detail={me?.branch.name}>
+      <ScrollBody>
+        {items.length ? (
+          <Panel>
+            {items.map(({ href, label, icon: Icon }, index) => (
+              <ListRow
+                key={href}
+                title={t(label)}
+                leading={<Icon size={20} color={colors.brand} />}
+                isLast={index === items.length - 1}
+                onPress={() => router.push(href)}
+              />
+            ))}
+          </Panel>
+        ) : null}
+        <AccountPanels />
+      </ScrollBody>
+    </Screen>
+  );
+}
