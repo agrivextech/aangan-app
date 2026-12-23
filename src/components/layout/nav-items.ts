@@ -5,7 +5,9 @@ import {
   ChefHat,
   ClipboardList,
   LayoutGrid,
+  FileChartColumn,
   QrCode,
+  ScrollText,
   ShoppingBag,
   Truck,
   Wallet,
@@ -22,7 +24,9 @@ export type NavLabel =
   | 'bookings'
   | 'drawer'
   | 'stock'
-  | 'qr-payments';
+  | 'qr-payments'
+  | 'reports'
+  | 'bills';
 
 export interface NavItem {
   href: `/${NavLabel}`;
@@ -44,10 +48,12 @@ export const TAB_ITEMS: NavItem[] = [
 
 /** Sections opened from "More". */
 export const MORE_ITEMS: NavItem[] = [
+  { href: '/reports', label: 'reports', icon: FileChartColumn, permission: 'report.view' },
   { href: '/takeaway', label: 'takeaway', icon: ShoppingBag, permission: 'order.take' },
   { href: '/delivery', label: 'delivery', icon: Truck, permission: 'order.take' },
   { href: '/bookings', label: 'bookings', icon: CalendarDays, permission: 'reservation.manage' },
   { href: '/drawer', label: 'drawer', icon: Wallet, permission: 'cash.manage' },
+  { href: '/bills', label: 'bills', icon: ScrollText, permission: 'bill.create' },
   {
     href: '/qr-payments',
     label: 'qr-payments',
