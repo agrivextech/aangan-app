@@ -1,0 +1,23 @@
+/** The alert kinds the API raises; anything else shows as a plain alert. */
+const NOTICE_KINDS = [
+  'stock.low',
+  'stock.expiring',
+  'stock.counted',
+  'stock.requested',
+  'stock.request_sent',
+  'stock.request_declined',
+  'purchase.price_rise',
+  'cash.difference',
+  'bill.offline_mismatch',
+  'cbms.failed',
+  'print.failed',
+  'feedback.low',
+  'order.online',
+  'reservation.online',
+  'expense.due',
+] as const;
+
+/** The message key for an alert's kind label. */
+export function noticeKindKey(type: string): string {
+  return (NOTICE_KINDS as readonly string[]).includes(type) ? type.replace('.', '_') : 'other';
+}
