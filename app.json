@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Aangan",
+    "slug": "aangan-app",
+    "version": "0.1.0",
+    "scheme": "aangan",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["android", "web"],
+    "android": {
+      "package": "com.agrivextech.aangan",
+      "adaptiveIcon": {
+        "backgroundColor": "#145A5E",
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "monochromeImage": "./assets/adaptive-icon.png"
+      }
+    },
+    "web": { "output": "single" },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-sqlite",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        { "backgroundColor": "#145A5E", "image": "./assets/splash.png", "imageWidth": 120 }
+      ]
+    ],
+    "experiments": { "typedRoutes": false }
+  }
+}

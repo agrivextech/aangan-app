@@ -1,0 +1,63 @@
+/** The same palette as aangan-admin and aangan-web; change all three together. */
+const day = {
+  paper: '#f3f4f1',
+  surface: '#ffffff',
+  sunken: '#e9ebe6',
+  line: '#d5d9d2',
+  lineStrong: '#b3b9b0',
+  ink: '#18211e',
+  inkMuted: '#56615b',
+  inkFaint: '#7b857f',
+  brand: '#145a5e',
+  brandPressed: '#0e4649',
+  brandTint: '#e0edeb',
+  onBrand: '#ffffff',
+  marigold: '#f0a81c',
+  marigoldTint: '#fdf1d6',
+  onMarigold: '#2b1d00',
+  danger: '#b42318',
+  dangerPressed: '#93190f',
+  dangerTint: '#fbe9e7',
+  onDanger: '#ffffff',
+  success: '#2e7d32',
+  successTint: '#e6f2e6',
+  warning: '#8a5a00',
+  warningTint: '#fdf1d6',
+  chart1: '#008f98',
+  chart2: '#bd7d00',
+  scrim: 'rgba(18, 26, 24, 0.45)',
+};
+
+export type Colors = typeof day;
+export type ColorName = keyof Colors;
+
+const night: Colors = {
+  paper: '#121a18',
+  surface: '#19231f',
+  sunken: '#0d1312',
+  line: '#2a3531',
+  lineStrong: '#3d4a45',
+  ink: '#e7ece9',
+  inkMuted: '#9ca8a2',
+  inkFaint: '#75817b',
+  brand: '#5bb8b2',
+  brandPressed: '#7ccac5',
+  brandTint: '#17312f',
+  onBrand: '#0b1716',
+  marigold: '#f5b53a',
+  marigoldTint: '#3a2c0c',
+  onMarigold: '#2b1d00',
+  danger: '#f07a6a',
+  dangerPressed: '#f49a8d',
+  dangerTint: '#3a1814',
+  onDanger: '#1f0905',
+  success: '#6cc070',
+  successTint: '#16301a',
+  warning: '#f0c060',
+  warningTint: '#33280e',
+  chart1: '#12a59d',
+  chart2: '#c98a1b',
+  scrim: 'rgba(0, 0, 0, 0.6)',
+};
+
+export const palettes = { day, night };
