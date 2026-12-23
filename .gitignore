@@ -1,0 +1,17 @@
+node_modules
+.expo
+dist
+android
+ios
+coverage
+.env
+.env.*
+!.env.example
+*.log
+*.apk
+*.aab
+*.jks
+google-services.json
+.DS_Store
+expo-env.d.ts
+*.tsbuildinfo
