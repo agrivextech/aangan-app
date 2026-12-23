@@ -97,7 +97,8 @@ const styles = StyleSheet.create({
     borderRadius: radius.sm,
     borderWidth: 1,
   },
-  wide: { flex: 1 },
+  // Three in a wrapping row break onto a second line instead of cutting their words.
+  wide: { flex: 1, minWidth: 124 },
   off: { opacity: 0.45 },
   label: { flexShrink: 1 },
 });

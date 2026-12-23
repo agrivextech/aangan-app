@@ -7,12 +7,14 @@ import { Row } from './stack';
 import { useToasts, type Toast } from './toast-store';
 import { Txt } from './txt';
 
-/** Short messages at the top, clear of the buttons and the keyboard. */
+const TITLE_BAR = 58;
+
+/** Short messages under the title bar, clear of the buttons and the keyboard. */
 export function Toasts() {
   const toasts = useToasts((state) => state.toasts);
   const { top } = useSafeAreaInsets();
   return (
-    <View pointerEvents="none" style={[styles.place, { top: top + space(2) }]}>
+    <View pointerEvents="none" style={[styles.place, { top: top + TITLE_BAR + space(2) }]}>
       {toasts.map((toast) => (
         <ToastCard key={toast.id} toast={toast} />
       ))}

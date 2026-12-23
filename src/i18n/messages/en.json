@@ -306,7 +306,7 @@
     "bar": {
       "table": "Table",
       "newOrder": "New order",
-      "orderAge": "Order {number}, {minutes, plural, =0 {just opened} other {open # min}}",
+      "orderAge": "Order {number}, {age}",
       "kind": {
         "DINE_IN": "Table",
         "TAKEAWAY": "Takeaway",
@@ -1764,6 +1764,16 @@
       "signOutHint": "You will need your email and password to come back."
     },
     "sections": "Sections",
-    "setup": "This phone"
+    "setup": "This phone",
+    "menuOf": "Actions",
+    "scan": "Scan a barcode",
+    "camera": {
+      "title": "Allow the camera",
+      "hint": "It is used only while you scan.",
+      "blocked": "Turn on the camera for Aangan in your phone's settings, then come back.",
+      "allow": "Allow camera"
+    },
+    "addMore": "Add more",
+    "course": "When to cook it"
   }
 }
