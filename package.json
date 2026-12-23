@@ -42,6 +42,7 @@
     "lucide-react-native": "^1.94.0",
     "nepali-date-converter": "^3.4.2",
     "openapi-fetch": "^0.17.0",
+    "qrcode": "^1.5.4",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-hook-form": "^7.93.0",
@@ -59,6 +60,7 @@
     "zustand": "^5.1.0"
   },
   "devDependencies": {
+    "@types/qrcode": "^1.5.6",
     "@types/react": "~19.3.0",
     "eslint": "^9.39.5",
     "eslint-config-expo": "*",

@@ -1113,7 +1113,8 @@
       "amount": "Amount",
       "note": "What it was for",
       "submit": "Pay from drawer",
-      "done": "Expense paid"
+      "done": "Expense paid",
+      "pickCategory": "Choose a category"
     },
     "close": {
       "title": "Count and close",
