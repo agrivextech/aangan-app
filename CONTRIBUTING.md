@@ -134,6 +134,7 @@ aangan-app/
 │   ├── hooks/
 │   ├── i18n/               # en.json, ne.json
 │   └── theme/              # colours, sizes, typeface
+├── modules/                # our own Android code: the receipt printer
 └── assets/
 ```
 
