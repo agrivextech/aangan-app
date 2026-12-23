@@ -1594,7 +1594,10 @@
   "files": {
     "add": "Add photo",
     "photo": "Photo {number}",
-    "removePhoto": "Remove photo {number}"
+    "removePhoto": "Remove photo {number}",
+    "take": "Take a photo",
+    "choose": "Choose from the phone",
+    "noCamera": "Allow the camera for Aangan in the phone's settings first."
   },
   "bookings": {
     "add": "Add booking",
