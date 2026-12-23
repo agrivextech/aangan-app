@@ -306,7 +306,7 @@
     "bar": {
       "table": "Table",
       "newOrder": "New order",
-      "orderAge": "Order {number}, {minutes, plural, =0 {just opened} other {open # min}}",
+      "orderAge": "Order {number}, {age}",
       "kind": {
         "DINE_IN": "Table",
         "TAKEAWAY": "Takeaway",

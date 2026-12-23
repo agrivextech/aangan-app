@@ -306,7 +306,7 @@
     "bar": {
       "table": "टेबल",
       "newOrder": "नयाँ अर्डर",
-      "orderAge": "अर्डर {number}, {minutes, plural, =0 {भर्खरै खुल्यो} other {# मिनेटदेखि खुला}}",
+      "orderAge": "अर्डर {number}, {age}",
       "kind": {
         "DINE_IN": "टेबल",
         "TAKEAWAY": "टेकअवे",
