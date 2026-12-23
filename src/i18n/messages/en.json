@@ -264,7 +264,8 @@
       "today": "Today",
       "more": "More",
       "reports": "Reports",
-      "bills": "Sales bills"
+      "bills": "Sales bills",
+      "printer": "Receipt printer"
     },
     "officeTitle": "Your work is in the back office",
     "officeHint": "Accounts, reports and staff records are kept there. Open it on a computer to do your work.",
@@ -1178,15 +1179,40 @@
   },
   "printing": {
     "title": "Receipt printer",
-    "description": "Bills and tickets print through this browser to the printer set as default on this device.",
+    "description": "Bills and kitchen tickets print straight from this phone. Leave it off if another till or the print bridge does the printing.",
     "test": "Print a test receipt",
+    "tested": "Test sent to the printer",
+    "unreachable": "The printer did not answer. Check that it is on and that the phone is near it or on the same Wi-Fi.",
+    "connection": "How the phone reaches it",
+    "connections": {
+      "none": "Off",
+      "network": "Wi-Fi or cable",
+      "bluetooth": "Bluetooth"
+    },
+    "address": "Printer address",
+    "addressHint": "Hold the printer's feed button while turning it on to print its address.",
+    "addressWrong": "An address looks like 192.168.1.50.",
+    "paired": "Printer",
+    "pairedHint": "Pair the printer in the phone's Bluetooth settings first.",
+    "pickPrinter": "Pick a printer",
+    "nonePaired": "No paired printer found. Pair it, allow Bluetooth for Aangan, then look again.",
+    "bluetoothOff": "Turn Bluetooth on, then look again.",
+    "lookAgain": "Look again",
+    "paper": "Paper width",
     "bills": {
       "label": "Print bills here",
       "hint": "Used when no print bridge printer takes the bill."
     },
     "kitchen": {
       "label": "Print kitchen tickets here",
-      "hint": "Turn on for a counter that prints KOTs on its own printer."
+      "hint": "For a phone or tablet that prints KOTs on its own printer."
+    },
+    "trouble": {
+      "failed": "{count, plural, one {# receipt} other {# receipts}} did not print. The printer did not answer.",
+      "missing": "This phone has no printer set up for bills, so nothing was printed.",
+      "again": "Print again",
+      "setUp": "Set up",
+      "dismiss": "Dismiss"
     }
   },
   "notifications": {
@@ -1211,7 +1237,8 @@
       "stock_request_sent": "Stock sent",
       "stock_request_declined": "Request declined",
       "purchase_price_rise": "Price rise",
-      "expense_due": "Payment due"
+      "expense_due": "Payment due",
+      "qr_payment_review": "QR payment"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out."
   },

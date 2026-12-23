@@ -7,10 +7,7 @@
     "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
-    "platforms": [
-      "android",
-      "web"
-    ],
+    "platforms": ["android", "web"],
     "android": {
       "package": "com.agrivextech.aangan",
       "adaptiveIcon": {
@@ -52,6 +49,13 @@
         "expo-image-picker",
         {
           "microphonePermission": false
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#145A5E",
+          "defaultChannel": "default"
         }
       ]
     ],

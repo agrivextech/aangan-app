@@ -5,6 +5,7 @@ import {
   ChefHat,
   ClipboardList,
   LayoutGrid,
+  Printer,
   FileChartColumn,
   QrCode,
   ScrollText,
@@ -26,7 +27,8 @@ export type NavLabel =
   | 'stock'
   | 'qr-payments'
   | 'reports'
-  | 'bills';
+  | 'bills'
+  | 'printer';
 
 export interface NavItem {
   href: `/${NavLabel}`;
@@ -62,4 +64,5 @@ export const MORE_ITEMS: NavItem[] = [
     needsQr: true,
   },
   { href: '/stock', label: 'stock', icon: Boxes, permission: 'stock.shelf' },
+  { href: '/printer', label: 'printer', icon: Printer, permission: 'order.take' },
 ];

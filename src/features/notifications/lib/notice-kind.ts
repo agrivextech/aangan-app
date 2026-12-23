@@ -15,6 +15,7 @@ const NOTICE_KINDS = [
   'order.online',
   'reservation.online',
   'expense.due',
+  'qr_payment.review',
 ] as const;
 
 /** The message key for an alert's kind label. */
