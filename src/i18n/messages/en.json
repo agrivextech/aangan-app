@@ -1,0 +1,1769 @@
+{
+  "common": {
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "optional": "Optional",
+    "loading": "Loading",
+    "saveChanges": "Save changes",
+    "unsaved": "Unsaved changes"
+  },
+  "errors": {
+    "UNKNOWN_ERROR": "Something went wrong. Try again, and tell us if it keeps happening.",
+    "NETWORK_ERROR": "Can't reach Aangan. Check the internet connection and try again.",
+    "VALIDATION_FAILED": "Some details are missing or not valid. Check the form and try again.",
+    "UNAUTHORIZED": "Your session has ended. Sign in again.",
+    "FORBIDDEN": "Your role can't do this. Ask the owner for access.",
+    "NOT_FOUND": "This record no longer exists. It may have been deleted.",
+    "TOO_MANY_REQUESTS": "Too many tries. Wait a minute, then try again.",
+    "INTERNAL_ERROR": "Aangan had a problem. Try again in a moment.",
+    "SUBSCRIPTION_EXPIRED": "The Aangan plan has ended. The owner can pay it in Aangan admin.",
+    "INVALID_CREDENTIALS": "Wrong email or password.",
+    "ACCOUNT_INACTIVE": "This account is turned off. Ask the owner to turn it on.",
+    "SESSION_EXPIRED": "Your sign-in has ended. Sign in again.",
+    "BRANCH_NOT_ALLOWED": "You don't have access to that branch.",
+    "BUSINESS_REQUIRED": "This email is used by more than one business. Choose which one.",
+    "CATEGORY_NOT_FOUND": "This category no longer exists.",
+    "CATEGORY_TOO_DEEP": "Sub-categories can't have their own sub-categories.",
+    "CATEGORY_NOT_EMPTY": "Move or remove its items and sub-categories first.",
+    "ADDON_GROUP_NOT_FOUND": "This add-on group no longer exists.",
+    "ADDON_SELECTION_INVALID": "The minimum can't be more than the maximum or the number of add-ons.",
+    "NOTE_PRESET_NOT_FOUND": "This note no longer exists.",
+    "ITEM_NOT_FOUND": "This item no longer exists.",
+    "ITEM_CODE_TAKEN": "Another item uses this code. Pick a different one.",
+    "STATION_NOT_FOUND": "This kitchen station was not found.",
+    "VARIANT_NOT_FOUND": "One of the variants no longer exists. Reload and try again.",
+    "COMBO_INVALID": "Combo parts must be single items from your menu, not other combos.",
+    "SCHEDULE_INVALID": "Each set of hours must end after it starts.",
+    "FILE_NOT_FOUND": "That photo is gone. Upload it again.",
+    "FILE_TYPE_NOT_ALLOWED": "Use a JPG, PNG or WebP photo.",
+    "PRICE_LIST_NOT_FOUND": "This price list no longer exists.",
+    "PRICE_LIST_NAME_TAKEN": "Another price list already has this name.",
+    "PRICE_LIST_ITEM_INVALID": "Some prices are for items that no longer exist. Reload and try again.",
+    "AREA_NOT_FOUND": "This area no longer exists.",
+    "AREA_NAME_TAKEN": "Another area already has this name.",
+    "AREA_NOT_EMPTY": "Move or delete the tables in this area first.",
+    "TABLE_NOT_FOUND": "This table no longer exists.",
+    "TABLE_NAME_TAKEN": "Another table already has this name.",
+    "TABLE_IN_USE": "The table has guests or an open bill.",
+    "TABLE_STATUS_INVALID": "Only free and cleaning can be set by hand. Orders set the rest.",
+    "RESERVATION_NOT_FOUND": "This booking no longer exists.",
+    "RESERVATION_IN_PAST": "Choose a time that has not passed yet.",
+    "TABLE_ALREADY_BOOKED": "That table is booked for an overlapping time. Pick another table or time.",
+    "STATUS_CHANGE_NOT_ALLOWED": "The booking cannot move to that status.",
+    "CUSTOMER_NOT_FOUND": "This customer no longer exists.",
+    "RESERVATION_CLOSED": "Finished bookings cannot be changed.",
+    "STAFF_NOT_FOUND": "This person was not found. They may have been removed.",
+    "STAFF_EMAIL_TAKEN": "Someone else here already uses this email.",
+    "STAFF_PHONE_TAKEN": "Someone else here already uses this mobile number.",
+    "STAFF_NEEDS_LOGIN": "Give a PIN, or an email and password, so they can sign in.",
+    "PASSWORD_NEEDS_EMAIL": "Add an email first. A password is used with an email.",
+    "OWN_EMAIL_REQUIRED": "You sign in with this email, so you can't remove it.",
+    "BRANCH_NOT_FOUND": "One of the branches no longer exists. Reload and try again.",
+    "DISCOUNT_LIMIT_TOO_HIGH": "You can't give a discount limit higher than your own.",
+    "USER_LIMIT_REACHED": "Your plan has no room for more people. Upgrade it, or remove someone.",
+    "STAFF_PROTECTED": "Only an owner can change an owner.",
+    "CANNOT_CHANGE_SELF": "You can't disable or remove yourself, or change your own role.",
+    "LAST_OWNER": "The business needs at least one active owner.",
+    "ROLE_NOT_FOUND": "This role was not found. It may have been deleted.",
+    "ROLE_NAME_TAKEN": "A role with this name already exists.",
+    "ROLE_LOCKED": "This part of a built-in role can't be changed.",
+    "ROLE_IN_USE": "People still have this role. Move them to another role first.",
+    "PERMISSION_ESCALATION": "You can't give permissions you don't have yourself.",
+    "DEVICE_NOT_FOUND": "This device was not found.",
+    "DEVICE_LIMIT_REACHED": "Your plan allows no more active devices. Revoke one, or upgrade.",
+    "DEVICE_ALREADY_ACTIVE": "This device is already active.",
+    "DEVICE_ALREADY_REVOKED": "This device is already revoked.",
+    "VAT_NEEDS_PAN": "A VAT-registered business needs its PAN.",
+    "BRANCH_CODE_TAKEN": "Another branch uses this code.",
+    "BRANCH_LIMIT_REACHED": "Your plan has no room for more branches. Upgrade it to add one.",
+    "LAST_BRANCH": "The business needs at least one open branch.",
+    "PAYMENT_METHOD_NOT_FOUND": "This payment method was not found.",
+    "PAYMENT_METHOD_NAME_TAKEN": "A payment method with this name already exists.",
+    "STATION_NAME_TAKEN": "A kitchen station with this name already exists.",
+    "PRINTER_NOT_FOUND": "This printer was not found.",
+    "PRINTER_ADDRESS_REQUIRED": "A network printer needs its IP address.",
+    "FISCAL_YEAR_NOT_FOUND": "This fiscal year was not found.",
+    "FISCAL_YEAR_EXISTS": "This fiscal year already exists.",
+    "ENCRYPTION_NOT_CONFIGURED": "The server can't store IRD passwords yet. Ask Aangan support to finish its setup.",
+    "CBMS_NEEDS_VAT": "Only VAT-registered businesses with a PAN report bills to IRD.",
+    "CBMS_CREDENTIALS_REQUIRED": "Enter the CBMS username and password to turn reporting on.",
+    "PHONE_TAKEN": "Another customer has this phone number.",
+    "CUSTOMER_OWES": "They still owe money. Take the payment or write it off before removing them.",
+    "SETTLEMENT_TOO_HIGH": "That's more than they owe.",
+    "METHOD_NOT_ALLOWED": "Credit can't be paid off with more credit. Choose another way.",
+    "METHOD_NOT_AVAILABLE": "This branch doesn't take that payment method.",
+    "POINTS_TOO_HIGH": "They don't have that many points.",
+    "INVALID_PIN": "Wrong PIN. Try again.",
+    "PIN_LOCKED": "Too many wrong PINs. Wait a few minutes, or ask a manager.",
+    "DEVICE_NOT_ACTIVE": "This till isn't approved any more. Ask a manager to set it up again.",
+    "ORDER_NOT_FOUND": "This order was not found. It may have been closed on another till.",
+    "ORDER_NOT_OPEN": "This order is no longer open, so it can't be changed.",
+    "ORDER_HAS_SENT_ITEMS": "Cancel the items sent to the kitchen before cancelling the order.",
+    "ORDER_HAS_BILLS": "This order has a bill. Issue a credit note before cancelling it.",
+    "TABLE_REQUIRED": "Choose a table for this order.",
+    "TABLE_BUSY": "Another order is already open on this table.",
+    "WAITER_NOT_FOUND": "That staff member was not found.",
+    "LINE_NOT_FOUND": "This item is no longer on the order.",
+    "LINE_LOCKED": "Items sent to the kitchen can only be cancelled.",
+    "LINE_BILLED": "This item is on a bill. Issue a credit note first.",
+    "LINE_ALREADY_CANCELLED": "This item is already cancelled.",
+    "CANCEL_NOT_ALLOWED": "Ask a manager to cancel items the kitchen has seen.",
+    "CANCEL_REASON_REQUIRED": "Give a reason for cancelling an item the kitchen has seen.",
+    "SAME_ORDER": "Choose a different order.",
+    "ITEM_UNAVAILABLE": "This item isn't on sale right now.",
+    "ITEM_SOLD_OUT": "This item is sold out.",
+    "VARIANT_REQUIRED": "Choose a size for this item.",
+    "ADDONS_INVALID": "The extras chosen don't match this item's options. Pick them again.",
+    "DAY_CLOSED": "Today's business day is closed. Sales resume when the next day starts.",
+    "BELOW_MIN_REDEEM": "That's fewer points than the least that can be used at once.",
+    "BILL_CANCELLED": "This bill has been cancelled.",
+    "BILL_ITEM_NOT_FOUND": "That item isn't on this bill.",
+    "BILL_NOT_FOUND": "This bill was not found.",
+    "BILL_NOT_PAYABLE": "This bill is cancelled or already paid.",
+    "COUPON_CUSTOMER_LIMIT": "This guest has used the coupon as many times as allowed.",
+    "COUPON_MIN_NOT_MET": "The bill is below this coupon's minimum.",
+    "COUPON_NEEDS_CUSTOMER": "This coupon is limited per guest. Add the customer first.",
+    "COUPON_NOT_FOUND": "No coupon has this code. Check the spelling.",
+    "COUPON_NOT_VALID": "This coupon can't be used right now.",
+    "COUPON_USED_UP": "This coupon has been used up.",
+    "CREDIT_LIMIT_EXCEEDED": "This would take the customer over their credit limit.",
+    "CREDIT_ON_HOLD": "This customer has a payment overdue. Settle it before giving more credit.",
+    "CUSTOMER_REQUIRED": "Add the customer to the bill first.",
+    "DISCOUNT_LIMIT_EXCEEDED": "This discount is above your limit. Ask a manager.",
+    "DISCOUNT_NOT_ALLOWED": "You can't give discounts. Ask a manager.",
+    "DISCOUNT_REASON_REQUIRED": "Give a reason for the discount.",
+    "NOTHING_TO_BILL": "Everything on this order is already billed.",
+    "ORDER_NOT_BILLABLE": "Only open orders can be billed.",
+    "OVERPAYMENT": "The payments add up to more than the bill.",
+    "QUANTITY_TOO_HIGH": "That's more than is left to bill on the item.",
+    "TENDERED_TOO_LOW": "The cash received is less than the amount.",
+    "VOUCHER_BALANCE_LOW": "The gift voucher doesn't have enough left.",
+    "VOUCHER_CODE_REQUIRED": "Enter the gift voucher code.",
+    "VOUCHER_NOT_FOUND": "No gift voucher has this code.",
+    "VOUCHER_NOT_VALID": "This gift voucher has expired or is switched off.",
+    "PROGRAM_INACTIVE": "Loyalty points are switched off.",
+    "REPRINT_NOT_ALLOWED": "Ask a manager to print a copy of this bill.",
+    "SALE_METHOD_NOT_ALLOWED": "Gift vouchers can't be bought on credit or with another voucher.",
+    "NO_OPEN_SESSION": "Open the cash drawer first.",
+    "NOTHING_TO_HAND_OVER": "Everything on this order has already been handed over.",
+    "INVALID_DELIVERY_STEP": "This delivery has already moved on. Refresh the board.",
+    "RIDER_REQUIRED": "Pick who is taking the order out.",
+    "RIDER_NOT_FOUND": "That rider isn't set up for this branch.",
+    "KOT_NOT_FOUND": "This ticket is no longer here. Refresh the screen.",
+    "KOT_CLOSED": "This ticket is already done.",
+    "KOT_NOT_DONE": "This ticket is already on the line.",
+    "KOT_SERVED": "Every dish on this ticket has been served, so it can't come back.",
+    "LINE_NOT_IN_KITCHEN": "This dish has left the kitchen. Refresh the screen.",
+    "GUEST_TABLE_NOT_FOUND": "This table code isn't working. Ask a member of staff for help.",
+    "GUEST_ORDERING_OFF": "Ordering from the table isn't available here. Call a waiter to order.",
+    "GUEST_ORDER_BILLED": "Your bill is ready, so nothing more can be added here. Call a waiter to order more.",
+    "ORDER_NOT_PENDING": "This order has already been accepted or rejected.",
+    "TABLE_CALL_NOT_FOUND": "This call is no longer open.",
+    "SESSION_ALREADY_OPEN": "You already have a drawer open.",
+    "SESSION_NOT_FOUND": "This drawer no longer exists.",
+    "SESSION_CLOSED": "This drawer is already closed.",
+    "EXPENSE_LOCKED": "This expense is on a closed day.",
+    "CODE_TAKEN": "Another coupon or voucher already has this code.",
+    "FEEDBACK_CLOSED": "This visit was already rated, or it's too late to rate it.",
+    "PUNCH_AT_MACHINE": "This branch has an attendance machine. Use it to clock in and out.",
+    "PUNCH_NEEDS_TILL": "Clock in and out on the till at the café.",
+    "QR_NOT_SET_UP": "Automatic QR payment is not set up in this branch. The owner can add it in Aangan admin.",
+    "QR_PROVIDER_UNREACHABLE": "Fonepay isn't answering. Try again, or take the payment another way.",
+    "QR_PROVIDER_REFUSED": "Fonepay refused the request. Ask the owner to check the Fonepay details in Aangan admin.",
+    "QR_PAYMENT_NOT_FOUND": "This QR payment was not found.",
+    "QR_ALREADY_OPEN": "Another till is showing a QR for this bill. Finish or cancel that one first.",
+    "NOT_ENOUGH_LEFT": "There is not that much left. Check the menu for what you can still sell.",
+    "ONLINE_PAGE_NOT_FOUND": "This page isn't available",
+    "ONLINE_LINK_NOT_FOUND": "This link isn't working",
+    "ONLINE_SLUG_TAKEN": "Another café already uses this address",
+    "ONLINE_NOT_SET_UP": "Set up the online page in the admin app first",
+    "ONLINE_TYPE_OFF": "The café isn't taking this kind of order right now",
+    "ONLINE_CLOSED": "The café isn't taking orders right now",
+    "ONLINE_TIME_NOT_ALLOWED": "Pick another time. The café can't do this one.",
+    "ONLINE_ORDER_TOO_SMALL": "Your order is below the smallest delivery order",
+    "ONLINE_TOO_MANY_GUESTS": "Call the café to book for this many people",
+    "ONLINE_TOO_MANY_REQUESTS": "The café hasn't answered your earlier requests yet. Please call them.",
+    "ONLINE_CANNOT_CANCEL": "The café has already answered. Call them to cancel.",
+    "STORE_NOT_FOUND": "This store no longer exists.",
+    "TRANSFER_SAME_STORE": "Choose a different store to send to.",
+    "TRANSFER_CLOSED": "This transfer was already received or cancelled.",
+    "DUPLICATE_ITEM": "Each item can appear only once.",
+    "PO_NOT_FOUND": "That purchase order no longer exists.",
+    "PO_CLOSED": "This order is already received or cancelled.",
+    "INVOICE_ALREADY_ENTERED": "This invoice number from the supplier is already entered this fiscal year.",
+    "RECEIVED_TOO_HIGH": "You can't receive more than was sent.",
+    "REQUEST_NOT_FOUND": "That request no longer exists.",
+    "REQUEST_CLOSED": "This request is already answered.",
+    "REQUEST_NOT_SENT": "Nothing has been sent for this request yet.",
+    "FILE_TOO_LARGE": "This photo is too big. Take a smaller one.",
+    "DEPOSIT_METHOD_NOT_ALLOWED": "A deposit can't use this payment method. Pick cash, card, bank or a wallet.",
+    "DEPOSIT_TOO_HIGH": "That's more than is left of the deposit.",
+    "DEPOSIT_STILL_BOOKED": "Cancel the booking or mark it a no-show first.",
+    "DEPOSIT_BOOKING_REQUIRED": "Pick the booking whose deposit pays this."
+  },
+  "form": {
+    "required": "Fill this in.",
+    "tooLong": "This is too long. Shorten it.",
+    "invalid": "Check this value.",
+    "number": "Enter a number.",
+    "notNegative": "Enter zero or more.",
+    "tooHigh": "This number is too high.",
+    "money": "Enter rupees, like 150 or 150.50.",
+    "atLeastOne": "Add at least one.",
+    "tooMany": "That's more than allowed.",
+    "minAboveMax": "The minimum can't be more than the maximum.",
+    "code": "Use letters, digits or dashes, up to 12.",
+    "time": "Enter a time.",
+    "endBeforeStart": "End after the start time.",
+    "scope": "Choose an order type, a channel, or both.",
+    "phone": "Enter 7 to 15 digits, with + in front if needed.",
+    "email": "Enter an email, like name@example.com.",
+    "mobile": "Enter a 10-digit mobile number, like 98XXXXXXXX.",
+    "pin": "Enter 4 digits.",
+    "password": "Use at least 8 characters.",
+    "emailForPassword": "Add an email to sign in with this password.",
+    "signIn": "Give a PIN, or an email and password.",
+    "pan": "Enter the 9-digit PAN.",
+    "landline": "Enter a phone number, like 01-5550123.",
+    "vatNeedsPan": "Add the PAN. VAT bills must carry it.",
+    "branchCode": "Use 2 to 6 letters or digits.",
+    "printerAddress": "Enter the printer's IP and port.",
+    "moreThanOwed": "That's more than they owe.",
+    "positive": "Enter more than zero.",
+    "creditReason": "Say why, in at least 3 characters."
+  },
+  "auth": {
+    "roles": {
+      "owner": "Owner",
+      "manager": "Manager",
+      "cashier": "Cashier",
+      "waiter": "Waiter",
+      "kitchen": "Kitchen",
+      "rider": "Rider"
+    }
+  },
+  "shell": {
+    "retry": "Try again",
+    "account": "Your account",
+    "roleAt": "{role} at {branch}",
+    "lock": "Lock",
+    "nav": {
+      "label": "Sections",
+      "tables": "Tables",
+      "takeaway": "Takeaway",
+      "delivery": "Delivery",
+      "orders": "Orders",
+      "kitchen": "Kitchen",
+      "drawer": "Drawer",
+      "qr-payments": "QR payments",
+      "stock": "Stock",
+      "bookings": "Bookings",
+      "today": "Today",
+      "more": "More"
+    },
+    "officeTitle": "Your work is in the back office",
+    "officeHint": "Accounts, reports and staff records are kept there. Open it on a computer to do your work.",
+    "openBackOffice": "Open the back office",
+    "notForRole": "This section is not for your role",
+    "notForRoleHint": "Your own sections are in the bar below.",
+    "goHome": "Go to my sections",
+    "printing": "Printing",
+    "offline": {
+      "title": "This phone is offline",
+      "hint": "Showing what it last loaded. Orders you send now wait here and go out when the connection is back.",
+      "waiting": "{count, plural, one {# order is} other {# orders are}} waiting on this phone.",
+      "sending": "Back online. Sending {count, plural, one {# order} other {# orders}} saved on this phone.",
+      "failed": "{count, plural, one {# saved step} other {# saved steps}} could not be sent: {reason}. Check the order on the floor and enter it again if needed.",
+      "dismiss": "Dismiss"
+    },
+    "languageLabel": "Language"
+  },
+  "tables": {
+    "title": "Tables",
+    "retry": "Try again",
+    "areas": "Areas",
+    "allAreas": "All areas",
+    "emptyTitle": "No tables here",
+    "emptyDescription": "Add areas and tables in the back office, under Tables.",
+    "openFor": "{minutes, plural, =0 {Just opened} one {# min} other {# min}}",
+    "moreOrders": "and {count, plural, one {# more order} other {# more orders}}",
+    "status": {
+      "FREE": "Free",
+      "OCCUPIED": "Occupied",
+      "BILLED": "Bill printed",
+      "RESERVED": "Reserved",
+      "CLEANING": "Being cleaned"
+    },
+    "readyTitle": "Is {name} ready?",
+    "readyDescription": "It shows as free, so the next guests can sit there.",
+    "markReady": "Mark ready",
+    "ready": "{name} is ready"
+  },
+  "order": {
+    "title": "Order",
+    "retry": "Try again",
+    "bar": {
+      "table": "Table",
+      "newOrder": "New order",
+      "orderAge": "Order {number}, {minutes, plural, =0 {just opened} other {open # min}}",
+      "kind": {
+        "DINE_IN": "Table",
+        "TAKEAWAY": "Takeaway",
+        "DELIVERY": "Delivery"
+      },
+      "back": {
+        "DINE_IN": "Tables",
+        "TAKEAWAY": "Takeaway",
+        "DELIVERY": "Delivery"
+      }
+    },
+    "menu": {
+      "label": "Menu",
+      "search": "Search the menu",
+      "searchPlaceholder": "Search by name or code",
+      "categories": "Categories",
+      "all": "All",
+      "noMatch": "Nothing matches",
+      "noMatchHint": "Try part of the name, or the item's code.",
+      "soldOut": "Sold out",
+      "options": "Options",
+      "onOrder": "{count} on this order",
+      "subMenus": "Sub menus",
+      "allSubMenus": "Whole menu",
+      "scanUnknown": "No item has the barcode {code}.",
+      "scanSoldOut": "{name} is sold out.",
+      "left": "{count} left"
+    },
+    "item": {
+      "size": "Size",
+      "free": "Free",
+      "upTo": "Up to {max}",
+      "pickExactly": "Pick {min}",
+      "pickRange": "Pick {min} to {max}",
+      "note": "Note for the kitchen",
+      "notePlaceholder": "For example, no ice",
+      "less": "One fewer",
+      "more": "One more",
+      "add": "Add for {amount}",
+      "soldOut": "Sold out"
+    },
+    "ticket": {
+      "title": "Order",
+      "view": "View order",
+      "viewWaiting": "View order, {count} to send",
+      "backToMenu": "Back to the menu",
+      "onOrder": "On the order",
+      "newItems": "Not sent yet",
+      "emptyTitle": "Nothing on this order yet",
+      "emptyHint": "Tap items on the menu to add them.",
+      "complimentary": "On the house",
+      "addNote": "Add note",
+      "editNote": "Edit note",
+      "noteFor": "Note for {name}",
+      "saveNote": "Save note",
+      "less": "One fewer {name}",
+      "more": "One more {name}",
+      "subtotal": "Subtotal",
+      "send": "Send to kitchen",
+      "sendCount": "Send {count} to kitchen",
+      "sent": "Sent to the kitchen",
+      "status": {
+        "PENDING": "Not sent",
+        "HELD": "Held",
+        "SENT": "Sent",
+        "PREPARING": "Cooking",
+        "READY": "Ready",
+        "SERVED": "Served",
+        "CANCELLED": "Cancelled"
+      },
+      "bill": "Bill",
+      "takePayment": "Take payment",
+      "sendBeforeBill": "Send or remove the new items before billing.",
+      "paid": "Paid",
+      "sendPayLater": "Send, pay later",
+      "sendAndPay": "Send and pay",
+      "fromGuest": "Guest",
+      "savedOffline": "Saved on this phone. Tell the kitchen yourself; the order goes out when the connection is back.",
+      "heldCourse": "Held, course {course}"
+    },
+    "cancel": {
+      "title": "Cancel {name}?",
+      "sentHint": "The kitchen has this item. They will see the reason on a cancel ticket.",
+      "unsentHint": "The kitchen hasn't seen this item yet.",
+      "reason": "Reason",
+      "reasonOptional": "Reason (optional)",
+      "reasonPlaceholder": "For example, guest changed their mind",
+      "keep": "Keep item",
+      "confirm": "Cancel item",
+      "done": "{name} cancelled",
+      "made": "Already cooked",
+      "madeHint": "Its ingredients are written off as waste."
+    },
+    "actions": {
+      "menu": "Order actions",
+      "noOtherOrders": "No other open orders right now.",
+      "pickOrder": "Pick an order",
+      "orderSummary": "Order {number}, {count, plural, one {# item} other {# items}}",
+      "tableTaken": "In use",
+      "tables": {
+        "item": "Change tables",
+        "title": "Change tables",
+        "description": "Pick where this party sits now. Pick more than one to join tables.",
+        "confirm": "Save tables",
+        "done": "Tables changed"
+      },
+      "merge": {
+        "item": "Merge into another order",
+        "title": "Merge into another order",
+        "description": "Every item and guest moves to the order you pick, and this order's tables are freed.",
+        "confirm": "Merge orders",
+        "done": "Orders merged"
+      },
+      "move": {
+        "item": "Move items",
+        "title": "Move items",
+        "description": "Send some items to another open order, such as when a guest moves tables.",
+        "which": "Items to move",
+        "to": "Move to",
+        "confirm": "Move items",
+        "done": "{count, plural, one {# item moved} other {# items moved}}"
+      },
+      "details": {
+        "item": "Guests and note",
+        "title": "Guests and note",
+        "guests": "Guests",
+        "fewer": "Fewer guests",
+        "more": "More guests",
+        "note": "Order note",
+        "notePlaceholder": "For example, birthday at this table",
+        "confirm": "Save",
+        "done": "Order updated"
+      },
+      "reprint": {
+        "item": "Reprint kitchen ticket",
+        "title": "Reprint kitchen ticket",
+        "description": "Pick the ticket the kitchen needs again.",
+        "ticket": "Ticket {index}",
+        "print": "Print",
+        "done": "Ticket sent to print"
+      },
+      "cancel": {
+        "item": "Cancel order",
+        "title": "Cancel order {number}?",
+        "sentHint": "The kitchen has items from this order. They will see the reason on a cancel ticket.",
+        "unsentHint": "Nothing has gone to the kitchen yet. The tables will be freed.",
+        "reason": "Reason",
+        "reasonOptional": "Reason (optional)",
+        "reasonPlaceholder": "For example, guests left before ordering",
+        "keep": "Keep order",
+        "confirm": "Cancel order",
+        "done": "Order {number} cancelled",
+        "made": "Which dishes were already cooked?",
+        "madeHint": "Their ingredients are written off as waste. The rest stay in stock."
+      }
+    },
+    "lineActions": {
+      "menu": "Actions for {name}",
+      "edit": "Change quantity or note",
+      "complimentary": "Make complimentary",
+      "cancel": "Cancel item",
+      "editDialog": {
+        "quantity": "Quantity",
+        "less": "One less",
+        "more": "One more",
+        "note": "Note for the kitchen",
+        "confirm": "Save",
+        "done": "{name} updated"
+      },
+      "giftDialog": {
+        "title": "Make {name} complimentary?",
+        "description": "It stays on the order at no charge. The reason shows in reports.",
+        "reason": "Reason",
+        "reasonPlaceholder": "For example, regular guest",
+        "confirm": "Make complimentary",
+        "done": "{name} is now complimentary"
+      }
+    },
+    "course": {
+      "now": "Cook now",
+      "hold": "Hold for course {course}",
+      "send": "Send course {course} ({count, plural, one {# item} other {# items}})",
+      "sent": "Course {course} sent to the kitchen"
+    }
+  },
+  "billing": {
+    "title": "Bill",
+    "retry": "Try again",
+    "printFirst": "Print bill, pay later",
+    "printed": "Bill {number} sent to the printer",
+    "noPayment": "Your role can print bills but not take payments.",
+    "settled": "This order is paid",
+    "bar": {
+      "back": "Order",
+      "order": "Order {number}",
+      "billNumber": "Bill {number}",
+      "notIssued": "Not issued yet",
+      "offlineOrder": "Offline order"
+    },
+    "summary": {
+      "label": "Bill",
+      "complimentary": "On the house",
+      "subtotal": "Subtotal",
+      "serviceCharge": "Service charge",
+      "vat": "VAT 13%",
+      "delivery": "Delivery",
+      "rounding": "Rounding",
+      "total": "Total",
+      "source": {
+        "MANUAL": "Discount",
+        "PROMOTION": "Offer",
+        "COUPON": "Coupon",
+        "LOYALTY": "Points"
+      },
+      "issuedHint": "The bill is issued, so it can't be changed here. Corrections go through a credit note in the back office."
+    },
+    "adjust": {
+      "apply": "Apply",
+      "discount": "Discount",
+      "customer": "Customer",
+      "coupon": "Coupon",
+      "points": "Use points",
+      "buyer": "Buyer details",
+      "customerValue": "{name}, {points} points",
+      "pointsValue": "{points} points",
+      "buyerPan": "PAN {pan}",
+      "split": "Split by items",
+      "splitValue": "{count} of {total} items"
+    },
+    "discount": {
+      "title": "Discount",
+      "limit": "You can give up to {percent}% on this bill ({amount}).",
+      "remove": "Remove discount",
+      "kind": "Discount type",
+      "percent": "Percent",
+      "amount": "Amount",
+      "percentLabel": "Percent off",
+      "amountLabel": "Amount off",
+      "reason": "Reason",
+      "preview": "Takes {amount} off",
+      "reasons": {
+        "regular": "Regular guest",
+        "staff": "Staff meal",
+        "complaint": "Complaint",
+        "manager": "Manager's guest"
+      },
+      "issues": {
+        "invalid": "Enter a number, like 10 or 12.5.",
+        "overLimit": "That's above your limit.",
+        "overSubtotal": "That's more than the bill."
+      }
+    },
+    "customer": {
+      "title": "Customer",
+      "hint": "Points and credit go to this guest.",
+      "search": "Search customers",
+      "searchPlaceholder": "Name or phone",
+      "none": "No one found.",
+      "noPhone": "No phone",
+      "points": "{points} points",
+      "owes": "Owes",
+      "remove": "Remove {name} from the bill",
+      "addTitle": "Add a new customer",
+      "name": "Name",
+      "phone": "Phone",
+      "phoneInvalid": "Use 7 to 15 digits.",
+      "add": "Add customer",
+      "added": "{name} added",
+      "birthday": "{days, plural, =0 {Birthday today} one {Birthday tomorrow} other {Birthday in # days}}"
+    },
+    "coupon": {
+      "title": "Coupon",
+      "code": "Coupon code",
+      "remove": "Remove coupon"
+    },
+    "points": {
+      "title": "Use points",
+      "available": "{points} points available.",
+      "label": "Points to use",
+      "remove": "Don't use points",
+      "tooMany": "Only {points} points are available."
+    },
+    "buyer": {
+      "title": "Buyer details",
+      "hint": "Printed on the bill. A buyer's PAN makes it a full tax invoice.",
+      "remove": "Clear details",
+      "name": "Name",
+      "pan": "PAN",
+      "address": "Address",
+      "phone": "Phone",
+      "panInvalid": "A PAN has 9 digits."
+    },
+    "pay": {
+      "label": "Payment",
+      "due": "To pay",
+      "left": "Left to pay",
+      "paidSoFar": "{amount} paid so far",
+      "method": "Payment method",
+      "amount": "Amount",
+      "received": "Cash received",
+      "change": "Give back {amount}",
+      "reference": "Reference",
+      "voucherCode": "Voucher code",
+      "optional": "(optional)",
+      "addPart": "Add {amount}, pay the rest another way",
+      "removePart": "Remove the {method} part",
+      "take": "Take {amount}",
+      "issues": {
+        "tooMuch": "That's more than is left to pay.",
+        "cashShort": "Cash received is less than the amount and tip.",
+        "referenceNeeded": "Enter the voucher code.",
+        "customerNeeded": "Add a customer to the bill to put it on credit."
+      },
+      "showQr": "Show QR for {amount}",
+      "takeAndQr": "Take {direct}, then QR for {amount}",
+      "tip": "Tip",
+      "keepAsTip": "Keep the change as tip",
+      "withTip": "Plus {amount} tip",
+      "addShare": "Add {amount}, next guest",
+      "divide": {
+        "label": "Divide equally",
+        "hint": "Set how many guests are paying.",
+        "turn": "Guest {guest} of {guests}",
+        "fewer": "One guest less",
+        "more": "One guest more"
+      }
+    },
+    "paid": {
+      "title": "Bill {number} paid",
+      "total": "Total",
+      "change": "Give back",
+      "print": "Print bill",
+      "wasPrinted": "Bill printed",
+      "printed": "Bill sent to the printer",
+      "done": {
+        "DINE_IN": "Back to tables",
+        "TAKEAWAY": "Back to takeaway",
+        "DELIVERY": "Back to delivery"
+      },
+      "nextBill": "Bill the rest"
+    },
+    "split": {
+      "title": "Split by items",
+      "hint": "Pick what goes on this bill. The rest stays on the order for the next bill.",
+      "left": "{count} to bill, {price} each",
+      "less": "One fewer {name}",
+      "more": "One more {name}",
+      "remove": "Bill everything"
+    },
+    "noOrder": "Pick an order to bill.",
+    "offline": {
+      "note": "No connection. This till works out, numbers and prints the bill, and sends it when it's back online. Split bills, customers, coupons and points need a connection.",
+      "notReady": "No connection, and this till hasn't saved its billing setup yet. Connect once, then bills can be issued offline."
+    },
+    "deposit": {
+      "part": "Deposit from {name}",
+      "pick": "Use a booking deposit",
+      "another": "Use another booking's deposit",
+      "pickTitle": "Whose deposit pays this?",
+      "pickDescription": "Deposits guests paid when they booked.",
+      "bookedTable": "Deposit for {table}, {when}",
+      "booked": "Deposit for {when}",
+      "use": "Use",
+      "useOf": "Use the deposit from {name}"
+    }
+  },
+  "takeaway": {
+    "title": "Takeaway",
+    "retry": "Try again",
+    "newOrder": "New takeaway order",
+    "emptyTitle": "No takeaway orders right now",
+    "emptyHint": "Paid orders stay here until the food is handed over.",
+    "section": {
+      "ready": "Ready to hand over",
+      "cooking": "In the kitchen",
+      "notSent": "Not sent to the kitchen",
+      "handedOver": "Handed over, not paid"
+    },
+    "payment": {
+      "unpaid": "Not paid",
+      "billed": "Bill printed",
+      "paid": "Paid"
+    },
+    "line": "{quantity} × {name}",
+    "moreItems": "{count, plural, one {# more item} other {# more items}}",
+    "waited": "{minutes, plural, =0 {Just now} other {# min ago}}",
+    "takePayment": "Take payment",
+    "handOver": "Handed over",
+    "handedOver": "Order {number} handed over"
+  },
+  "delivery": {
+    "title": "Delivery",
+    "retry": "Try again",
+    "newOrder": "New delivery order",
+    "emptyTitle": "No deliveries right now",
+    "emptyHint": "Delivered orders stay here until they are paid.",
+    "items": "{count, plural, one {# item} other {# items}}",
+    "partnerRef": "{partner}, order {ref}",
+    "stage": {
+      "failed": "Not delivered",
+      "toSend": "To send out",
+      "onTheWay": "On the way",
+      "toSettle": "Delivered, not paid"
+    },
+    "kitchen": {
+      "notSent": "Not sent",
+      "cooking": "Cooking",
+      "ready": "Food ready",
+      "handedOver": "Packed"
+    },
+    "actions": {
+      "sendOut": "Send out",
+      "deliver": "Delivered",
+      "fail": "Not delivered",
+      "retry": "Send again",
+      "takePayment": "Take payment",
+      "delivered": "Order {number} delivered",
+      "retried": "Order {number} is back to send out"
+    },
+    "sendOut": {
+      "title": "Send out order {number}",
+      "riderHint": "Pick who is taking it.",
+      "partnerHint": "A {partner} rider collects this order.",
+      "rider": "Rider",
+      "noRiders": "No riders yet. In the back office, give a staff member the Rider role.",
+      "confirm": "Send out",
+      "handedToPartner": "Handed to their rider",
+      "done": "Order {number} is on the way"
+    },
+    "fail": {
+      "title": "Order {number} not delivered?",
+      "hint": "It goes back to the board, where you can send it again.",
+      "reason": "What happened",
+      "reasonPlaceholder": "For example, no one answered the phone",
+      "confirm": "Mark not delivered",
+      "done": "Order {number} marked not delivered"
+    },
+    "details": {
+      "title": "New delivery order",
+      "back": "Delivery",
+      "whoDelivers": "Who delivers",
+      "ownRider": "Our rider",
+      "partnerRef": "Their order number",
+      "phone": "Phone",
+      "name": "Name",
+      "nameHint": "Saved as a customer, so next time the phone finds them.",
+      "notThem": "Not them",
+      "matches": "Customers with this number",
+      "address": "Address",
+      "addressHint": "Area, street, and a landmark the rider can find.",
+      "savedAddresses": "Saved addresses",
+      "charge": "Delivery charge",
+      "note": "Note for the rider",
+      "notePlaceholder": "For example, call on arrival",
+      "toMenu": "Continue to menu",
+      "change": "Delivery details"
+    }
+  },
+  "orders": {
+    "title": "Orders",
+    "retry": "Try again",
+    "view": {
+      "open": "Open",
+      "openCount": "Open ({count})",
+      "done": "Done today"
+    },
+    "allTypes": "All",
+    "typeFilter": "Order type",
+    "typeCount": "{type, select, DINE_IN {Tables} TAKEAWAY {Takeaway} other {Delivery}} ({count})",
+    "search": "Search orders",
+    "searchPlaceholder": "Order number, table or address",
+    "table": "Table",
+    "takeaway": "Takeaway",
+    "delivery": "Delivery",
+    "items": "{count, plural, one {# item} other {# items}}",
+    "openFor": {
+      "minutes": "{minutes, plural, =0 {Just opened} other {# min}}",
+      "hours": "{hours} h {minutes} min",
+      "days": "{count, plural, one {# day} other {# days}}"
+    },
+    "status": {
+      "PENDING_APPROVAL": "Waiting for approval",
+      "OPEN": "Open",
+      "BILLED": "Bill printed",
+      "CLOSED": "Paid",
+      "CANCELLED": "Cancelled"
+    },
+    "column": {
+      "number": "No.",
+      "for": "For",
+      "status": "Status",
+      "when": {
+        "open": "Open for",
+        "done": "Opened at"
+      },
+      "subtotal": "Subtotal"
+    },
+    "noMatch": "No orders match. Clear the search or pick another type.",
+    "empty": {
+      "open": "No open orders. New ones start from Tables, Takeaway or Delivery.",
+      "done": "Nothing finished yet today."
+    },
+    "number": "Order {number}",
+    "guests": "{count, plural, one {# guest} other {# guests}}",
+    "noItems": "Nothing ordered yet",
+    "moreLines": "{count, plural, one {# more item} other {# more items}}",
+    "section": {
+      "DINE_IN": "Dine in",
+      "TAKEAWAY": "Takeaway",
+      "DELIVERY": "Delivery"
+    },
+    "legend": {
+      "label": "What the dots mean",
+      "PENDING": "Not sent",
+      "PREPARING": "In the kitchen",
+      "READY": "Ready",
+      "SERVED": "Served"
+    },
+    "wantedAt": "For {time}"
+  },
+  "kitchen": {
+    "title": "Kitchen",
+    "retry": "Try again",
+    "tabs": {
+      "line": "On the line",
+      "done": "Done today",
+      "supply": "Dishes left"
+    },
+    "soundOn": "Sound on",
+    "soundOff": "Sound off",
+    "stations": "Stations",
+    "allStations": "All stations",
+    "emptyTitle": "No tickets on the line",
+    "emptyHint": "New tickets show up here the moment an order is sent.",
+    "place": {
+      "dineIn": "Dine in",
+      "takeaway": "Takeaway",
+      "delivery": "Delivery"
+    },
+    "ticket": {
+      "label": "Ticket {number}",
+      "order": "Order #{number}",
+      "kot": "KOT {number}",
+      "reprinted": "Reprinted",
+      "min": "min",
+      "late": "Late",
+      "course": "Course {course}",
+      "bump": "All ready",
+      "bumped": "KOT {number} is ready"
+    },
+    "line": {
+      "addon": "+ {addon}",
+      "step": {
+        "PREPARING": "Mark as cooking",
+        "READY": "Mark as ready",
+        "SERVED": "Mark as served"
+      },
+      "status": {
+        "SENT": "Waiting",
+        "PREPARING": "Cooking",
+        "READY": "Ready",
+        "SERVED": "Served",
+        "CANCELLED": "Cancelled"
+      },
+      "combo": "Part of {combo}"
+    },
+    "done": {
+      "emptyTitle": "Nothing finished yet today",
+      "emptyHint": "Tickets you mark ready move here, in case one needs to come back.",
+      "kot": "KOT {number}",
+      "readyAt": "Ready at {time}",
+      "took": "Took {minutes} min",
+      "dish": "{quantity}× {name}",
+      "recall": "Back to the line",
+      "recalled": "KOT {number} is back on the line"
+    },
+    "sound": "Sound for new tickets",
+    "totals": "To cook in all",
+    "supply": {
+      "about": "Type how many you can still make today. Tills count down with every order and stop at zero. Limits clear by themselves the next day.",
+      "search": "Search dishes",
+      "noMatch": "No dish matches",
+      "soldOut": "Sold out",
+      "markSoldOut": "Mark sold out",
+      "markSoldOutFor": "Mark {name} as sold out",
+      "sellAgain": "Sell again",
+      "sellAgainFor": "Sell {name} again",
+      "left": "left",
+      "leftFor": "{name} left today",
+      "noLimit": "No limit",
+      "outOfStock": "Sold out, an ingredient has run out"
+    }
+  },
+  "guest": {
+    "pageTitle": "Menu at your table",
+    "language": "नेपालीमा",
+    "table": "Table",
+    "retry": "Try again",
+    "notFound": "This table code isn't working",
+    "notFoundHint": "Ask a member of staff for help, or scan the code on your table again.",
+    "loadFailed": "Couldn't load the menu. Check your connection and try again.",
+    "menuOnly": "Have a look at the menu, then call a waiter when you're ready to order.",
+    "poweredBy": "Menu by Aangan",
+    "call": {
+      "ask": {
+        "WAITER": "Call a waiter",
+        "BILL": "Ask for the bill"
+      },
+      "open": {
+        "WAITER": "Waiter is coming",
+        "BILL": "Bill is on its way"
+      },
+      "sent": {
+        "WAITER": "A waiter will be with you shortly",
+        "BILL": "We'll bring your bill"
+      }
+    },
+    "menu": {
+      "categories": "Menu sections",
+      "from": "from {price}",
+      "soldOut": "Sold out",
+      "add": "Add {name}",
+      "addShort": "Add"
+    },
+    "cart": {
+      "review": "Review {count, plural, one {# item} other {# items}}",
+      "title": "Your order, {count, plural, one {# item} other {# items}}",
+      "place": "Place order for {price}",
+      "less": "One less",
+      "more": "One more",
+      "hint": {
+        "APPROVAL": "Staff will confirm your order before it goes to the kitchen.",
+        "AUTO": "Your order goes straight to the kitchen.",
+        "MENU_ONLY": "Call a waiter to order."
+      },
+      "sent": {
+        "APPROVAL": "Order sent. Staff will confirm it shortly.",
+        "AUTO": "Order sent to the kitchen",
+        "MENU_ONLY": "Order sent",
+        "waiter": "Sent to your waiter, who will pass it to the kitchen."
+      }
+    },
+    "order": {
+      "title": "Your table's order",
+      "number": "Order {number}",
+      "soFar": "So far",
+      "taxNote": "Tax and service charge are added on the bill.",
+      "headline": {
+        "confirming": "Waiting for staff to confirm",
+        "waiting": "Taken, going to the kitchen soon",
+        "kitchen": "Being prepared",
+        "ready": "Ready, on its way to you",
+        "served": "Everything is served",
+        "cancelled": "This order was cancelled"
+      },
+      "stage": {
+        "confirming": "Confirming",
+        "waiting": "Taken",
+        "kitchen": "Preparing",
+        "ready": "Ready",
+        "served": "Served",
+        "cancelled": "Cancelled"
+      }
+    },
+    "cancelled": {
+      "title": "Staff cancelled order {number}",
+      "reason": "Reason: {reason}",
+      "hint": "Ask a waiter if this is a mistake, or order again below."
+    },
+    "rate": {
+      "title": "How was your visit?",
+      "word": {
+        "1": "Bad",
+        "2": "Not good",
+        "3": "Okay",
+        "4": "Good",
+        "5": "Great"
+      },
+      "whatWrong": "What went wrong?",
+      "whatLiked": "Anything you'd like to tell us?",
+      "commentHint": "Optional. Only the café sees it.",
+      "send": "Send",
+      "thanks": "Thank you",
+      "thanksHint": "The café has your rating."
+    }
+  },
+  "guestRequests": {
+    "open": "Guests waiting: {count}",
+    "title": "Guests waiting",
+    "hint": "Tables, web orders and bookings, oldest first.",
+    "emptyTitle": "No one is waiting right now",
+    "noTable": "Table",
+    "ago": "{minutes} min ago",
+    "review": "Review",
+    "openOrder": "Open order",
+    "done": "Done",
+    "answered": "Marked as done",
+    "kind": {
+      "approve": "New order from the table, {count, plural, one {# item} other {# items}}",
+      "added": "Added {count, plural, one {# item} other {# items}} to send",
+      "WAITER": "Called a waiter",
+      "BILL": "Asked for the bill",
+      "online": "{type, select, DELIVERY {Web delivery order} other {Web takeaway order}}, {count, plural, one {# item} other {# items}}"
+    },
+    "flag": {
+      "approve": "QR order",
+      "added": "To send",
+      "WAITER": "Waiter",
+      "BILL": "Bill"
+    },
+    "approval": {
+      "hint": "A guest ordered this from the table QR. Check it with them if anything looks off, then send it.",
+      "accept": "Accept and send",
+      "reject": "Reject",
+      "accepted": "Order {number} sent to the kitchen",
+      "hintOnline": "Ordered on your web page. Call them if you're unsure, then send it to the kitchen.",
+      "wantedAt": "Wanted at {time}",
+      "asap": "As soon as possible"
+    },
+    "reject": {
+      "title": "Reject order {number}",
+      "reason": "Reason the guest will see",
+      "confirm": "Reject order",
+      "done": "Order rejected and table freed",
+      "reasons": {
+        "wrongTable": "Ordered from the wrong table",
+        "notServing": "We can't serve this right now",
+        "duplicate": "Already ordered with a waiter",
+        "tooBusy": "The kitchen is too busy right now",
+        "tooFar": "We don't deliver that far",
+        "noAnswer": "We couldn't reach you by phone"
+      },
+      "doneOnline": "Order rejected. The customer can see why."
+    },
+    "reviewOnline": "Check and accept",
+    "booking": {
+      "what": "Table for {guests}, {when}",
+      "confirm": "Confirm",
+      "decline": "Decline",
+      "declineTitle": "Decline {name}'s booking",
+      "confirmed": "Booking confirmed",
+      "declined": "Booking declined. The customer can see why.",
+      "reasons": {
+        "full": "We are full at that time",
+        "closed": "We are closed that day",
+        "bigGroup": "We can't seat a group that size",
+        "noAnswer": "We couldn't reach you by phone"
+      }
+    }
+  },
+  "drawer": {
+    "title": "Cash drawer",
+    "retry": "Try again",
+    "openSince": "Opened by {name} at {at}, with a float of {float}",
+    "open": {
+      "title": "Open the drawer",
+      "description": "Count the cash you start with. Cash payments go into this drawer until it closes.",
+      "float": "Opening float",
+      "floatHint": "Notes and coins in the drawer now",
+      "note": "Note",
+      "submit": "Open drawer",
+      "opened": "Drawer open"
+    },
+    "actions": {
+      "cashIn": "Cash in",
+      "cashOut": "Cash out",
+      "expense": "Pay expense",
+      "close": "Close drawer",
+      "voucher": "Sell gift voucher"
+    },
+    "move": {
+      "CASH_IN": {
+        "title": "Put cash in",
+        "description": "Cash added to the drawer that isn't a sale.",
+        "amount": "Amount",
+        "reason": "Reason",
+        "reasonHint": "At least 3 letters",
+        "reasons": {
+          "change": "Change from the bank",
+          "topUp": "Float top-up"
+        },
+        "submit": "Put in",
+        "done": "Cash put in"
+      },
+      "CASH_OUT": {
+        "title": "Take cash out",
+        "description": "Cash leaving the drawer that isn't a refund or an expense.",
+        "amount": "Amount",
+        "reason": "Reason",
+        "reasonHint": "At least 3 letters",
+        "reasons": {
+          "bank": "Deposit to the bank",
+          "owner": "Handed to the owner"
+        },
+        "submit": "Take out",
+        "done": "Cash taken out"
+      }
+    },
+    "expense": {
+      "title": "Pay an expense",
+      "description": "Paid in cash from this drawer and filed as an expense.",
+      "category": "Category",
+      "noCategories": "No expense categories yet. A manager adds them in the back office.",
+      "amount": "Amount",
+      "note": "What it was for",
+      "submit": "Pay from drawer",
+      "done": "Expense paid"
+    },
+    "close": {
+      "title": "Count and close",
+      "description": "Count every note and coin in the drawer, float included.",
+      "denomination": "Rs {note}",
+      "piecesOf": "Number of Rs {note}",
+      "total": "Counted",
+      "noteLabel": "Note",
+      "submit": "Close drawer"
+    },
+    "closed": {
+      "title": "Drawer closed",
+      "counted": "You counted {amount}.",
+      "balanced": "Balanced",
+      "over": "Over by {amount}",
+      "short": "Short by {amount}",
+      "openNext": "Open the next drawer"
+    },
+    "movements": {
+      "title": "Cash put in and taken out",
+      "empty": "Nothing put in or taken out this shift.",
+      "CASH_IN": "Put in by {name} at {at}",
+      "CASH_OUT": "Taken out by {name} at {at}"
+    },
+    "report": {
+      "title": "X report",
+      "description": "What the drawer should hold right now.",
+      "openingFloat": "Opening float",
+      "cashSales": "Cash sales",
+      "cashTips": "Cash tips",
+      "cashIn": "Cash put in",
+      "cashRefunds": "Refunds",
+      "cashOut": "Cash taken out",
+      "cashExpenses": "Expenses paid",
+      "supplierPayments": "Supplier payments",
+      "expected": "Expected cash"
+    },
+    "voucher": {
+      "title": "Sell gift voucher",
+      "description": "The money goes in as a sale of this drawer. The voucher is spent later as a payment.",
+      "value": "Voucher value",
+      "paidWith": "Paid with",
+      "reference": "Reference",
+      "referenceHint": "Card slip or wallet transaction number.",
+      "expiresOn": "Expires on",
+      "expiresOnHint": "Leave empty so it never expires.",
+      "submit": "Sell voucher",
+      "sold": "Voucher sold.",
+      "soldTitle": "Voucher sold",
+      "soldDescription": "Write this code on the gift card. The guest gives it at billing.",
+      "done": "Done"
+    }
+  },
+  "plan": {
+    "pastDue": "The Aangan plan has run out. Unless it's paid in Aangan admin by {date}, orders stop saving.",
+    "readOnly": "The Aangan plan has ended. Orders can't be saved until it's paid in Aangan admin."
+  },
+  "printing": {
+    "title": "Receipt printer",
+    "description": "Bills and tickets print through this browser to the printer set as default on this device.",
+    "test": "Print a test receipt",
+    "bills": {
+      "label": "Print bills here",
+      "hint": "Used when no print bridge printer takes the bill."
+    },
+    "kitchen": {
+      "label": "Print kitchen tickets here",
+      "hint": "Turn on for a counter that prints KOTs on its own printer."
+    }
+  },
+  "notifications": {
+    "title": "Alerts",
+    "bell": "Alerts",
+    "bellUnread": "Alerts, {count} unread",
+    "readAll": "Mark all read",
+    "empty": "No alerts",
+    "kinds": {
+      "stock_low": "Low stock",
+      "cash_difference": "Cash difference",
+      "bill_offline_mismatch": "Offline bill",
+      "cbms_failed": "IRD reporting",
+      "print_failed": "Printing",
+      "other": "Alert",
+      "feedback_low": "Low rating",
+      "order_online": "Web order",
+      "reservation_online": "Web booking",
+      "stock_expiring": "Going off soon",
+      "stock_counted": "Daily count",
+      "stock_requested": "Stock request",
+      "stock_request_sent": "Stock sent",
+      "stock_request_declined": "Request declined",
+      "purchase_price_rise": "Price rise",
+      "expense_due": "Payment due"
+    },
+    "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out."
+  },
+  "picker": {
+    "pickDate": "Pick a date",
+    "pickTime": "Pick a time",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "today": "Today",
+    "clear": "Clear",
+    "hours": "Hour",
+    "minutes": "Minute",
+    "and": "and"
+  },
+  "qrPayments": {
+    "pay": {
+      "title": "Bill {number}",
+      "test": "Test account, no real money",
+      "preparing": "Getting the QR from Fonepay",
+      "codeLabel": "Fonepay QR to pay this bill",
+      "scan": "Scan to pay with a bank app or wallet",
+      "scanned": "Scanned. Waiting for the guest to confirm.",
+      "timeLeft": "{time} left",
+      "checking": "Checking with Fonepay",
+      "paid": "Paid",
+      "ended": "This QR has run out",
+      "endedHint": "No payment came in. Show a new one, or take the money another way.",
+      "review": "A manager needs to look at this",
+      "reviewHint": {
+        "BILL_SETTLED": "The guest paid, but this bill was already settled.",
+        "AMOUNT_DIFFERS": "The guest paid a different amount than the bill.",
+        "NOT_RECORDED": "The guest paid, but the payment could not go on the bill.",
+        "UNCONFIRMED": "Fonepay has not confirmed this payment. Ask the guest to show their receipt."
+      },
+      "failed": "Couldn't show a QR",
+      "newQr": "Show a new QR",
+      "checkNow": "Check payment now",
+      "byHand": "Seen the payment, record by hand",
+      "otherWay": "Pay another way",
+      "withTip": "Includes {amount} tip"
+    },
+    "status": {
+      "INITIATED": "Waiting",
+      "SUCCESS": "Paid",
+      "NEEDS_REVIEW": "Needs a look",
+      "EXPIRED": "Not paid",
+      "CANCELLED": "Cancelled",
+      "FAILED": "Not shown",
+      "resolved": "Dealt with"
+    },
+    "list": {
+      "title": "QR payments today",
+      "received": "{count, plural, =0 {Nothing received yet} one {# payment received} other {# payments received}}",
+      "filter": {
+        "label": "Show",
+        "all": "All",
+        "SUCCESS": "Paid",
+        "INITIATED": "Waiting",
+        "NEEDS_REVIEW": "Needs a look",
+        "reviewCount": "Needs a look ({count})"
+      },
+      "bill": "Bill {number}",
+      "noBill": "No bill",
+      "reference": "Fonepay {ref}",
+      "test": "test",
+      "check": "Check",
+      "checkLabel": "Check bill {number} with Fonepay",
+      "foundPaid": "Fonepay says this is paid",
+      "notPaid": "Fonepay has no payment for this QR",
+      "retry": "Try again",
+      "noMatch": "Nothing here right now",
+      "empty": "No QR payments yet today",
+      "emptyHint": "Choose Fonepay when taking a payment and the QR shows up on this phone.",
+      "more": "Show earlier",
+      "foundReview": "The guest paid, but a manager needs to decide what to do with it",
+      "unconfirmed": "Fonepay has not confirmed this payment yet"
+    }
+  },
+  "shop": {
+    "pageTitle": {
+      "shop": "Order online",
+      "book": "Book a table",
+      "order": "Your order",
+      "booking": "Your booking"
+    },
+    "retry": "Try again",
+    "notFound": "This page isn't available",
+    "notFoundHint": "Check the link, or call the café.",
+    "loadFailed": "Couldn't load the page. Check your connection and try again.",
+    "poweredBy": "Ordering by Aangan",
+    "service": {
+      "TAKEAWAY": "Takeaway",
+      "DELIVERY": "Delivery",
+      "BOOK": "Book a table"
+    },
+    "recent": {
+      "order": "Follow your order",
+      "booking": "See your booking"
+    },
+    "status": {
+      "CLOSED": "Closed right now, so you can't order yet.",
+      "PAUSED": "The kitchen is busy. Orders will open again soon.",
+      "takeaway": "Ready to collect in about {minutes} minutes.",
+      "deliveryCharge": "On its way in about {minutes} minutes. Delivery costs {price}.",
+      "deliveryFree": "On its way in about {minutes} minutes. Delivery is free.",
+      "smallest": "Smallest order {price}.",
+      "area": "Delivers to {area}."
+    },
+    "hours": {
+      "everyDay": "Every day",
+      "open": "{days}, {from} to {to}",
+      "allDay": "{days}, open all day"
+    },
+    "issue": {
+      "name": "Enter your name",
+      "phone": "Enter a phone number the café can call",
+      "address": "Enter where to bring the food",
+      "time": "Pick a time",
+      "tooLong": "This is too long"
+    },
+    "checkout": {
+      "title": {
+        "TAKEAWAY": "Your takeaway order",
+        "DELIVERY": "Your delivery order"
+      },
+      "hint": "The café confirms your order before cooking starts.",
+      "tooSmall": "Add {price} more to order delivery.",
+      "place": "Place order",
+      "deliveryCharge": "Delivery",
+      "total": "Total",
+      "plusVat": "Plus {rate}% VAT",
+      "pay": {
+        "TAKEAWAY": "Pay when you collect",
+        "DELIVERY": "Pay when it arrives"
+      }
+    },
+    "form": {
+      "name": "Your name",
+      "phone": "Phone number",
+      "phoneHint": "The café may call to confirm.",
+      "address": "Delivery address",
+      "addressHint": "Area, street and a landmark the rider will know.",
+      "note": "Note for the café",
+      "optional": "Optional",
+      "when": {
+        "TAKEAWAY": "When will you collect it?",
+        "DELIVERY": "When do you want it?"
+      },
+      "asap": "As soon as possible, about {minutes} minutes",
+      "guests": "How many people?",
+      "moreGuests": "For a bigger group, call the café.",
+      "fewer": "One fewer",
+      "more": "One more",
+      "day": "Day",
+      "time": "Time",
+      "noTimes": "No tables to book on this day. Pick another day.",
+      "bookingNote": "Anything the café should know?",
+      "bookingNoteHint": "A birthday, a child seat or a quiet corner."
+    },
+    "booking": {
+      "title": "Book a table",
+      "back": "Menu",
+      "off": "The café isn't taking bookings online. Please call them.",
+      "submit": "Ask for this table",
+      "hint": "Your table is held once the café confirms."
+    },
+    "cancel": {
+      "order": {
+        "ask": "Cancel order",
+        "title": "Cancel this order?"
+      },
+      "booking": {
+        "ask": "Cancel booking",
+        "title": "Cancel this booking?"
+      },
+      "hint": "The café will be told. You can't undo this.",
+      "keep": "Keep it"
+    },
+    "step": {
+      "WAITING": "Waiting for the café",
+      "PREPARING": "Being prepared",
+      "READY": "{type, select, DELIVERY {Ready for the rider} other {Ready to collect}}",
+      "ON_THE_WAY": "On the way",
+      "DONE": "{type, select, DELIVERY {Delivered} other {Collected}}"
+    },
+    "follow": {
+      "number": "Order",
+      "again": "Order again",
+      "cancelled": "Order cancelled",
+      "reason": "The café says: {reason}",
+      "wantedFor": "For {time}",
+      "headline": {
+        "WAITING": "Sent to the café",
+        "PREPARING": "Confirmed, being prepared",
+        "READY": "{type, select, DELIVERY {Ready for the rider} other {Ready to collect}}",
+        "ON_THE_WAY": "On its way to you",
+        "DONE": "{type, select, DELIVERY {Delivered} other {Collected}}",
+        "NOT_DELIVERED": "Couldn't be delivered",
+        "CANCELLED": "Order cancelled"
+      },
+      "hint": {
+        "WAITING": "This page updates when they confirm.",
+        "PREPARING": "The kitchen has your order.",
+        "READY": "{type, select, DELIVERY {It leaves shortly.} other {Show your order number at the counter.}}",
+        "ON_THE_WAY": "Keep your phone nearby.",
+        "DONE": "Enjoy your food.",
+        "NOT_DELIVERED": "Call the café to sort it out.",
+        "CANCELLED": "Nothing will be prepared."
+      },
+      "delivery": "Delivery",
+      "tax": "Tax and rounding",
+      "off": "Discount",
+      "address": "Delivering to",
+      "pay": {
+        "TAKEAWAY": "Pay at the counter",
+        "DELIVERY": "Pay on delivery"
+      }
+    },
+    "bookingFollow": {
+      "headline": {
+        "BOOKED": "Waiting for the café to confirm",
+        "CONFIRMED": "Your table is confirmed",
+        "SEATED": "You're seated",
+        "NO_SHOW": "This booking was missed",
+        "CANCELLED": "Booking cancelled",
+        "COMPLETED": "Thanks for coming"
+      },
+      "hint": {
+        "BOOKED": "This page updates when they answer. They may also call you.",
+        "CONFIRMED": "See you then. Call if you run late.",
+        "SEATED": "Enjoy your visit.",
+        "NO_SHOW": "Book again any time.",
+        "CANCELLED": "No table is held for you.",
+        "COMPLETED": "Book again any time."
+      },
+      "reason": "The café says: {reason}",
+      "for": "{count, plural, one {# person} other {# people}}, for {name}",
+      "cancelled": "Booking cancelled",
+      "seeMenu": "See the menu"
+    }
+  },
+  "onlinePause": {
+    "on": "Web orders on",
+    "pausedUntil": "Web orders paused until {time}",
+    "pauseFor": "Pause for {minutes} minutes",
+    "resume": "Take orders again",
+    "paused": "Web orders paused",
+    "resumed": "Taking web orders again"
+  },
+  "site": {
+    "nav": {
+      "menu": "Menu",
+      "book": "Book a table",
+      "visit": "Find us",
+      "order": "Order online",
+      "seeMenu": "See the menu"
+    },
+    "dishes": "From our menu",
+    "wholeMenu": "See the whole menu",
+    "about": "About us",
+    "photos": "Photos",
+    "photo": "Photo {number}",
+    "openNow": "Open now",
+    "closedNow": "Closed now",
+    "findUs": "Find us",
+    "directions": "Get directions",
+    "contact": "Contact",
+    "whatsapp": "WhatsApp",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "poweredBy": "Website by Aangan"
+  },
+  "stock": {
+    "title": "Stock",
+    "tabs": {
+      "count": "Daily count",
+      "requests": "Ask for items",
+      "waste": "Waste",
+      "receive": "Goods in"
+    },
+    "items": {
+      "add": "Add item",
+      "pick": "Pick an item",
+      "search": "Search items",
+      "none": "No item has that name.",
+      "amountOf": "Amount of {name}",
+      "remove": "Remove {name}"
+    },
+    "count": {
+      "store": "Store",
+      "about": "Count these and type what is really there. Leave a box empty if you cannot count it now.",
+      "countOf": "Counted amount of {name}",
+      "progress": "{done} of {total} counted",
+      "unreadable": "Use numbers, like 2 or 1.5.",
+      "submit": "Send count",
+      "sent": "Count sent",
+      "doneTitle": "Today's count is done",
+      "doneHint": "New items to count show up here tomorrow.",
+      "emptyTitle": "Nothing to count in this store",
+      "emptyHint": "Items show up here once the store holds stock.",
+      "full": "full",
+      "fullOf": "Full bottles of {name}",
+      "openOf": "Open bottle {number} of {name}",
+      "noOpen": "None open",
+      "openLevel": "Open, {tenth}/10 left",
+      "anotherOpen": "Another open bottle",
+      "anotherOpenOf": "Another open bottle of {name}"
+    },
+    "requests": {
+      "store": "Needed in",
+      "note": "Note",
+      "submit": "Send request",
+      "asked": "Request sent",
+      "earlier": "Earlier requests",
+      "empty": "Nothing asked for yet.",
+      "oneStoreTitle": "This branch has one store",
+      "oneStoreHint": "Requests move items between stores. A manager can add a kitchen or bar store in the back office.",
+      "for": "For {store}",
+      "askedBy": "{name}, {at}",
+      "statuses": {
+        "OPEN": "Waiting",
+        "SENT": "On the way",
+        "RECEIVED": "Received",
+        "DECLINED": "Declined",
+        "CANCELLED": "Cancelled"
+      },
+      "sentOf": "{sent} of {asked}",
+      "cancel": "Cancel request",
+      "cancelled": "Request cancelled",
+      "arrived": "It arrived",
+      "arrivalTitle": "Check what arrived",
+      "arrivalHint": "Change an amount if less came than was sent.",
+      "sent": "{quantity} sent",
+      "arrivedOf": "Amount of {name} that arrived",
+      "confirm": "Take it in",
+      "received": "Items taken in",
+      "tooMuch": "Each amount must be a number, and no more than was sent."
+    },
+    "waste": {
+      "about": "Write it down as it goes in the bin.",
+      "store": "Taken from",
+      "kind": "Reason",
+      "kinds": {
+        "SPOILED": "Went off",
+        "EXPIRED": "Past its date",
+        "BURNT": "Burnt or badly cooked",
+        "SPILLED": "Spilt or broken",
+        "STAFF_MEAL": "Staff meal",
+        "COMPLIMENTARY": "Given free",
+        "OTHER": "Something else"
+      },
+      "note": "Note",
+      "noteHint": "Say what happened, in at least 3 letters.",
+      "submit": "Record waste",
+      "done": "Waste recorded"
+    },
+    "receive": {
+      "about": "Tap the order the goods came for.",
+      "orderOn": "{number}, due {day}",
+      "emptyTitle": "No goods on the way",
+      "emptyHint": "Orders marked as sent in the back office show up here.",
+      "back": "All orders",
+      "checkHint": "Order {number}. Check each item against the bill.",
+      "store": "Put away in",
+      "due": "{quantity} to come",
+      "arrivedOf": "Amount of {name} that arrived",
+      "price": "Price per {unit}",
+      "expiresOn": "Good until",
+      "invoiceNo": "Bill number",
+      "vat": "VAT on the bill",
+      "vatHint": "Prices above are before VAT.",
+      "submit": "Take in goods",
+      "done": "Goods taken in",
+      "unreadable": "Check the amounts and prices.",
+      "photos": "Photo of the bill",
+      "photosHint": "Kept with the purchase, up to 6 photos."
+    }
+  },
+  "files": {
+    "add": "Add photo",
+    "photo": "Photo {number}",
+    "removePhoto": "Remove photo {number}"
+  },
+  "bookings": {
+    "add": "Add booking",
+    "addTitle": "New booking",
+    "editTitle": "Edit booking for {name}",
+    "previousDay": "Previous day",
+    "nextDay": "Next day",
+    "day": "Date",
+    "today": "Today",
+    "status": {
+      "BOOKED": "Booked",
+      "CONFIRMED": "Confirmed",
+      "SEATED": "Seated",
+      "COMPLETED": "Done",
+      "CANCELLED": "Cancelled",
+      "NO_SHOW": "No-show"
+    },
+    "move": {
+      "CONFIRMED": "Confirm",
+      "SEATED": "Seat guests",
+      "COMPLETED": "Mark done",
+      "CANCELLED": "Cancel booking",
+      "NO_SHOW": "Mark no-show"
+    },
+    "moved": {
+      "CONFIRMED": "{name} confirmed",
+      "SEATED": "{name} seated",
+      "COMPLETED": "{name} done",
+      "CANCELLED": "Booking for {name} cancelled",
+      "NO_SHOW": "{name} marked no-show"
+    },
+    "confirm": {
+      "CANCELLED": "Cancel the booking for {name}?",
+      "NO_SHOW": "Mark {name} as a no-show?"
+    },
+    "confirmDescription": "This cannot be undone, and the table is freed for others.",
+    "time": "Time",
+    "stay": "Stay",
+    "duration": "{minutes, select, 60 {1 hour} 90 {1½ hours} 120 {2 hours} 180 {3 hours} 240 {4 hours} other {{minutes} min}}",
+    "guestName": "Guest name",
+    "phone": "Phone",
+    "guests": "Guests",
+    "table": "Table",
+    "noTable": "Not set",
+    "tableHint": "Leave it to seat them wherever is free.",
+    "tableOption": "{name} ({seats, plural, one {# seat} other {# seats}})",
+    "depositRs": "Deposit to ask for (Rs)",
+    "note": "Note",
+    "saved": "Booking for {name} saved",
+    "online": "Online",
+    "cancelReason": "Reason the guest will see",
+    "cancelReasonHint": "They booked online and can see this on their phone.",
+    "deposit": {
+      "amount": "Amount (Rs)",
+      "pickMethod": "Pick a method",
+      "reference": "Reference",
+      "referenceHint": "The transaction number, if it was not cash.",
+      "take": {
+        "action": "Take deposit",
+        "title": "Deposit from {name}",
+        "description": "Held now: {amount}. It comes off their bill when they pay.",
+        "method": "Paid with",
+        "submit": "Take deposit",
+        "done": "Deposit of {amount} taken"
+      },
+      "return": {
+        "action": "Give deposit back",
+        "title": "Give {name} the deposit back",
+        "description": "Held now: {amount}.",
+        "method": "Paid back with",
+        "submit": "Give back",
+        "done": "{amount} given back"
+      },
+      "keep": {
+        "action": "Keep the deposit",
+        "title": "Keep the {amount} deposit?",
+        "description": "{name} will not get it back, and it counts as other income. This cannot be undone.",
+        "reason": "Reason",
+        "submit": "Keep deposit",
+        "done": "Deposit of {amount} kept"
+      },
+      "held": "{amount} deposit held",
+      "stillToPay": "{amount} deposit still to pay"
+    },
+    "title": "Bookings",
+    "retry": "Try again",
+    "edit": "Edit booking",
+    "moreFor": "More for {name}",
+    "goToTable": "Go to table",
+    "expected": "{bookings, plural, =0 {No one left to come} one {# booking to come, {guests, plural, one {# guest} other {# guests}}} other {# bookings to come, {guests} guests}}",
+    "party": "{guests, plural, one {# guest} other {# guests}}, no table yet",
+    "partyAt": "{guests, plural, one {# guest} other {# guests}}, table {table}",
+    "filter": {
+      "label": "Show",
+      "all": "All",
+      "expected": "To come",
+      "seated": "Seated",
+      "ended": "Finished",
+      "deposits": "Deposits held"
+    },
+    "empty": {
+      "title": "No bookings this day",
+      "description": "When someone calls to book, add it here so their table is held."
+    },
+    "noMatch": {
+      "title": "No bookings here",
+      "description": "Pick All to see the whole day."
+    },
+    "noDeposits": {
+      "title": "No deposits are held",
+      "description": "Deposits stay here until they pay a bill, are given back or are kept."
+    },
+    "seat": {
+      "title": "Seat {name}",
+      "description": "{guests, plural, one {# guest} other {# guests}}. Pick a free table.",
+      "table": "Table",
+      "seats": "{count, plural, one {# seat} other {# seats}}",
+      "noneFree": "No table is free right now. Clear one on the Tables screen first.",
+      "submit": "Seat and take order",
+      "done": "{name} seated"
+    }
+  },
+  "app": {
+    "less": "One fewer {name}",
+    "more": "One more {name}",
+    "back": "Back",
+    "search": "Search",
+    "clear": "Clear",
+    "signIn": {
+      "title": "Sign in",
+      "hint": "Use the email and password your owner or manager gave you.",
+      "email": "Email",
+      "password": "Password",
+      "show": "Show password",
+      "hide": "Hide password",
+      "submit": "Sign in",
+      "business": "Which business?",
+      "businessHint": "Your email is on more than one. You can switch by signing in again.",
+      "forgot": "Forgot password?"
+    },
+    "forgot": {
+      "title": "Reset your password",
+      "hint": "We'll email a link to choose a new password. It works for 30 minutes.",
+      "submit": "Send reset link",
+      "sent": "If {email} has an account, a link is on its way."
+    },
+    "account": {
+      "title": "Your account",
+      "branch": "Branch",
+      "branchHint": "Orders you take go to this branch.",
+      "switched": "Now working at {name}",
+      "language": "Language",
+      "theme": "Colours",
+      "themes": {
+        "system": "Automatic",
+        "day": "Light",
+        "night": "Dark"
+      },
+      "sound": "Alert sounds",
+      "soundHint": "A chime for new kitchen tickets and food that is ready.",
+      "name": "Name",
+      "phone": "Mobile",
+      "saved": "Profile saved",
+      "password": "Change password",
+      "current": "Current password",
+      "new": "New password",
+      "newHint": "At least 8 characters. You stay signed in here only.",
+      "changed": "Password changed",
+      "signOut": "Sign out",
+      "signOutTitle": "Sign out of this phone?",
+      "signOutWaiting": "{count, plural, one {# order has} other {# orders have}} not been sent yet and will be lost.",
+      "signOutHint": "You will need your email and password to come back."
+    },
+    "sections": "Sections",
+    "setup": "This phone"
+  }
+}

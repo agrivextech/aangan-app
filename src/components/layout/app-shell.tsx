@@ -1,0 +1,57 @@
+import { Stack } from 'expo-router';
+import { StyleSheet, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useTranslations } from 'use-intl';
+import { Button } from '@/components/ui/button';
+import { EmptyState } from '@/components/ui/empty-state';
+import { SkeletonList } from '@/components/ui/skeleton';
+import { useMe } from '@/features/auth';
+import { useLiveUpdates } from '@/features/live-updates';
+import { PlanBanner } from '@/features/plan';
+import { useErrorMessage } from '@/i18n/use-error-message';
+import { useOutboxSync } from '@/lib/offline/use-outbox';
+import { useColors } from '@/theme/use-colors';
+import { OfflineBanner } from './banners';
+
+/** Everything behind sign-in: live updates, saved orders going out, and the shared banners. */
+export function AppShell() {
+  const colors = useColors();
+  const { bottom } = useSafeAreaInsets();
+  const me = useMe();
+  useLiveUpdates(!!me.data);
+  useOutboxSync();
+  if (!me.data) return <Opening me={me} />;
+  return (
+    <View style={styles.fill}>
+      <View style={styles.fill}>
+        <Stack
+          screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.paper } }}
+        />
+      </View>
+      <View style={{ marginBottom: 0, paddingBottom: 0, maxHeight: bottom + 160 }}>
+        <PlanBanner />
+        <OfflineBanner />
+      </View>
+    </View>
+  );
+}
+
+function Opening({ me }: { me: ReturnType<typeof useMe> }) {
+  const t = useTranslations('common');
+  const errorMessage = useErrorMessage();
+  const { top } = useSafeAreaInsets();
+  return (
+    <View style={{ paddingTop: top }}>
+      {me.isError ? (
+        <EmptyState
+          title={errorMessage(me.error)}
+          action={<Button label={t('retry')} onPress={() => void me.refetch()} />}
+        />
+      ) : (
+        <SkeletonList />
+      )}
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({ fill: { flex: 1 } });
