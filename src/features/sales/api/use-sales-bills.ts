@@ -26,7 +26,8 @@ export function useSalesBills(query: BillQuery) {
         }),
       ),
     initialPageParam: 1,
-    getNextPageParam: ({ meta }) => (meta.page * meta.limit < meta.total ? meta.page + 1 : undefined),
+    getNextPageParam: ({ meta }) =>
+      meta.page * meta.limit < meta.total ? meta.page + 1 : undefined,
     placeholderData: keepPreviousData,
   });
 }
