@@ -15,6 +15,32 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before you start.
 
 After the API contract changes, run `npm run api:types`.
 
+## Alerts on a locked phone
+
+Alerts reach a closed app through Firebase. Without it everything else works and alerts show inside the app only.
+
+1. Create a Firebase project with an Android app named `com.agrivextech.aangan`.
+2. Put its `google-services.json` in this folder. Git ignores it.
+3. Give `aangan-api` the service account key as `FIREBASE_SERVICE_ACCOUNT`.
+
+## Receipt printers
+
+The app prints to an ESC/POS receipt printer over Wi-Fi, cable or Bluetooth. Each phone keeps its own printer under More, Receipt printer. The code that talks to the printer is Kotlin, in `modules/receipt-printer`.
+
+Receipts print in English letters. Nepali text is left out, because most receipt printers have no Devanagari letters.
+
+## Build an APK
+
+This needs JDK 17 or later and the Android SDK, with `ANDROID_HOME` set.
+
+1. Set `EXPO_PUBLIC_API_URL` in `.env.local` to an address the phones can reach.
+2. `npx expo prebuild --platform android --clean`
+3. `cd android && ./gradlew assembleRelease`
+
+The file is `android/app/build/outputs/apk/release/app-release.apk`. It is signed with the debug key, which is fine for trying it on your own phones. Google Play needs a build signed with your own key.
+
+The `android` folder is made by step 2, so change `app.json` or `app.config.js` instead of editing it.
+
 ## Check before a merge
 
 `npm run check` runs formatting, lint, types and tests.
