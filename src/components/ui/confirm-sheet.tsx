@@ -9,6 +9,8 @@ export interface ConfirmSheetProps {
   title: string;
   description?: string;
   confirmLabel: string;
+  /** Named for what stays, when a plain Cancel would read like the action itself. */
+  keepLabel?: string;
   isDanger?: boolean;
   isPending?: boolean;
   isDisabled?: boolean;
@@ -28,7 +30,12 @@ export function ConfirmSheet(props: ConfirmSheetProps) {
       description={props.description}
       footer={
         <>
-          <Button isWide variant="secondary" label={t('cancel')} onPress={props.onClose} />
+          <Button
+            isWide
+            variant="secondary"
+            label={props.keepLabel ?? t('cancel')}
+            onPress={props.onClose}
+          />
           <Button
             isWide
             variant={props.isDanger ? 'danger' : 'primary'}
