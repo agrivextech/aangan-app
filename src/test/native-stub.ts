@@ -6,3 +6,5 @@ export const randomUUID = () => crypto.randomUUID();
 const emitter = { addEventListener: () => () => undefined };
 export const AppState = emitter;
 export default emitter;
+
+export const requireOptionalNativeModule = () => null;

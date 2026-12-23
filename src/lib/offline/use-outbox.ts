@@ -3,7 +3,7 @@ import { useEffect, useSyncExternalStore } from 'react';
 import { flushOutbox, outboxStore } from './outbox';
 import { useOnline } from './use-online';
 
-const RETRY_MS = 20_000;
+const RETRY_MS = 5_000;
 
 export function useOutbox() {
   return useSyncExternalStore(outboxStore.subscribe, outboxStore.get, outboxStore.empty);
