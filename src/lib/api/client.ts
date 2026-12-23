@@ -10,7 +10,7 @@ interface Prepared {
   url: string;
   method: string;
   headers: Record<string, string>;
-  body?: string;
+  body?: string | FormData;
 }
 
 /** Read once up front, because a retry cannot read the same request body again. */
@@ -46,8 +46,7 @@ const signedOut = () =>
   });
 
 /** Sends the bearer token; on 401 refreshes once and retries, then ends the session. */
-async function authFetch(request: Request): Promise<Response> {
-  const prepared = await prepare(request);
+async function authSend(prepared: Prepared): Promise<Response> {
   const token = await getAccessToken();
   if (!token) return signedOut();
   const response = await send(prepared, token);
@@ -60,7 +59,16 @@ async function authFetch(request: Request): Promise<Response> {
   return retried;
 }
 
-export const api = createClient<paths>({ baseUrl: API_URL, fetch: authFetch });
+export const api = createClient<paths>({
+  baseUrl: API_URL,
+  fetch: async (request) => authSend(await prepare(request)),
+});
+
+/** Sends files. A form cannot be read back out of a request, so it goes out untouched. */
+export const sendForm =
+  (body: FormData) =>
+  ({ url, method }: Request): Promise<Response> =>
+    authSend({ url, method, headers: {}, body });
 
 /** For signing in and resetting a password: no token to send yet. */
 export const publicApi = createClient<paths>({
