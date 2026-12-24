@@ -25,6 +25,16 @@ End shift, under More, signs out but keeps the sign-in on the phone for 30 days,
 
 It is meant for a person's own phone: Android says that a saved fingerprint matched, not whose it was. Shared tablets should use Remove from this phone.
 
+## Clocking in
+
+Staff clock in and out under More, Attendance, once a manager turns it on for the branch. The app asks for the phone's fingerprint, face or PIN, reads where the phone is and which Wi-Fi it is on, and the API decides. Only the API's clock counts, so it needs a connection.
+
+- A manager sets a branch up standing in the café: save the place, add the Wi-Fi, turn it on. Being on the café Wi-Fi is enough by itself. Otherwise the phone has to be near the café, unless the branch allows the Wi-Fi only.
+- Each person has one phone. The first counts at once; another one, or a phone someone else also clocks in on, waits for a manager.
+- Android tells the app when another app makes up the location, and the API refuses those. A modified phone can still lie about its place or its Wi-Fi, so this makes cheating hard, not impossible. An attendance machine is stricter.
+
+Location is read only while clocking in or setting a branch up, never in the background, and the API keeps only the distance and the Wi-Fi's name.
+
 ## Alerts on a locked phone
 
 Alerts reach a closed app through Firebase. Without it everything else works and alerts show inside the app only.

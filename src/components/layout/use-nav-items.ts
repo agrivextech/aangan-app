@@ -8,7 +8,10 @@ export function useNavItems(items: NavItem[]): NavItem[] {
   const can = useCan();
   const hasQr = !!useQrMethods(can('payment.take')).data?.length;
   return useMemo(
-    () => items.filter(({ permission, needsQr }) => can(permission) && (!needsQr || hasQr)),
+    () =>
+      items.filter(
+        ({ permission, needsQr }) => (!permission || can(permission)) && (!needsQr || hasQr),
+      ),
     [items, can, hasQr],
   );
 }

@@ -55,6 +55,14 @@
         }
       ],
       [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": false,
+          "locationAlwaysPermission": false,
+          "locationAlwaysAndWhenInUsePermission": false
+        }
+      ],
+      [
         "expo-notifications",
         {
           "icon": "./assets/notification-icon.png",

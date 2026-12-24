@@ -3076,6 +3076,166 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/attendance/clock/days": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ClockController_days"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/clock/phone": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ClockController_registerPhone"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/clock/phone-punch": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ClockController_punchOnPhone"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/phone-clock": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PhonesController_rules"];
+        put: operations["PhonesController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/phone-clock/place": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["PhonesController_setPlace"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/phone-clock/wifis": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PhonesController_addWifi"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/phone-clock/wifis/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["PhonesController_removeWifi"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/phones": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PhonesController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/phones/{id}/approve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PhonesController_approve"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/phones/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["PhonesController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/salary/months/{month}": {
         parameters: {
             query?: never;
@@ -9160,11 +9320,15 @@ export interface components {
             /** Format: date-time */
             punchedAt: string;
             /** @enum {string} */
-            source: "MACHINE" | "POS" | "MANUAL";
+            source: "MACHINE" | "POS" | "MANUAL" | "PHONE";
             machine: string | null;
             reason: string | null;
             /** @description Who added it by hand */
             addedBy: string | null;
+            /** @description On a phone: the café Wi-Fi it was on */
+            wifiName: string | null;
+            /** @description On a phone: metres from the café */
+            distanceMeters: number | null;
         };
         LeaveDto: {
             id: string;
@@ -9338,6 +9502,95 @@ export interface components {
             workedMinutes: number;
             /** @description Punches are taken by a machine here */
             usesMachine: boolean;
+            /** @description People may clock in on their own phones here */
+            usesPhone: boolean;
+            /** @description A phone of theirs waits for a manager */
+            isPhoneWaiting: boolean;
+        };
+        MyAttendanceDto: {
+            /** @example 2026-12-16 */
+            from: string;
+            /** @example 2027-01-14 */
+            to: string;
+            /**
+             * @description The working day going on now at this branch
+             * @example 2026-12-23
+             */
+            today: string;
+            days: components["schemas"]["AttendanceDayDto"][];
+            totals: components["schemas"]["AttendanceTotalsDto"];
+        };
+        SetUpPhoneDto: {
+            /** @description Made once by the app on this phone */
+            phoneId: string;
+            /** @example samsung SM-A155F */
+            name: string;
+        };
+        PhoneKeyDto: {
+            /** @description Shown once; the phone keeps it locked away */
+            key: string;
+            /** @description False until a manager approves this phone */
+            isApproved: boolean;
+        };
+        PhonePunchDto: {
+            key: string;
+            latitude?: number;
+            longitude?: number;
+            /** @description Metres it may be off by */
+            accuracy?: number;
+            /** @description An app on the phone makes it up */
+            isFake?: boolean;
+            wifiBssid?: string;
+        };
+        CafePlaceDto: {
+            latitude: number;
+            longitude: number;
+        };
+        CafeWifiDto: {
+            id: string;
+            name: string;
+        };
+        PhoneClockDto: {
+            /** @description Staff may clock in and out on their phones */
+            isOn: boolean;
+            /** @description How near the café counts as there */
+            radiusMeters: number;
+            /** @description Being near is not enough: only on its Wi-Fi */
+            needsWifi: boolean;
+            place: components["schemas"]["CafePlaceDto"] | null;
+            wifis: components["schemas"]["CafeWifiDto"][];
+        };
+        SavePhoneClockDto: {
+            /** @description Staff may clock in and out on their phones */
+            isOn: boolean;
+            /** @description How near the café counts as there */
+            radiusMeters: number;
+            /** @description Being near is not enough: only on its Wi-Fi */
+            needsWifi: boolean;
+        };
+        AddWifiDto: {
+            /** @example Himal Cafe */
+            name: string;
+            /**
+             * @description The router's
+             * @example a4:2b:b0:11:22:33
+             */
+            bssid: string;
+        };
+        StaffPhoneDto: {
+            id: string;
+            userId: string;
+            /** @description Whose it is */
+            staff: string;
+            /** @description Make and model */
+            name: string;
+            isApproved: boolean;
+            /** @description Someone else who clocks in on the same phone */
+            sharedWith: string | null;
+            /** Format: date-time */
+            addedAt: string;
+            /** Format: date-time */
+            lastUsedAt: string | null;
         };
         SalaryAdjustmentDto: {
             /** @description Null once the month is final */
@@ -18522,6 +18775,244 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["ClockDto"];
                 };
+            };
+        };
+    };
+    ClockController_days: {
+        parameters: {
+            query?: {
+                /** @description Default the signed-in branch */
+                branchId?: string;
+                /** @description Default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MyAttendanceDto"];
+                };
+            };
+        };
+    };
+    ClockController_registerPhone: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetUpPhoneDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PhoneKeyDto"];
+                };
+            };
+        };
+    };
+    ClockController_punchOnPhone: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PhonePunchDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ClockDto"];
+                };
+            };
+        };
+    };
+    PhonesController_rules: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PhoneClockDto"];
+                };
+            };
+        };
+    };
+    PhonesController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SavePhoneClockDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PhoneClockDto"];
+                };
+            };
+        };
+    };
+    PhonesController_setPlace: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CafePlaceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PhoneClockDto"];
+                };
+            };
+        };
+    };
+    PhonesController_addWifi: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddWifiDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PhoneClockDto"];
+                };
+            };
+        };
+    };
+    PhonesController_removeWifi: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PhoneClockDto"];
+                };
+            };
+        };
+    };
+    PhonesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StaffPhoneDto"][];
+                };
+            };
+        };
+    };
+    PhonesController_approve: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    PhonesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };
