@@ -3,9 +3,9 @@ import { View } from 'react-native';
 import { useTranslations } from 'use-intl';
 import { DateField } from '@/components/ui/date-picker';
 import { IconButton } from '@/components/ui/icon-button';
+import { Controls } from '@/components/ui/controls';
 import { Row } from '@/components/ui/stack';
 import { addDays } from '@/lib/format/kathmandu-time';
-import { space } from '@/theme/tokens';
 
 export interface DayPickerProps {
   date: string;
@@ -16,22 +16,24 @@ export interface DayPickerProps {
 export function DayPicker({ date, onChange }: DayPickerProps) {
   const t = useTranslations('bookings');
   return (
-    <Row gap={2} style={{ paddingHorizontal: space(4) }}>
-      <IconButton
-        hasBorder
-        icon={ChevronLeft}
-        label={t('previousDay')}
-        onPress={() => onChange(addDays(date, -1))}
-      />
-      <View style={{ flex: 1 }}>
-        <DateField label={t('day')} value={date} onChange={onChange} />
-      </View>
-      <IconButton
-        hasBorder
-        icon={ChevronRight}
-        label={t('nextDay')}
-        onPress={() => onChange(addDays(date, 1))}
-      />
-    </Row>
+    <Controls>
+      <Row gap={2}>
+        <IconButton
+          hasBorder
+          icon={ChevronLeft}
+          label={t('previousDay')}
+          onPress={() => onChange(addDays(date, -1))}
+        />
+        <View style={{ flex: 1 }}>
+          <DateField label={t('day')} value={date} onChange={onChange} />
+        </View>
+        <IconButton
+          hasBorder
+          icon={ChevronRight}
+          label={t('nextDay')}
+          onPress={() => onChange(addDays(date, 1))}
+        />
+      </Row>
+    </Controls>
   );
 }

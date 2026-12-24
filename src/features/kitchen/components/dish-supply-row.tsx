@@ -74,7 +74,7 @@ function LeftInput({ dish, name }: { dish: PosItem; name: string }) {
 }
 
 const styles = StyleSheet.create({
-  row: { borderBottomWidth: 1, paddingVertical: space(2.5) },
+  row: { borderBottomWidth: 1, paddingVertical: space(2.5), marginRight: space(2) },
   left: { width: 92 },
   action: { width: 118, paddingHorizontal: space(1) },
 });

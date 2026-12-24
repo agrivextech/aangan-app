@@ -2,6 +2,7 @@ import { useTranslations } from 'use-intl';
 import { ShareRows } from '@/components/charts/share-rows';
 import { Panel, PanelHeader } from '@/components/ui/panel';
 import { Stack } from '@/components/ui/stack';
+import { PanelColumns } from '@/components/ui/panel-columns';
 import { StatGrid, StatTile } from '@/components/ui/stat-tile';
 import { formatMoney } from '@/lib/format/money';
 import { useCategoriesReport, useSalesReport } from '../api/use-sales-reports';
@@ -16,19 +17,21 @@ export function SalesReport({ range }: { range: ReportRange }) {
   return (
     <>
       <SalesStats range={range} />
-      <SalesTrend range={range} />
-      <ReportPanel title={t('title')} about={t('about')} rows={data}>
-        {(rows) => (
-          <ShareRows
-            rows={rows.map(({ category, amount, quantity }) => ({
-              key: category,
-              name: category,
-              amount,
-              detail: `${t('sold')} ${quantity}`,
-            }))}
-          />
-        )}
-      </ReportPanel>
+      <PanelColumns>
+        <SalesTrend range={range} />
+        <ReportPanel title={t('title')} about={t('about')} rows={data}>
+          {(rows) => (
+            <ShareRows
+              rows={rows.map(({ category, amount, quantity }) => ({
+                key: category,
+                name: category,
+                amount,
+                detail: `${t('sold')} ${quantity}`,
+              }))}
+            />
+          )}
+        </ReportPanel>
+      </PanelColumns>
     </>
   );
 }

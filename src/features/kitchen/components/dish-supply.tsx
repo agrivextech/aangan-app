@@ -1,13 +1,12 @@
 import { useState } from 'react';
-import { FlatList } from 'react-native';
 import { useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
+import { CardList } from '@/components/ui/card-list';
+import { Controls } from '@/components/ui/controls';
 import { EmptyState } from '@/components/ui/empty-state';
 import { SearchBox } from '@/components/ui/search-box';
-import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
 import { usePosMenu } from '@/features/menu';
-import { space } from '@/theme/tokens';
 import { supplyList } from '../lib/dish-supply';
 import { DishSupplyRow } from './dish-supply-row';
 
@@ -18,7 +17,7 @@ export function DishSupply({ stationId }: { stationId: string | null }) {
   const menu = usePosMenu('DINE_IN');
   return (
     <>
-      <Stack gap={2} style={{ paddingHorizontal: space(4), paddingBottom: space(3) }}>
+      <Controls>
         <Txt size="sm" tone="inkMuted">
           {t('about')}
         </Txt>
@@ -28,16 +27,13 @@ export function DishSupply({ stationId }: { stationId: string | null }) {
           value={query}
           onChange={setQuery}
         />
-      </Stack>
+      </Controls>
       <QueryView query={menu}>
         {({ items }) => (
-          <FlatList
-            data={supplyList(items, stationId, query)}
-            keyExtractor={(dish) => dish.id}
-            renderItem={({ item }) => <DishSupplyRow dish={item} />}
-            ListEmptyComponent={<EmptyState title={t('noMatch')} />}
-            keyboardShouldPersistTaps="handled"
-            contentContainerStyle={{ paddingHorizontal: space(4), paddingBottom: space(4) }}
+          <CardList
+            items={supplyList(items, stationId, query)}
+            renderCard={(item) => <DishSupplyRow dish={item} />}
+            empty={<EmptyState title={t('noMatch')} />}
           />
         )}
       </QueryView>

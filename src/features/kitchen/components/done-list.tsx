@@ -1,9 +1,10 @@
 import type { UseQueryResult } from '@tanstack/react-query';
 import { RotateCcw } from 'lucide-react-native';
-import { FlatList, StyleSheet } from 'react-native';
+import { StyleSheet } from 'react-native';
 import { useFormatter, useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
 import { Button } from '@/components/ui/button';
+import { CardList } from '@/components/ui/card-list';
 import { EmptyState } from '@/components/ui/empty-state';
 import { Row, Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
@@ -22,16 +23,10 @@ export function DoneList({ query }: { query: UseQueryResult<Kot[]> }) {
   return (
     <QueryView query={query}>
       {(tickets) => (
-        <FlatList
-          data={tickets}
-          keyExtractor={(kot) => kot.id}
-          renderItem={({ item }) => <DoneCard kot={item} />}
-          ListEmptyComponent={<EmptyState title={t('emptyTitle')} description={t('emptyHint')} />}
-          contentContainerStyle={{
-            gap: space(2.5),
-            paddingHorizontal: space(4),
-            paddingBottom: space(4),
-          }}
+        <CardList
+          items={tickets}
+          renderCard={(item) => <DoneCard kot={item} />}
+          empty={<EmptyState title={t('emptyTitle')} description={t('emptyHint')} />}
         />
       )}
     </QueryView>
@@ -91,5 +86,5 @@ function DoneTimes({ kot }: { kot: Kot }) {
 }
 
 const styles = StyleSheet.create({
-  card: { borderWidth: 1, borderRadius: radius.md, padding: space(3.5) },
+  card: { flexGrow: 1, borderWidth: 1, borderRadius: radius.md, padding: space(3.5) },
 });

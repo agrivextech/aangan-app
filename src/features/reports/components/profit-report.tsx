@@ -4,6 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { Note } from '@/components/ui/note';
 import { Row, Stack } from '@/components/ui/stack';
 import { StatGrid, StatTile } from '@/components/ui/stat-tile';
+import { PanelColumns } from '@/components/ui/panel-columns';
 import { Txt } from '@/components/ui/txt';
 import { formatMoney } from '@/lib/format/money';
 import { space } from '@/theme/tokens';
@@ -29,22 +30,26 @@ export function ProfitReport({ range }: { range: ReportRange }) {
       {report?.uncostedSales ? (
         <Note tone="warning" text={t('uncosted', { amount: formatMoney(report.uncostedSales) })} />
       ) : null}
-      <ReportPanel
-        title={t('statement.title')}
-        about={t('statement.about')}
-        rows={report && statementOf(report)}
-      >
-        {(lines) => (
-          <Stack gap={2} pad={4}>
-            {lines.map((line) => (
-              <StatementRow key={line.label ?? line.key} line={line} />
-            ))}
-          </Stack>
-        )}
-      </ReportPanel>
-      <ReportPanel title={t('dishes.title')} about={t('dishes.about')} rows={dishes}>
-        {(rows) => rows.map((dish) => <MarginRow key={dish.menuItemId ?? dish.name} dish={dish} />)}
-      </ReportPanel>
+      <PanelColumns>
+        <ReportPanel
+          title={t('statement.title')}
+          about={t('statement.about')}
+          rows={report && statementOf(report)}
+        >
+          {(lines) => (
+            <Stack gap={2} pad={4}>
+              {lines.map((line) => (
+                <StatementRow key={line.label ?? line.key} line={line} />
+              ))}
+            </Stack>
+          )}
+        </ReportPanel>
+        <ReportPanel title={t('dishes.title')} about={t('dishes.about')} rows={dishes}>
+          {(rows) =>
+            rows.map((dish) => <MarginRow key={dish.menuItemId ?? dish.name} dish={dish} />)
+          }
+        </ReportPanel>
+      </PanelColumns>
     </>
   );
 }

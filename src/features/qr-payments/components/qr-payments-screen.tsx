@@ -1,11 +1,11 @@
 import { useState } from 'react';
-import { FlatList } from 'react-native';
 import { useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
 import { Screen } from '@/components/layout/screen';
 import { Amount } from '@/components/ui/amount';
 import { Button } from '@/components/ui/button';
 import { ChipGroup } from '@/components/ui/chip-group';
+import { CardList } from '@/components/ui/card-list';
 import { EmptyState } from '@/components/ui/empty-state';
 import { Row } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
@@ -72,19 +72,17 @@ function QrList({ status }: { status: QrStatus | null }) {
   return (
     <QueryView query={query}>
       {({ pages }) => (
-        <FlatList
-          data={pages.flatMap((page) => page.data)}
-          keyExtractor={(qr) => qr.id}
-          renderItem={({ item }) => <QrRow qr={item} />}
-          contentContainerStyle={{ gap: space(2.5), padding: space(4) }}
-          ListEmptyComponent={
+        <CardList
+          items={pages.flatMap((page) => page.data)}
+          renderCard={(item) => <QrRow qr={item} />}
+          empty={
             status ? (
               <EmptyState title={t('noMatch')} />
             ) : (
               <EmptyState title={t('empty')} description={t('emptyHint')} />
             )
           }
-          ListFooterComponent={
+          footer={
             query.hasNextPage ? (
               <Button
                 variant="secondary"

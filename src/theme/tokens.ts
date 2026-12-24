@@ -3,6 +3,9 @@ export const space = (steps: number) => steps * 4;
 
 export const radius = { sm: 4, md: 6, lg: 10 } as const;
 
+/** The widest a form or a row of controls gets before it is hard to read across. */
+export const measure = { page: 720, controls: 560 } as const;
+
 export const type = {
   xs: { fontSize: 12, lineHeight: 16 },
   sm: { fontSize: 13, lineHeight: 18 },

@@ -25,7 +25,7 @@ export interface ColumnChartProps {
 
 const PLOT_HEIGHT = 150;
 const GRID_LINES = 4;
-const AXIS_LABELS = 8;
+const LABEL_WIDTH = 44;
 
 /** One column per hour or day. Tapping one reads it out; the highest is read out first. */
 export function ColumnChart({ label, points, empty }: ColumnChartProps) {
@@ -112,13 +112,17 @@ function Column({ point, top, isPicked, onPick }: ColumnProps) {
 }
 
 function AxisLabels({ points }: { points: ColumnPoint[] }) {
-  const step = labelStep(points.length, AXIS_LABELS);
+  const [width, setWidth] = useState(0);
+  const step = labelStep(
+    points.length,
+    Math.max(1, Math.floor((width - TICK_WIDTH) / LABEL_WIDTH)),
+  );
   return (
-    <Row style={styles.axis}>
+    <Row style={styles.axis} onLayout={(event) => setWidth(event.nativeEvent.layout.width)}>
       {points.map((point, index) => (
         <View key={point.key} style={styles.column}>
-          {index % step === 0 ? (
-            <Txt size="xs" tone="inkMuted" isNumeric numberOfLines={1} style={styles.label}>
+          {width && index % step === 0 ? (
+            <Txt size="xs" tone="inkMuted" isNumeric style={styles.label}>
               {point.label}
             </Txt>
           ) : null}
@@ -138,5 +142,6 @@ const styles = StyleSheet.create({
   column: { flex: 1, height: '100%', justifyContent: 'flex-end', alignItems: 'center' },
   bar: { width: '72%', maxWidth: 28, borderTopLeftRadius: 3, borderTopRightRadius: 3 },
   // Wider than its column, so a date is not cut to its first letter.
-  label: { width: 40, textAlign: 'center' },
+  // flexShrink 0, or a narrow column squeezes it back.
+  label: { width: LABEL_WIDTH, flexShrink: 0, textAlign: 'center' },
 });

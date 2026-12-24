@@ -6,6 +6,7 @@ import { ShareRows } from '@/components/charts/share-rows';
 import { Screen } from '@/components/layout/screen';
 import { Button } from '@/components/ui/button';
 import { Panel, PanelHeader } from '@/components/ui/panel';
+import { PanelColumns } from '@/components/ui/panel-columns';
 import { ScrollBody } from '@/components/ui/scroll-body';
 import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
@@ -35,16 +36,18 @@ export function TodayScreen({ actions }: { actions?: ReactNode }) {
   const today = kathmanduToday();
   return (
     <Screen title={me?.branch.name ?? ''} actions={actions}>
-      <ScrollBody {...pull}>
+      <ScrollBody isFull {...pull}>
         <TodayStats />
-        <AttentionList />
-        <ChartPanel title={t('hourly.title')} about={t('hourly.about')}>
-          <HourlySalesChart range={presetRange('today')} />
-        </ChartPanel>
-        <TopDishes />
-        <ChartPanel title={t('daily.title', { days: TREND_DAYS })} about={t('daily.about')}>
-          <DailySalesChart range={{ from: addDays(today, 1 - TREND_DAYS), to: today }} />
-        </ChartPanel>
+        <PanelColumns>
+          <AttentionList />
+          <ChartPanel title={t('hourly.title')} about={t('hourly.about')}>
+            <HourlySalesChart range={presetRange('today')} />
+          </ChartPanel>
+          <TopDishes />
+          <ChartPanel title={t('daily.title', { days: TREND_DAYS })} about={t('daily.about')}>
+            <DailySalesChart range={{ from: addDays(today, 1 - TREND_DAYS), to: today }} />
+          </ChartPanel>
+        </PanelColumns>
         <Button
           variant="secondary"
           size="lg"

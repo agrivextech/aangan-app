@@ -1,10 +1,11 @@
 import { useState } from 'react';
+import { StyleSheet } from 'react-native';
 import { useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
 import { EmptyState } from '@/components/ui/empty-state';
 import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
-import { space } from '@/theme/tokens';
+import { measure, space } from '@/theme/tokens';
 import { useCountSheet } from '../../api/use-shelf';
 import { useCountForm } from '../../hooks/use-count-form';
 import { NO_BOTTLES, type CountEntry } from '../../lib/bottle-count';
@@ -22,7 +23,7 @@ export function CountTab({ shelf }: { shelf: Shelf }) {
   const sheet = useCountSheet(storeId);
   return (
     <>
-      <Stack style={{ paddingHorizontal: space(4) }}>
+      <Stack style={styles.store}>
         <StoreField
           label={t('store')}
           stores={shelf.stores}
@@ -104,3 +105,12 @@ function CountRow({ item, entry, onChange }: CountRowProps) {
     </ItemRow>
   );
 }
+
+const styles = StyleSheet.create({
+  store: {
+    width: '100%',
+    maxWidth: measure.page,
+    alignSelf: 'center',
+    paddingHorizontal: space(4),
+  },
+});

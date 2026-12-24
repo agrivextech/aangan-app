@@ -1,3 +1,4 @@
+import { PanelColumns } from '@/components/ui/panel-columns';
 import { useTranslations } from 'use-intl';
 import { ShareRows } from '@/components/charts/share-rows';
 import { formatMoney } from '@/lib/format/money';
@@ -8,10 +9,10 @@ import { ReportPanel } from './report-panel';
 /** How guests paid, and what was let go. */
 export function MoneyReport({ range }: { range: ReportRange }) {
   return (
-    <>
+    <PanelColumns>
       <PaymentRows range={range} />
       <DiscountRows range={range} />
-    </>
+    </PanelColumns>
   );
 }
 

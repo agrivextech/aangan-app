@@ -1,5 +1,6 @@
 import type { ReactElement } from 'react';
-import { FlatList, useWindowDimensions, View, type RefreshControlProps } from 'react-native';
+import { FlatList, View, type RefreshControlProps } from 'react-native';
+import { useContentWidth } from '@/hooks/use-content-width';
 import { space } from '@/theme/tokens';
 
 const TILE_WIDTH = 168;
@@ -17,8 +18,8 @@ export interface TileGridProps<T extends { id: string }> {
 /** As many equal columns as fit. Only tiles near the screen are drawn, so long menus stay quick. */
 export function TileGrid<T extends { id: string }>(props: TileGridProps<T>) {
   const { items, renderTile, header, empty, refreshControl } = props;
-  const screen = useWindowDimensions();
-  const columns = Math.max(2, Math.floor((props.width ?? screen.width) / TILE_WIDTH));
+  const screen = useContentWidth();
+  const columns = Math.max(2, Math.floor((props.width ?? screen) / TILE_WIDTH));
   return (
     <FlatList
       key={columns}

@@ -1,10 +1,12 @@
 import type { UseQueryResult } from '@tanstack/react-query';
-import { RefreshControl, ScrollView, useWindowDimensions } from 'react-native';
+import { RefreshControl, ScrollView } from 'react-native';
 import { useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
 import { EmptyState } from '@/components/ui/empty-state';
 import { Row, Stack } from '@/components/ui/stack';
 import { usePullRefresh } from '@/hooks/use-pull-refresh';
+import { useColumnCount } from '@/hooks/use-content-width';
+import { dealInto } from '@/lib/utils/columns';
 import { space } from '@/theme/tokens';
 import { useColors } from '@/theme/use-colors';
 import type { Kot } from '../types';
@@ -48,11 +50,7 @@ export function TicketBoard({ query }: { query: UseQueryResult<Kot[]> }) {
 
 /** Dealt left to right, so the oldest tickets stay along the top. */
 function TicketColumns({ tickets }: { tickets: Kot[] }) {
-  const { width } = useWindowDimensions();
-  const count = Math.max(1, Math.floor(width / TICKET_WIDTH));
-  const columns = Array.from({ length: count }, (_, i) =>
-    tickets.filter((_ticket, index) => index % count === i),
-  );
+  const columns = dealInto(tickets, useColumnCount(TICKET_WIDTH));
   return (
     <Row gap={3} align="flex-start">
       {columns.map((column, index) => (

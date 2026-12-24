@@ -1,13 +1,14 @@
 import { ChevronLeft } from 'lucide-react-native';
 import { useRouter, type Href } from 'expo-router';
-import type { ReactNode } from 'react';
+import { use, type ReactNode } from 'react';
 import { KeyboardAvoidingView, StyleSheet } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslations } from 'use-intl';
 import { IconButton } from '@/components/ui/icon-button';
 import { Row, Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
-import { space } from '@/theme/tokens';
+import { BesideRail } from '@/hooks/use-content-width';
+import { measure, space } from '@/theme/tokens';
 import { useColors } from '@/theme/use-colors';
 
 export interface ScreenProps {
@@ -26,10 +27,13 @@ export interface ScreenProps {
 /** Every screen: a title bar, the content, and actions kept above the keyboard. */
 export function Screen({ footer, children, ...bar }: ScreenProps) {
   const colors = useColors();
+  const { left, right } = useSafeAreaInsets();
+  // Beside the rail, the rail has already stepped clear of the camera.
+  const paddingLeft = use(BesideRail) ? 0 : left;
   return (
     <KeyboardAvoidingView
       behavior="padding"
-      style={[styles.fill, { backgroundColor: colors.paper }]}
+      style={[styles.fill, { backgroundColor: colors.paper, paddingLeft, paddingRight: right }]}
     >
       <TitleBar {...bar} />
       <Stack style={styles.fill}>{children}</Stack>
@@ -77,14 +81,15 @@ export function ScreenFooter({ children }: { children: ReactNode }) {
   const { bottom } = useSafeAreaInsets();
   return (
     <Stack
-      gap={2}
       style={[
         styles.footer,
         { backgroundColor: colors.surface, borderColor: colors.line },
         { paddingBottom: bottom + space(3) },
       ]}
     >
-      {children}
+      <Stack gap={2} style={styles.footerBody}>
+        {children}
+      </Stack>
     </Stack>
   );
 }
@@ -95,5 +100,6 @@ const styles = StyleSheet.create({
   withBack: { paddingLeft: space(1) },
   withoutBack: { paddingLeft: space(4) },
   titles: { minHeight: 58, justifyContent: 'center' },
+  footerBody: { width: '100%', maxWidth: measure.page, alignSelf: 'center' },
   footer: { borderTopWidth: 1, paddingHorizontal: space(4), paddingTop: space(3) },
 });

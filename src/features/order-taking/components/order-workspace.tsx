@@ -24,8 +24,8 @@ import { TicketBar } from './ticket/ticket-bar';
 import { TicketPanel } from './ticket/ticket-panel';
 
 /** From this width the ticket stays open beside the menu, as on a tablet. */
-const SIDE_BY_SIDE = 840;
-const TICKET_WIDTH = 380;
+const SIDE_BY_SIDE = 768;
+const TICKET_WIDTH = 360;
 
 export interface OrderWorkspaceProps {
   target: OrderTarget;
