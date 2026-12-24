@@ -204,7 +204,20 @@
     "CODE_WRONG": "That code is wrong or already used. Wait for the next one and try again.",
     "CODE_LOCKED": "Too many wrong codes. Try again in 15 minutes.",
     "CODE_REQUIRED": "Enter the code from your authenticator app.",
-    "APPROVAL_NOT_FOUND": "Someone has already approved this, or it was changed."
+    "APPROVAL_NOT_FOUND": "Someone has already approved this, or it was changed.",
+    "PHONE_CLOCK_OFF": "Clocking in on phones is turned off at this branch.",
+    "PHONE_CLOCK_NEEDS_PLACE": "Save where the café is, or add its Wi-Fi, before turning this on.",
+    "PHONE_CLOCK_NEEDS_WIFI": "Add the café Wi-Fi first.",
+    "PHONE_UNKNOWN": "This phone is not set up for attendance. Try again.",
+    "PHONE_WAITING": "This phone is new for you, so a manager has to approve it first. They have been told.",
+    "PHONE_NOT_FOUND": "This phone is no longer on the list.",
+    "PUNCH_NEEDS_WIFI": "Connect to the café Wi-Fi, then try again.",
+    "PUNCH_TOO_FAR": "You are too far from the café. Try again when you are there.",
+    "PUNCH_PLACE_UNSURE": "Your phone can't tell where it is. Turn on location, allow the precise one, and try near a window.",
+    "PUNCH_PLACE_FAKE": "An app on this phone is making up its location. Turn that off and try again.",
+    "LOCATION_DENIED": "Allow location for Aangan in this phone's settings, so it can tell that you are at the café.",
+    "WIFI_NOT_FOUND": "This phone is not on Wi-Fi, or its location is off. Turn both on and try again.",
+    "PHONE_LOCK_NEEDED": "Add a fingerprint, face or PIN in this phone's settings first."
   },
   "form": {
     "required": "Fill this in.",
@@ -270,7 +283,8 @@
       "reports": "Reports",
       "bills": "Sales bills",
       "printer": "Receipt printer",
-      "approvals": "Approvals"
+      "approvals": "Approvals",
+      "attendance": "Attendance"
     },
     "officeTitle": "Your work is in the back office",
     "officeHint": "Accounts, reports and staff records are kept there. Open it on a computer to do your work.",
@@ -1244,7 +1258,8 @@
       "purchase_price_rise": "Price rise",
       "expense_due": "Payment due",
       "qr_payment_review": "QR payment",
-      "approval_waiting": "Approval"
+      "approval_waiting": "Approval",
+      "attendance_new_phone": "New phone"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {
@@ -1286,7 +1301,7 @@
       },
       "other": {
         "label": "Everything else",
-        "detail": "Printing trouble and low ratings"
+        "detail": "Printing trouble, low ratings and new phones for attendance"
       }
     }
   },
@@ -2255,5 +2270,78 @@
     },
     "empty": "Nothing is waiting",
     "emptyHint": "Orders, expenses and drawer differences above your limits show up here."
+  },
+  "attendance": {
+    "title": "Attendance",
+    "inSince": "You are in since {time}",
+    "outSince": "You clocked out at {time}",
+    "notIn": "You have not clocked in today",
+    "workedToday": "Worked today: {time}",
+    "clockIn": "Clock in",
+    "clockOut": "Clock out",
+    "clockedIn": "Clocked in at {time}",
+    "clockedOut": "Clocked out at {time}",
+    "howItWorks": "Uses your fingerprint or face, and works only at the café.",
+    "looking": "Checking that you are at the café. This can take a few seconds.",
+    "phoneWaiting": "A new phone of yours is waiting for a manager to approve it.",
+    "atMachine": "Clock in and out on the attendance machine here.",
+    "notHere": "Clocking in on phones is turned off at this branch.",
+    "myDays": "Your last two weeks",
+    "team": "Team today, {count} in now",
+    "from": "From {start}",
+    "fromTo": "{start} to {end}",
+    "late": "{time} late",
+    "duration": {
+      "minutes": "{minutes} min",
+      "hours": "{hours} h",
+      "both": "{hours} h {minutes} min"
+    },
+    "statuses": {
+      "WORKING": "In now",
+      "PRESENT": "Worked",
+      "WAITING": "Not in yet",
+      "ABSENT": "Absent",
+      "LEAVE": "On leave",
+      "OFF": "Day off",
+      "UNPLANNED": "No shift",
+      "outMissing": "No clock out"
+    },
+    "phones": {
+      "title": "New phones to approve",
+      "hint": "Approve only after asking the person. Their old phone stops working for attendance.",
+      "sharedWith": "{name} already clocks in on this phone",
+      "approve": "Approve",
+      "approveOne": "Approve the phone of {name}",
+      "approved": "{name} can clock in on the new phone",
+      "refuse": "Refuse",
+      "refuseOne": "Refuse the phone of {name}",
+      "refused": "Phone refused"
+    },
+    "setup": {
+      "title": "Clocking in on phones",
+      "isOn": "On at this branch",
+      "isOff": "Off at this branch",
+      "intro": "Do this while you are in the café.",
+      "place": "Where the café is",
+      "placeHint": "Stand near the middle of the café and wait a moment first.",
+      "placeSaved": "The café's place is saved",
+      "placeMissing": "Not saved yet",
+      "savePlace": "Save this place",
+      "savePlaceAgain": "Save this place instead",
+      "wifi": "Café Wi-Fi",
+      "wifiHint": "Connect this phone to the café Wi-Fi first. Add each router if you have more than one.",
+      "addWifi": "Add the Wi-Fi I am on",
+      "wifiAdded": "{name} added",
+      "removeWifi": "Remove {name}",
+      "wifiRemoved": "{name} removed",
+      "rules": "Rules",
+      "on": "Staff clock in on their own phones",
+      "onHint": "One phone for each person, opened with their fingerprint, face or PIN.",
+      "needsWifi": "Only on the café Wi-Fi",
+      "needsWifiHint": "Being nearby on mobile data is not enough.",
+      "radius": "How near counts",
+      "within": "Within {meters} m of the café",
+      "saved": "Saved"
+    }
   }
 }

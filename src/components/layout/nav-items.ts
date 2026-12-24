@@ -5,6 +5,7 @@ import {
   ChartColumn,
   ChefHat,
   ClipboardList,
+  Clock,
   LayoutGrid,
   Printer,
   FileChartColumn,
@@ -30,14 +31,15 @@ export type NavLabel =
   | 'reports'
   | 'bills'
   | 'approvals'
+  | 'attendance'
   | 'printer';
 
 export interface NavItem {
   href: `/${NavLabel}`;
   label: NavLabel;
   icon: LucideIcon;
-  /** What the role needs to see the section at all. */
-  permission: string;
+  /** What the role needs to see the section at all. Everyone sees one without it. */
+  permission?: string;
   /** Only in branches that collect with an automatic QR. */
   needsQr?: boolean;
 }
@@ -54,6 +56,7 @@ export const TAB_ITEMS: NavItem[] = [
 export const MORE_ITEMS: NavItem[] = [
   { href: '/reports', label: 'reports', icon: FileChartColumn, permission: 'report.view' },
   { href: '/approvals', label: 'approvals', icon: BadgeCheck, permission: 'spend.approve' },
+  { href: '/attendance', label: 'attendance', icon: Clock },
   { href: '/takeaway', label: 'takeaway', icon: ShoppingBag, permission: 'order.take' },
   { href: '/delivery', label: 'delivery', icon: Truck, permission: 'order.take' },
   { href: '/bookings', label: 'bookings', icon: CalendarDays, permission: 'reservation.manage' },

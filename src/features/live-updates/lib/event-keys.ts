@@ -1,5 +1,6 @@
 import type { QueryKey } from '@tanstack/react-query';
 import { approvalKeys } from '@/features/approvals';
+import { attendanceKeys } from '@/features/attendance';
 import { billKeys } from '@/features/billing';
 import { bookingKeys } from '@/features/bookings';
 import { kitchenKeys } from '@/features/kitchen';
@@ -21,6 +22,7 @@ export const EVENT_KEYS: Readonly<Record<string, readonly QueryKey[]>> = {
   'notification.created': [notificationKeys.all(), shelfKeys.requests(), approvalKeys.all()],
   'table_call.updated': [callKeys.all()],
   'reservation.updated': [requestKeys.all(), bookingKeys.all(), billKeys.deposits()],
+  'attendance.updated': [attendanceKeys.all()],
   'qr_payment.updated': [qrKeys.all()],
 };
 

@@ -8,6 +8,7 @@ const PATHS: Record<string, string> = {
   'reservation.online': '/bookings',
   'cash.difference': '/drawer',
   'approval.waiting': '/approvals',
+  'attendance.new_phone': '/attendance',
   'qr_payment.review': '/qr-payments',
 };
 
