@@ -27,6 +27,8 @@ Alerts reach a closed app through Firebase. Without it everything else works and
 2. Put its `google-services.json` in this folder. Git ignores it.
 3. Give `aangan-api` the service account key as `FIREBASE_SERVICE_ACCOUNT`.
 
+Each phone picks its alerts under More. Kitchen tickets start off for people who also take orders, and everything else starts on. With the app open, guests waiting, food ready, new kitchen tickets, web orders and web bookings chime and show a message instead.
+
 ## Receipt printers
 
 The app prints to an ESC/POS receipt printer over Wi-Fi, cable or Bluetooth. Each phone keeps its own printer under More, Receipt printer. The code that talks to the printer is Kotlin, in `modules/receipt-printer`.

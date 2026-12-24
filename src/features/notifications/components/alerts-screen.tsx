@@ -1,4 +1,5 @@
-import { BellOff, CheckCheck } from 'lucide-react-native';
+import { BellOff, CheckCheck, SlidersHorizontal } from 'lucide-react-native';
+import { useState } from 'react';
 import { Pressable, StyleSheet } from 'react-native';
 import { useFormatter, useNow, useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
@@ -15,6 +16,7 @@ import { space } from '@/theme/tokens';
 import { useColors } from '@/theme/use-colors';
 import { useMarkRead, useNotifications, useUnreadCount } from '../api/use-notifications';
 import { noticeKindKey } from '../lib/notice-kind';
+import { AlertChoices } from './alert-choices';
 
 type Notice = components['schemas']['NotificationDto'];
 
@@ -29,12 +31,15 @@ export function AlertsScreen() {
       title={t('title')}
       backTo="/"
       actions={
-        <IconButton
-          icon={CheckCheck}
-          label={t('readAll')}
-          isDisabled={!unread || markRead.isPending}
-          onPress={() => markRead.mutate(undefined)}
-        />
+        <>
+          <ChoicesButton />
+          <IconButton
+            icon={CheckCheck}
+            label={t('readAll')}
+            isDisabled={!unread || markRead.isPending}
+            onPress={() => markRead.mutate(undefined)}
+          />
+        </>
       }
     >
       <QueryView query={list}>
@@ -53,6 +58,17 @@ export function AlertsScreen() {
         )}
       </QueryView>
     </Screen>
+  );
+}
+
+function ChoicesButton() {
+  const t = useTranslations('notifications.choices');
+  const [isOpen, setIsOpen] = useState(false);
+  return (
+    <>
+      <IconButton icon={SlidersHorizontal} label={t('title')} onPress={() => setIsOpen(true)} />
+      <AlertChoices isOpen={isOpen} onClose={() => setIsOpen(false)} />
+    </>
   );
 }
 

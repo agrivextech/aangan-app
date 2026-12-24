@@ -1240,7 +1240,49 @@
       "expense_due": "Payment due",
       "qr_payment_review": "QR payment"
     },
-    "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out."
+    "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
+    "urgent": {
+      "table_call": "{title} is calling a waiter",
+      "table_bill": "{title} wants the bill",
+      "order_guest": "{title}: a guest order is waiting",
+      "kot_ready": "{title}: food is ready to serve",
+      "kot_new": "{title}: new order for the kitchen",
+      "order_online": "New web order to answer",
+      "reservation_online": "New web booking to answer"
+    },
+    "choices": {
+      "title": "Choose your alerts",
+      "row": "What this phone tells you about",
+      "hint": "For this phone only, with the app open or closed. Everything still shows inside the app.",
+      "tables": {
+        "label": "Tables",
+        "detail": "A guest calls, wants the bill or orders from the table QR"
+      },
+      "food": {
+        "label": "Food ready",
+        "detail": "Dishes you sent are ready to serve"
+      },
+      "kitchen": {
+        "label": "Kitchen tickets",
+        "detail": "Every new order sent to the kitchen"
+      },
+      "online": {
+        "label": "Web orders and bookings",
+        "detail": "New ones waiting for an answer"
+      },
+      "money": {
+        "label": "Money",
+        "detail": "Cash differences, QR payments, bills and payments due"
+      },
+      "stock": {
+        "label": "Stock",
+        "detail": "Running low, going off, requests and price rises"
+      },
+      "other": {
+        "label": "Everything else",
+        "detail": "Printing trouble and low ratings"
+      }
+    }
   },
   "picker": {
     "pickDate": "Pick a date",
@@ -1784,7 +1826,7 @@
         "night": "Dark"
       },
       "sound": "Alert sounds",
-      "soundHint": "A chime for new kitchen tickets and food that is ready.",
+      "soundHint": "A chime when a guest is waiting, food is ready or a kitchen ticket comes in.",
       "name": "Name",
       "phone": "Mobile",
       "saved": "Profile saved",
