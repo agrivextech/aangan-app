@@ -564,6 +564,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/accounting/ledger/{accountId}/whole": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["LedgerController_wholeLedger"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/accounting/trial-balance": {
         parameters: {
             query?: never;
@@ -6739,6 +6755,8 @@ export interface components {
             branchId: string;
             totalDebit: number;
             totalCredit: number;
+            /** @example Rupees One Hundred Only */
+            totalInWords: string;
             sourceType: string | null;
             sourceId: string | null;
             reversalOfId: string | null;
@@ -7519,6 +7537,7 @@ export interface components {
             imageFileId?: string | null;
             sortOrder: number;
             isActive: boolean;
+            isDrinks: boolean;
             itemCount: number;
         };
         CreateCategoryDto: {
@@ -7529,6 +7548,8 @@ export interface components {
             parentId?: string | null;
             imageFileId?: string | null;
             sortOrder?: number;
+            /** @description Sales here, and in its sub-categories, are drinks sales */
+            isDrinks?: boolean;
         };
         ReorderDto: {
             /** @description Ids in display order */
@@ -7542,6 +7563,8 @@ export interface components {
             parentId?: string | null;
             imageFileId?: string | null;
             sortOrder?: number;
+            /** @description Sales here, and in its sub-categories, are drinks sales */
+            isDrinks?: boolean;
             isActive?: boolean;
         };
         VariantDto: {
@@ -10828,6 +10851,10 @@ export interface components {
             dueOn: string | null;
             subtotal: number;
             discount: number;
+            /** @description Transport and the like, paisa */
+            extraCost: number;
+            /** @description What it was paid with; null when it is part of the total */
+            extraCostMethodId: string | null;
             taxableAmount: number;
             vatAmount: number;
             total: number;
@@ -10872,6 +10899,12 @@ export interface components {
             /** @description Hardest hit first */
             dishes: components["schemas"]["DishImpactDto"][];
         };
+        ExtraCostDto: {
+            /** @description Paisa */
+            amount: number;
+            /** @description What it was paid with, when it is not on the supplier's bill */
+            paymentMethodId?: string;
+        };
         ReceivedLineDto: {
             stockItemId: string;
             /** @description Thousandths of the base unit */
@@ -10906,6 +10939,8 @@ export interface components {
             dueOn?: string;
             /** @description Paisa off the whole invoice */
             discount?: number;
+            /** @description Transport and the like, shared over the items by value */
+            extraCost?: components["schemas"]["ExtraCostDto"];
             /** @description VAT on the supplier invoice, paisa */
             vatAmount?: number;
             note?: string;
@@ -13607,6 +13642,36 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LedgerDto"];
+                };
+            };
+        };
+    };
+    LedgerController_wholeLedger: {
+        parameters: {
+            query?: {
+                /** @description Defaults the range to this year */
+                fiscalYearId?: string;
+                /** @description Defaults to the fiscal year start */
+                from?: string;
+                /** @description Defaults to today */
+                to?: string;
+                branchId?: string;
+            };
+            header?: never;
+            path: {
+                accountId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Every line of the range on one page, for a download. A longer range than the page holds shows in meta.total. */
             200: {
                 headers: {
                     [name: string]: unknown;
