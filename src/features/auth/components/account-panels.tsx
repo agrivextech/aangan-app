@@ -16,6 +16,7 @@ import { LanguagePick } from './language-pick';
 import { LockRow } from './lock-row';
 import { PasswordSheet } from './password-sheet';
 import { ProfileSheet } from './profile-sheet';
+import { EndShift } from './end-shift';
 import { SignOut } from './sign-out';
 
 const THEMES = ['system', 'day', 'night'] as const;
@@ -26,6 +27,7 @@ export function AccountPanels() {
     <>
       <PersonPanel />
       <PhonePanel />
+      <EndShift />
       <SignOut />
     </>
   );

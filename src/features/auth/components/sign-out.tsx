@@ -14,7 +14,7 @@ export function SignOut({ label }: { label?: string }) {
   const orders = waiting.filter((item) => item.kind === 'order.fire').length;
   return (
     <>
-      <Button variant="secondary" label={label ?? t('signOut')} onPress={() => setIsAsking(true)} />
+      <Button variant="ghost" label={label ?? t('signOut')} onPress={() => setIsAsking(true)} />
       <ConfirmSheet
         isOpen={isAsking}
         onClose={() => setIsAsking(false)}

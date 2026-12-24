@@ -1835,8 +1835,8 @@
       "new": "New password",
       "newHint": "At least 8 characters. You stay signed in here only.",
       "changed": "Password changed",
-      "signOut": "Sign out",
-      "signOutTitle": "Sign out of this phone?",
+      "signOut": "Remove from this phone",
+      "signOutTitle": "Remove your account from this phone?",
       "signOutWaiting": "{count, plural, one {# order has} other {# orders have}} not been sent yet and will be lost.",
       "signOutHint": "You will need your email and password to come back."
     },
@@ -1863,6 +1863,23 @@
       "noPhoneLock": "Add a fingerprint, face or PIN in this phone's settings first.",
       "turnOn": "Turn on the app lock",
       "turnOff": "Turn off the app lock"
+    },
+    "shift": {
+      "button": "End shift",
+      "title": "End your shift?",
+      "hint": "Alerts stop, and your fingerprint or face opens the app next time. This does not clock you out or close your drawer.",
+      "own": "Only do this on your own phone. Anyone whose fingerprint is saved on it can come back as you.",
+      "waiting": "{count, plural, one {# order has} other {# orders have}} not been sent yet. Connect to the internet and let them go out first.",
+      "confirm": "End shift",
+      "prompt": "Keep your sign-in for next time",
+      "notKept": "Your shift has not ended, because your fingerprint or face was not confirmed. Try again, or remove your account from this phone.",
+      "welcome": "Welcome back, {name}",
+      "welcomeHint": "{business}. Use your fingerprint or face to open your account.",
+      "open": "Open with fingerprint or face",
+      "openPrompt": "Open Aangan as {name}",
+      "password": "Use password",
+      "cancelled": "Not confirmed. Try again, or use your password.",
+      "ended": "This saved sign-in has ended or this phone's fingerprints have changed. Sign in with your password."
     }
   },
   "reports": {

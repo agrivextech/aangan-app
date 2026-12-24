@@ -5,6 +5,7 @@ import { endSession, readRefreshToken, saveSession } from '@/lib/auth/session';
 import { markSignedIn } from '@/lib/auth/session-state';
 import { forgetPhone } from '@/features/notifications';
 import { emptyOutbox } from '@/lib/offline/outbox';
+import { forgetKeptLogin } from '../lib/kept-login';
 import type { ForgotValues, SignInValues } from '../schemas/sign-in.schema';
 
 export function useSignIn() {
@@ -15,6 +16,7 @@ export function useSignIn() {
     onSuccess: async (tokens) => {
       queryClient.clear();
       await saveSession(tokens);
+      await forgetKeptLogin();
       markSignedIn();
     },
   });
@@ -31,6 +33,7 @@ export function useSignOut() {
     },
     onSettled: async () => {
       await emptyOutbox();
+      await forgetKeptLogin();
       await endSession();
       queryClient.clear();
     },

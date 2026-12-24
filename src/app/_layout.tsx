@@ -12,7 +12,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { LanguageProvider } from '@/components/providers/language-provider';
 import { QueryProvider } from '@/components/providers/query-provider';
 import { Toasts } from '@/components/ui/toaster';
-import { AppLock, lock } from '@/features/auth';
+import { AppLock, loadKeptLogin, lock } from '@/features/auth';
 import { restoreSession, useSessionState } from '@/lib/auth/session-state';
 import { loadPreferences } from '@/lib/storage/preferences';
 import { useColors, useIsNight } from '@/theme/use-colors';
@@ -47,7 +47,7 @@ function useStart(): boolean {
   const isReady = isRestored && (hasFonts || !!fontError);
   useEffect(() => {
     void Promise.all([loadPreferences(), restoreSession()])
-      .then(lock)
+      .then(() => Promise.all([lock(), loadKeptLogin()]))
       .finally(() => setIsRestored(true));
   }, []);
   useEffect(() => {

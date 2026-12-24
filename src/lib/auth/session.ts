@@ -47,13 +47,34 @@ export async function getAccessToken(): Promise<string | null> {
   return accessToken ?? refreshAccessToken();
 }
 
-async function requestRefresh(): Promise<string | null> {
+/** Swaps this session for one that may rest for weeks, to lock behind a fingerprint. */
+export async function renewToKeep(): Promise<string | null> {
+  await pendingRefresh?.catch(() => null);
+  pendingRefresh = requestRefresh({ keep: true }).finally(() => {
+    pendingRefresh = null;
+  });
+  return (await pendingRefresh) ? readRefreshToken() : null;
+}
+
+/** Goes on with a kept session. False when the API no longer accepts it. */
+export async function resumeSession(refreshToken: string): Promise<boolean> {
+  await secret.set(REFRESH_KEY, refreshToken);
+  try {
+    return !!(await refreshAccessToken());
+  } catch (error) {
+    // No connection: the kept copy stays, and this one must not look like a signed-in app.
+    await secret.del(REFRESH_KEY);
+    throw error;
+  }
+}
+
+async function requestRefresh({ keep }: { keep?: boolean } = {}): Promise<string | null> {
   const refreshToken = await readRefreshToken();
   if (!refreshToken) return null;
   const response = await fetch(`${API_URL}/v1/auth/refresh`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ refreshToken }),
+    body: JSON.stringify({ refreshToken, keep }),
   });
   const body: unknown = await response.json().catch(() => undefined);
   if (response.status === UNAUTHORIZED) {
