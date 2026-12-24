@@ -14,10 +14,14 @@ import { QueryProvider } from '@/components/providers/query-provider';
 import { Toasts } from '@/components/ui/toaster';
 import { AppLock, loadKeptLogin, lock } from '@/features/auth';
 import { restoreSession, useSessionState } from '@/lib/auth/session-state';
+import { watchForCrashes } from '@/lib/problems/report';
 import { loadPreferences } from '@/lib/storage/preferences';
 import { useColors, useIsNight } from '@/theme/use-colors';
 
 void SplashScreen.preventAutoHideAsync();
+watchForCrashes();
+
+export { CrashScreen as ErrorBoundary } from '@/components/layout/crash-screen';
 
 export default function RootLayout() {
   const isReady = useStart();

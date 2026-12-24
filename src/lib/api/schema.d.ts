@@ -6308,6 +6308,54 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/platform/problems": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PlatformProblemsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/problems/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["PlatformProblemsController_update"];
+        trace?: never;
+    };
+    "/v1/problems": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ProblemsController_report"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -12274,6 +12322,17 @@ export interface components {
             CANCELLED: number;
             EXPIRED: number;
         };
+        BackupStatusDto: {
+            /** Format: date-time */
+            lastAt: string | null;
+            /**
+             * Format: date-time
+             * @description Last one proved by restoring it
+             */
+            lastCheckedAt: string | null;
+            /** @description Overdue, so someone should look */
+            isLate: boolean;
+        };
         PlatformStatsDto: {
             businesses: number;
             /** @description Signed up in the last 30 days */
@@ -12287,6 +12346,9 @@ export interface components {
             dueTotal: number;
             /** @description Due invoices the business says it has paid */
             claimedInvoices: number;
+            backups: components["schemas"]["BackupStatusDto"];
+            /** @description Kinds of crash not marked as fixed */
+            openProblems: number;
         };
         PlatformBusinessRowDto: {
             id: string;
@@ -12439,6 +12501,38 @@ export interface components {
             maxDevices?: number;
             maxUsers?: number;
             isActive?: boolean;
+        };
+        ProblemDto: {
+            id: string;
+            /** @enum {string} */
+            app: "api" | "admin" | "web" | "app";
+            message: string;
+            stack: string | null;
+            page: string | null;
+            version: string | null;
+            count: number;
+            /** Format: date-time */
+            firstAt: string;
+            /** Format: date-time */
+            lastAt: string;
+            /** Format: date-time */
+            fixedAt: string | null;
+        };
+        ProblemPageDto: {
+            data: components["schemas"]["ProblemDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        UpdateProblemDto: {
+            isFixed: boolean;
+        };
+        ReportProblemDto: {
+            /** @enum {string} */
+            app: "admin" | "web" | "app";
+            message: string;
+            stack?: string;
+            /** @description The page it happened on */
+            page?: string;
+            version?: string;
         };
     };
     responses: never;
@@ -23712,6 +23806,73 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["SignInCodeStatusDto"];
                 };
+            };
+        };
+    };
+    PlatformProblemsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProblemPageDto"];
+                };
+            };
+        };
+    };
+    PlatformProblemsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateProblemDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ProblemsController_report: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReportProblemDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };
