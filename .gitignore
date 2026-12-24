@@ -15,3 +15,4 @@ google-services.json
 .DS_Store
 expo-env.d.ts
 *.tsbuildinfo
+modules/*/android/build/
