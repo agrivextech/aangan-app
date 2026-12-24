@@ -1,5 +1,5 @@
 import { useQueryClient, type QueryKey } from '@tanstack/react-query';
-import { useEffect } from 'react';
+import { useEffect, useEffectEvent } from 'react';
 import { closeSocket, openSocket } from '@/lib/realtime/socket';
 import { EVENT_KEYS, RECONNECT_KEYS, uniqueKeys } from '../lib/event-keys';
 
@@ -7,8 +7,12 @@ import { EVENT_KEYS, RECONNECT_KEYS, uniqueKeys } from '../lib/event-keys';
 const BATCH_MS = 150;
 
 /** Keeps this till's screens in step with every other till, KDS and guest phone. */
-export function useLiveUpdates(isEnabled: boolean): void {
+export function useLiveUpdates(
+  isEnabled: boolean,
+  onEvent: (event: string, data: unknown) => void,
+): void {
   const queryClient = useQueryClient();
+  const hear = useEffectEvent(onEvent);
 
   useEffect(() => {
     if (!isEnabled) return;
@@ -30,7 +34,10 @@ export function useLiveUpdates(isEnabled: boolean): void {
       if (hasConnected) stale(RECONNECT_KEYS);
       hasConnected = true;
     });
-    socket.onAny((event: string) => stale(EVENT_KEYS[event] ?? []));
+    socket.onAny((event: string, data: unknown) => {
+      stale(EVENT_KEYS[event] ?? []);
+      hear(event, data);
+    });
     return () => {
       clearTimeout(timer);
       closeSocket(socket);

@@ -7,10 +7,12 @@ export type ThemeChoice = 'system' | 'day' | 'night';
 interface Preferences {
   locale: Locale;
   theme: ThemeChoice;
-  /** A chime for new kitchen tickets and food that is ready. */
+  /** A chime for guests waiting, food that is ready and new kitchen tickets. */
   hasSound: boolean;
   /** Opens with the fingerprint, face or PIN of this phone. */
   hasLock: boolean;
+  /** Alert topics turned on or off here; one not named keeps its usual setting. */
+  alerts: Record<string, boolean>;
 }
 
 interface PreferencesState extends Preferences {
@@ -25,10 +27,11 @@ export const usePreferences = create<PreferencesState>()((setState, getState) =>
   theme: 'system',
   hasSound: true,
   hasLock: true,
+  alerts: {},
   set: (change) => {
     setState(change);
-    const { locale, theme, hasSound, hasLock } = getState();
-    void kv.set(KEY, { locale, theme, hasSound, hasLock });
+    const { locale, theme, hasSound, hasLock, alerts } = getState();
+    void kv.set(KEY, { locale, theme, hasSound, hasLock, alerts });
   },
 }));
 

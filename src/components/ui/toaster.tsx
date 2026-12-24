@@ -1,4 +1,4 @@
-import { CircleAlert, CircleCheck } from 'lucide-react-native';
+import { BellRing, CircleAlert, CircleCheck } from 'lucide-react-native';
 import { StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { radius, space } from '@/theme/tokens';
@@ -8,6 +8,11 @@ import { useToasts, type Toast } from './toast-store';
 import { Txt } from './txt';
 
 const TITLE_BAR = 58;
+const LOOKS = {
+  success: { icon: CircleCheck, color: 'success' },
+  danger: { icon: CircleAlert, color: 'danger' },
+  alert: { icon: BellRing, color: 'marigold' },
+} as const;
 
 /** Short messages under the title bar, clear of the buttons and the keyboard. */
 export function Toasts() {
@@ -24,7 +29,7 @@ export function Toasts() {
 
 function ToastCard({ toast }: { toast: Toast }) {
   const colors = useColors();
-  const Icon = toast.tone === 'success' ? CircleCheck : CircleAlert;
+  const { icon: Icon, color } = LOOKS[toast.tone];
   return (
     <Row
       gap={2}
@@ -34,11 +39,11 @@ function ToastCard({ toast }: { toast: Toast }) {
         {
           backgroundColor: colors.surface,
           borderColor: colors.lineStrong,
-          borderLeftColor: colors[toast.tone],
+          borderLeftColor: colors[color],
         },
       ]}
     >
-      <Icon size={18} color={colors[toast.tone]} />
+      <Icon size={18} color={colors[color]} />
       <Txt weight="medium" style={styles.text}>
         {toast.message}
       </Txt>

@@ -7,7 +7,7 @@ import { EmptyState } from '@/components/ui/empty-state';
 import { SkeletonList } from '@/components/ui/skeleton';
 import { useMe } from '@/features/auth';
 import { useLiveUpdates } from '@/features/live-updates';
-import { usePhoneAlerts } from '@/features/notifications';
+import { usePhoneAlerts, useUrgentAlerts } from '@/features/notifications';
 import { PlanBanner } from '@/features/plan';
 import { PrintTroubleBanner } from '@/features/printing';
 import { useErrorMessage } from '@/i18n/use-error-message';
@@ -20,7 +20,7 @@ export function AppShell() {
   const colors = useColors();
   const { bottom } = useSafeAreaInsets();
   const me = useMe();
-  useLiveUpdates(!!me.data);
+  useLiveUpdates(!!me.data, useUrgentAlerts());
   useOutboxSync();
   usePhoneAlerts(!!me.data);
   if (!me.data) return <Opening me={me} />;

@@ -1,9 +1,12 @@
 import { useRouter } from 'expo-router';
+import { BellRing } from 'lucide-react-native';
+import { useState } from 'react';
 import { useTranslations } from 'use-intl';
 import { ListRow } from '@/components/ui/list-row';
 import { Panel } from '@/components/ui/panel';
 import { ScrollBody } from '@/components/ui/scroll-body';
 import { AccountPanels, useMe } from '@/features/auth';
+import { AlertChoices } from '@/features/notifications';
 import { useColors } from '@/theme/use-colors';
 import { MORE_ITEMS } from './nav-items';
 import { Screen } from './screen';
@@ -32,8 +35,27 @@ export function MoreScreen() {
             ))}
           </Panel>
         ) : null}
+        <AlertsPanel />
         <AccountPanels />
       </ScrollBody>
     </Screen>
+  );
+}
+
+function AlertsPanel() {
+  const t = useTranslations('notifications.choices');
+  const colors = useColors();
+  const [isOpen, setIsOpen] = useState(false);
+  return (
+    <Panel>
+      <ListRow
+        title={t('title')}
+        detail={t('row')}
+        leading={<BellRing size={20} color={colors.brand} />}
+        isLast
+        onPress={() => setIsOpen(true)}
+      />
+      <AlertChoices isOpen={isOpen} onClose={() => setIsOpen(false)} />
+    </Panel>
   );
 }

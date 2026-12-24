@@ -1,8 +1,10 @@
 const PATHS: Record<string, string> = {
   'table.call': '/tables',
+  'table.bill': '/tables',
   'order.guest': '/tables',
   'order.online': '/orders',
   'kot.ready': '/orders',
+  'kot.new': '/kitchen',
   'reservation.online': '/bookings',
   'cash.difference': '/drawer',
   'qr_payment.review': '/qr-payments',

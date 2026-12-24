@@ -7,6 +7,7 @@ import {
 } from 'expo-notifications';
 import { Platform } from 'react-native';
 import { api } from '@/lib/api/client';
+import type { AlertTopic } from '../lib/alert-topics';
 
 let registered: string | null = null;
 
@@ -15,7 +16,7 @@ let registered: string | null = null;
  * Google services, or a build without a Firebase key, has no address: alerts then show
  * only inside the app.
  */
-export async function registerPhone(channelName: string): Promise<void> {
+export async function registerPhone(channelName: string, muted: AlertTopic[]): Promise<void> {
   if (Platform.OS === 'web') return;
   // While the app is open its own lists and sounds say it already.
   setNotificationHandler({
@@ -34,7 +35,7 @@ export async function registerPhone(channelName: string): Promise<void> {
   if (!granted) return;
   const { data } = await getDevicePushTokenAsync();
   const token = String(data);
-  await api.POST('/v1/notifications/phone', { body: { token } });
+  await api.POST('/v1/notifications/phone', { body: { token, muted } });
   registered = token;
 }
 
