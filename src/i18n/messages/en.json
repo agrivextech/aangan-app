@@ -1890,6 +1890,11 @@
       "password": "Use password",
       "cancelled": "Not confirmed. Try again, or use your password.",
       "ended": "This saved sign-in has ended or this phone's fingerprints have changed. Sign in with your password."
+    },
+    "crash": {
+      "title": "Something went wrong",
+      "description": "What you saved is safe. We have been told about it. Try again to carry on.",
+      "retry": "Try again"
     }
   },
   "reports": {
