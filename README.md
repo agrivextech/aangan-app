@@ -17,7 +17,9 @@ After the API contract changes, run `npm run api:types`.
 
 ## App lock
 
-The app opens with the phone's own fingerprint, face or PIN, and asks again after a minute away. It is on wherever the phone has a screen lock; each phone can turn it off under More. Android checks the fingerprint or face: the app only hears yes or no, and never stores either. Anyone whose fingerprint is saved on the phone can open the app, so it guards the phone and does not prove who is at work.
+A signed-in app opens straight away, so nobody unlocks it between tables; the phone's own screen lock guards it. A fingerprint is asked for when someone comes back after ending their shift, and when they clock in or out.
+
+Under More, a phone can also ask every time the app opens and after a minute away. That suits an owner's phone, which shows sales and reports. Android checks the fingerprint or face: the app only hears yes or no, and never stores either. Anyone whose fingerprint is saved on the phone can open the app, so it does not prove who is at work.
 
 ## Ending a shift
 

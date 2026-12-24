@@ -14,7 +14,7 @@ export const unlock = () => useLockState.setState({ isLocked: false });
 // Signing in again takes the password, which says more than a fingerprint.
 onSessionEnd(unlock);
 
-/** Locks a signed-in app, unless it is turned off or the phone itself has no lock. */
+/** Locks a signed-in app, if it is turned on and the phone itself has a lock. */
 export async function lock(): Promise<void> {
   const isWanted = () =>
     usePreferences.getState().hasLock && useSessionState.getState().status === 'signed-in';
