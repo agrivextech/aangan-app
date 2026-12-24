@@ -1815,7 +1815,9 @@
       "backupHint": "One of the codes you saved when you turned this on.",
       "useBackup": "Lost your phone? Use a backup code",
       "useApp": "Use the code from the app",
-      "back": "Use another account"
+      "back": "Use another account",
+      "trust": "Trust this phone for 30 days",
+      "trustHint": "No code will be asked here. Only for your own phone."
     },
     "forgot": {
       "title": "Reset your password",

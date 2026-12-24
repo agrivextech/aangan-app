@@ -1,7 +1,13 @@
 import createClient from 'openapi-fetch';
+import { Platform } from 'react-native';
 import { endSession, getAccessToken, refreshAccessToken } from '@/lib/auth/session';
+import { phoneAgent } from './phone-agent';
 import { API_URL } from './config';
 import type { paths } from './schema';
+
+/** Lets people recognise this phone in their list of devices. A browser names itself. */
+const PHONE_HEADER: Record<string, string> =
+  Platform.OS === 'android' ? { 'User-Agent': phoneAgent(Platform.constants) } : {};
 
 const UNAUTHORIZED = 401;
 const TIMEOUT_MS = 20_000;
@@ -73,5 +79,8 @@ export const sendForm =
 /** For signing in and resetting a password: no token to send yet. */
 export const publicApi = createClient<paths>({
   baseUrl: API_URL,
-  fetch: async (request) => send(await prepare(request)),
+  fetch: async (request) => {
+    const prepared = await prepare(request);
+    return send({ ...prepared, headers: { ...prepared.headers, ...PHONE_HEADER } });
+  },
 });

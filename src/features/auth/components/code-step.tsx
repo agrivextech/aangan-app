@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useTranslations } from 'use-intl';
 import { Button } from '@/components/ui/button';
+import { CheckRow } from '@/components/ui/check-row';
 import { Field } from '@/components/ui/field';
 import { Input } from '@/components/ui/input';
 import { Stack } from '@/components/ui/stack';
@@ -11,7 +12,7 @@ import { needsCode } from '../lib/needs-code';
 export interface CodeStepProps {
   error: unknown;
   isPending: boolean;
-  onCode: (code: string) => void;
+  onCode: (answer: { code: string; trustDevice: boolean }) => void;
   onBack: () => void;
 }
 
@@ -21,7 +22,8 @@ export function CodeStep({ error, isPending, onCode, onBack }: CodeStepProps) {
   const errorMessage = useErrorMessage();
   const [isBackup, setIsBackup] = useState(false);
   const [code, setCode] = useState('');
-  const submit = () => onCode(code.trim());
+  const [trustDevice, setTrustDevice] = useState(false);
+  const submit = () => onCode({ code: code.trim(), trustDevice });
   const swap = () => {
     setIsBackup(!isBackup);
     setCode('');
@@ -29,6 +31,12 @@ export function CodeStep({ error, isPending, onCode, onBack }: CodeStepProps) {
   return (
     <Stack gap={4}>
       <CodeField key={String(isBackup)} {...{ isBackup, code, setCode, submit }} />
+      <CheckRow
+        label={t('trust')}
+        detail={t('trustHint')}
+        isChecked={trustDevice}
+        onChange={setTrustDevice}
+      />
       {error && !needsCode(error) ? (
         <Txt tone="danger" accessibilityLiveRegion="polite">
           {errorMessage(error)}
