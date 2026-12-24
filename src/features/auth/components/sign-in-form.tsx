@@ -10,13 +10,11 @@ import { Sheet } from '@/components/ui/sheet';
 import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
 import { useErrorMessage } from '@/i18n/use-error-message';
-import { useSignIn } from '../api/use-sign-in';
+import { useSignIn, type SignInBody } from '../api/use-sign-in';
 import { CodeStep } from './code-step';
 import { businessesIn, type BusinessChoice } from '../lib/businesses';
 import { needsCode } from '../lib/needs-code';
 import { signInSchema, type SignInValues } from '../schemas/sign-in.schema';
-
-type SignInBody = SignInValues & { businessId?: string };
 
 /** Email and password, then a code when the person has turned that on. */
 export function SignInForm() {
@@ -33,7 +31,7 @@ export function SignInForm() {
     <CodeStep
       error={signIn.error}
       isPending={signIn.isPending}
-      onCode={(code) => signIn.mutate({ ...waiting, code })}
+      onCode={(answer) => signIn.mutate({ ...waiting, ...answer })}
       onBack={leaveCode}
     />
   );

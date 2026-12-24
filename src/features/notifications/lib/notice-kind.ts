@@ -16,6 +16,7 @@ const NOTICE_KINDS = [
   'reservation.online',
   'expense.due',
   'qr_payment.review',
+  'account.new_device',
 ] as const;
 
 /** The message key for an alert's kind label. */

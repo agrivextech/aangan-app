@@ -244,6 +244,86 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/auth/devices": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SignInDevicesController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/auth/devices/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["SignInDevicesController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/auth/devices/{id}/trust": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["SignInDevicesController_stopTrusting"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/setup-guide": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SetupGuideController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/setup-guide/hide": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["SetupGuideController_hide"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/fiscal-years": {
         parameters: {
             query?: never;
@@ -6383,6 +6463,8 @@ export interface components {
             refreshToken: string;
             /** @example 15m */
             expiresIn: string;
+            /** @description After a password sign-in: keep it on the device, also after signing out */
+            deviceToken?: string;
         };
         LoginDto: {
             /** @example owner@demo.np */
@@ -6395,6 +6477,10 @@ export interface components {
             branchId?: string;
             /** @description Needed after CODE_REQUIRED: from the app, or a backup code */
             code?: string;
+            /** @description With a code: do not ask for one on this device for 30 days */
+            trustDevice?: boolean;
+            /** @description Every deviceToken this device was given, one for each person who signs in on it */
+            deviceTokens?: string[];
         };
         ForgotPasswordDto: {
             /** @example owner@demo.np */
@@ -6485,6 +6571,38 @@ export interface components {
         BackupCodesDto: {
             /** @description Shown once; each works once */
             codes: string[];
+        };
+        SignInDeviceDto: {
+            id: string;
+            /** @example Chrome, Windows */
+            name: string | null;
+            /** Format: date-time */
+            lastSeenAt: string;
+            /**
+             * Format: date-time
+             * @description First signed in
+             */
+            createdAt: string;
+            /**
+             * Format: date-time
+             * @description No sign-in code is asked for on it until then
+             */
+            trustedTill: string | null;
+            /** @description The one asking */
+            isCurrent: boolean;
+        };
+        SetupGuideDto: {
+            /** @description Put away by the business */
+            isHidden: boolean;
+            /** @description The branch has an address and a PAN */
+            hasDetails: boolean;
+            hasMenu: boolean;
+            hasTables: boolean;
+            /** @description Someone can sign in on a till */
+            hasPin: boolean;
+            hasTill: boolean;
+            hasPrinter: boolean;
+            hasBill: boolean;
         };
         FiscalYearDto: {
             id: string;
@@ -10220,6 +10338,8 @@ export interface components {
             secretKey?: string;
             /** @description Payments are recorded under this method */
             paymentMethodId: string;
+            /** @description Needed after CODE_REQUIRED, when someone with sign-in codes changes where the money goes */
+            code?: string;
         };
         QrConnectionDto: {
             /** @description Fonepay accepted the saved details */
@@ -12884,6 +13004,99 @@ export interface operations {
                 "application/json": components["schemas"]["SignInCodeInputDto"];
             };
         };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    SignInDevicesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SignInDeviceDto"][];
+                };
+            };
+        };
+    };
+    SignInDevicesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    SignInDevicesController_stopTrusting: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    SetupGuideController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupGuideDto"];
+                };
+            };
+        };
+    };
+    SetupGuideController_hide: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
         responses: {
             204: {
                 headers: {
