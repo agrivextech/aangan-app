@@ -11,7 +11,7 @@ import type { ForgotValues, SignInValues } from '../schemas/sign-in.schema';
 export function useSignIn() {
   const queryClient = useQueryClient();
   return useMutation({
-    mutationFn: async (body: SignInValues & { businessId?: string }) =>
+    mutationFn: async (body: SignInValues & { businessId?: string; code?: string }) =>
       unwrap(await publicApi.POST('/v1/auth/login', { body })),
     onSuccess: async (tokens) => {
       queryClient.clear();
