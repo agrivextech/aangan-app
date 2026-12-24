@@ -6208,12 +6208,17 @@ export interface components {
             /** @example 1111 */
             pin: string;
         };
-        RefreshTokenDto: {
+        RefreshDto: {
             refreshToken: string;
+            /** @description Asks for a refresh token that lasts 30 days, for a phone that locks it behind a fingerprint */
+            keep?: boolean;
         };
         SwitchBranchDto: {
             branchId: string;
             /** @description Current refresh token; it is replaced */
+            refreshToken: string;
+        };
+        RefreshTokenDto: {
             refreshToken: string;
         };
         IdNameDto: {
@@ -12393,7 +12398,7 @@ export interface operations {
         };
         requestBody: {
             content: {
-                "application/json": components["schemas"]["RefreshTokenDto"];
+                "application/json": components["schemas"]["RefreshDto"];
             };
         };
         responses: {

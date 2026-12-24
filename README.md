@@ -19,6 +19,12 @@ After the API contract changes, run `npm run api:types`.
 
 The app opens with the phone's own fingerprint, face or PIN, and asks again after a minute away. It is on wherever the phone has a screen lock; each phone can turn it off under More. Android checks the fingerprint or face: the app only hears yes or no, and never stores either. Anyone whose fingerprint is saved on the phone can open the app, so it guards the phone and does not prove who is at work.
 
+## Ending a shift
+
+End shift, under More, signs out but keeps the sign-in on the phone for 30 days, encrypted with a key Android releases only for a fingerprint or face. The password is never stored. Adding a fingerprint to the phone, changing the password or turning the account off ends it. Remove from this phone deletes it, and so does signing in with a password. Phones without a fingerprint reader or secure face unlock offer only that.
+
+It is meant for a person's own phone: Android says that a saved fingerprint matched, not whose it was. Shared tablets should use Remove from this phone.
+
 ## Alerts on a locked phone
 
 Alerts reach a closed app through Firebase. Without it everything else works and alerts show inside the app only.

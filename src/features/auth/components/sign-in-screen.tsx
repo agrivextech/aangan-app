@@ -3,13 +3,16 @@ import { KeyboardAvoidingView, ScrollView, StyleSheet } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslations } from 'use-intl';
 import { Button } from '@/components/ui/button';
+import { Note } from '@/components/ui/note';
 import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
 import { useHasRail } from '@/hooks/use-content-width';
 import { space } from '@/theme/tokens';
 import { useColors } from '@/theme/use-colors';
 import { ForgotSheet } from './forgot-sheet';
+import { WelcomeBack } from './welcome-back';
 import { LanguagePick } from './language-pick';
+import { useKeptLogin } from '../lib/kept-login';
 import { SignInForm } from './sign-in-form';
 
 /** The name on a band of brand colour with the form under it, or beside it on a wide screen. */
@@ -35,27 +38,43 @@ export function SignInScreen() {
 }
 
 function FormSide({ isBeside }: { isBeside: boolean }) {
-  const t = useTranslations('app');
+  const kept = useKeptLogin((state) => state.person);
+  const [isTyping, setIsTyping] = useState(false);
   const { bottom } = useSafeAreaInsets();
-  const [isForgetting, setIsForgetting] = useState(false);
   return (
     <Stack
       gap={6}
       style={[styles.form, isBeside && styles.formBeside, { paddingBottom: bottom + space(4) }]}
     >
+      {kept && !isTyping ? (
+        <WelcomeBack person={kept} onPassword={() => setIsTyping(true)} />
+      ) : (
+        <PasswordSide />
+      )}
+      <Stack style={styles.language}>
+        <LanguagePick />
+      </Stack>
+    </Stack>
+  );
+}
+
+function PasswordSide() {
+  const t = useTranslations('app');
+  const hasEnded = useKeptLogin((state) => state.hasEnded);
+  const [isForgetting, setIsForgetting] = useState(false);
+  return (
+    <>
       <Stack gap={1}>
         <Txt size="xl" weight="semibold" accessibilityRole="header">
           {t('signIn.title')}
         </Txt>
         <Txt tone="inkMuted">{t('signIn.hint')}</Txt>
       </Stack>
+      {hasEnded ? <Note text={t('shift.ended')} tone="warning" /> : null}
       <SignInForm />
       <Button variant="ghost" label={t('signIn.forgot')} onPress={() => setIsForgetting(true)} />
-      <Stack style={styles.language}>
-        <LanguagePick />
-      </Stack>
       <ForgotSheet isOpen={isForgetting} onClose={() => setIsForgetting(false)} />
-    </Stack>
+    </>
   );
 }
 
