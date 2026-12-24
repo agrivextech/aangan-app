@@ -203,7 +203,8 @@
     "DEPOSIT_BOOKING_REQUIRED": "Pick the booking whose deposit pays this.",
     "CODE_WRONG": "That code is wrong or already used. Wait for the next one and try again.",
     "CODE_LOCKED": "Too many wrong codes. Try again in 15 minutes.",
-    "CODE_REQUIRED": "Enter the code from your authenticator app."
+    "CODE_REQUIRED": "Enter the code from your authenticator app.",
+    "APPROVAL_NOT_FOUND": "Someone has already approved this, or it was changed."
   },
   "form": {
     "required": "Fill this in.",
@@ -268,7 +269,8 @@
       "more": "More",
       "reports": "Reports",
       "bills": "Sales bills",
-      "printer": "Receipt printer"
+      "printer": "Receipt printer",
+      "approvals": "Approvals"
     },
     "officeTitle": "Your work is in the back office",
     "officeHint": "Accounts, reports and staff records are kept there. Open it on a computer to do your work.",
@@ -1241,7 +1243,8 @@
       "stock_request_declined": "Request declined",
       "purchase_price_rise": "Price rise",
       "expense_due": "Payment due",
-      "qr_payment_review": "QR payment"
+      "qr_payment_review": "QR payment",
+      "approval_waiting": "Approval"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {
@@ -2238,5 +2241,19 @@
       "none": "Nothing sold this week yet.",
       "sold": "{count} sold"
     }
+  },
+  "approvals": {
+    "title": "Approvals",
+    "approve": "Approve",
+    "approveOne": "Approve {detail}",
+    "approved": "{detail} approved",
+    "kinds": {
+      "ORDER": "Purchase order",
+      "EXPENSE": "Expense",
+      "SHORT": "Drawer short",
+      "OVER": "Drawer over"
+    },
+    "empty": "Nothing is waiting",
+    "emptyHint": "Orders, expenses and drawer differences above your limits show up here."
   }
 }

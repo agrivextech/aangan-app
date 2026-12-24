@@ -1,4 +1,5 @@
 import {
+  BadgeCheck,
   Boxes,
   CalendarDays,
   ChartColumn,
@@ -28,6 +29,7 @@ export type NavLabel =
   | 'qr-payments'
   | 'reports'
   | 'bills'
+  | 'approvals'
   | 'printer';
 
 export interface NavItem {
@@ -51,6 +53,7 @@ export const TAB_ITEMS: NavItem[] = [
 /** Sections opened from "More". */
 export const MORE_ITEMS: NavItem[] = [
   { href: '/reports', label: 'reports', icon: FileChartColumn, permission: 'report.view' },
+  { href: '/approvals', label: 'approvals', icon: BadgeCheck, permission: 'spend.approve' },
   { href: '/takeaway', label: 'takeaway', icon: ShoppingBag, permission: 'order.take' },
   { href: '/delivery', label: 'delivery', icon: Truck, permission: 'order.take' },
   { href: '/bookings', label: 'bookings', icon: CalendarDays, permission: 'reservation.manage' },
