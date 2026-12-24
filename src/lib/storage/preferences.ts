@@ -9,6 +9,8 @@ interface Preferences {
   theme: ThemeChoice;
   /** A chime for new kitchen tickets and food that is ready. */
   hasSound: boolean;
+  /** Opens with the fingerprint, face or PIN of this phone. */
+  hasLock: boolean;
 }
 
 interface PreferencesState extends Preferences {
@@ -22,10 +24,11 @@ export const usePreferences = create<PreferencesState>()((setState, getState) =>
   locale: 'en',
   theme: 'system',
   hasSound: true,
+  hasLock: true,
   set: (change) => {
     setState(change);
-    const { locale, theme, hasSound } = getState();
-    void kv.set(KEY, { locale, theme, hasSound });
+    const { locale, theme, hasSound, hasLock } = getState();
+    void kv.set(KEY, { locale, theme, hasSound, hasLock });
   },
 }));
 

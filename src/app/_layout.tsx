@@ -12,6 +12,7 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { LanguageProvider } from '@/components/providers/language-provider';
 import { QueryProvider } from '@/components/providers/query-provider';
 import { Toasts } from '@/components/ui/toaster';
+import { AppLock, lock } from '@/features/auth';
 import { restoreSession, useSessionState } from '@/lib/auth/session-state';
 import { loadPreferences } from '@/lib/storage/preferences';
 import { useColors, useIsNight } from '@/theme/use-colors';
@@ -25,7 +26,9 @@ export default function RootLayout() {
     <SafeAreaProvider>
       <LanguageProvider>
         <QueryProvider>
-          <Screens />
+          <AppLock>
+            <Screens />
+          </AppLock>
           <Toasts />
         </QueryProvider>
       </LanguageProvider>
@@ -43,7 +46,9 @@ function useStart(): boolean {
   const [isRestored, setIsRestored] = useState(false);
   const isReady = isRestored && (hasFonts || !!fontError);
   useEffect(() => {
-    void Promise.all([loadPreferences(), restoreSession()]).finally(() => setIsRestored(true));
+    void Promise.all([loadPreferences(), restoreSession()])
+      .then(lock)
+      .finally(() => setIsRestored(true));
   }, []);
   useEffect(() => {
     if (isReady) void SplashScreen.hideAsync();

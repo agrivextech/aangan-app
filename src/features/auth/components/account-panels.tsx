@@ -1,8 +1,6 @@
 import { useState } from 'react';
 import { useTranslations } from 'use-intl';
-import { Button } from '@/components/ui/button';
 import { CheckRow } from '@/components/ui/check-row';
-import { ConfirmSheet } from '@/components/ui/confirm-sheet';
 import { Field } from '@/components/ui/field';
 import { ListRow } from '@/components/ui/list-row';
 import { Panel } from '@/components/ui/panel';
@@ -10,15 +8,15 @@ import { Segmented } from '@/components/ui/segmented';
 import { Select } from '@/components/ui/select';
 import { Stack } from '@/components/ui/stack';
 import { useMutationFeedback } from '@/hooks/use-mutation-feedback';
-import { useOutbox } from '@/lib/offline/use-outbox';
 import { usePreferences } from '@/lib/storage/preferences';
 import { useSwitchBranch } from '../api/use-account';
 import { useMe } from '../api/use-me';
-import { useSignOut } from '../api/use-sign-in';
 import { useRoleName } from '../lib/use-role-name';
 import { LanguagePick } from './language-pick';
+import { LockRow } from './lock-row';
 import { PasswordSheet } from './password-sheet';
 import { ProfileSheet } from './profile-sheet';
+import { SignOut } from './sign-out';
 
 const THEMES = ['system', 'day', 'night'] as const;
 
@@ -106,30 +104,8 @@ function PhonePanel() {
           isChecked={hasSound}
           onChange={(next) => set({ hasSound: next })}
         />
+        <LockRow />
       </Stack>
     </Panel>
-  );
-}
-
-function SignOut() {
-  const t = useTranslations('app.account');
-  const [isAsking, setIsAsking] = useState(false);
-  const signOut = useSignOut();
-  const { waiting } = useOutbox();
-  const orders = waiting.filter((item) => item.kind === 'order.fire').length;
-  return (
-    <>
-      <Button variant="secondary" label={t('signOut')} onPress={() => setIsAsking(true)} />
-      <ConfirmSheet
-        isOpen={isAsking}
-        onClose={() => setIsAsking(false)}
-        title={t('signOutTitle')}
-        description={orders ? t('signOutWaiting', { count: orders }) : t('signOutHint')}
-        confirmLabel={t('signOut')}
-        isDanger={orders > 0}
-        isPending={signOut.isPending}
-        onConfirm={() => signOut.mutate()}
-      />
-    </>
   );
 }

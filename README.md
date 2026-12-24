@@ -15,6 +15,10 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before you start.
 
 After the API contract changes, run `npm run api:types`.
 
+## App lock
+
+The app opens with the phone's own fingerprint, face or PIN, and asks again after a minute away. It is on wherever the phone has a screen lock; each phone can turn it off under More. Android checks the fingerprint or face: the app only hears yes or no, and never stores either. Anyone whose fingerprint is saved on the phone can open the app, so it guards the phone and does not prove who is at work.
+
 ## Alerts on a locked phone
 
 Alerts reach a closed app through Firebase. Without it everything else works and alerts show inside the app only.
