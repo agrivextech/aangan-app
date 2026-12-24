@@ -200,7 +200,10 @@
     "DEPOSIT_METHOD_NOT_ALLOWED": "A deposit can't use this payment method. Pick cash, card, bank or a wallet.",
     "DEPOSIT_TOO_HIGH": "That's more than is left of the deposit.",
     "DEPOSIT_STILL_BOOKED": "Cancel the booking or mark it a no-show first.",
-    "DEPOSIT_BOOKING_REQUIRED": "Pick the booking whose deposit pays this."
+    "DEPOSIT_BOOKING_REQUIRED": "Pick the booking whose deposit pays this.",
+    "CODE_WRONG": "That code is wrong or already used. Wait for the next one and try again.",
+    "CODE_LOCKED": "Too many wrong codes. Try again in 15 minutes.",
+    "CODE_REQUIRED": "Enter the code from your authenticator app."
   },
   "form": {
     "required": "Fill this in.",
@@ -1805,7 +1808,14 @@
       "submit": "Sign in",
       "business": "Which business?",
       "businessHint": "Your email is on more than one. You can switch by signing in again.",
-      "forgot": "Forgot password?"
+      "forgot": "Forgot password?",
+      "code": "Sign-in code",
+      "codeHint": "Open your authenticator app and enter the 6 digits for Aangan.",
+      "backup": "Backup code",
+      "backupHint": "One of the codes you saved when you turned this on.",
+      "useBackup": "Lost your phone? Use a backup code",
+      "useApp": "Use the code from the app",
+      "back": "Use another account"
     },
     "forgot": {
       "title": "Reset your password",

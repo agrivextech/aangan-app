@@ -1,4 +1,5 @@
 import { zodResolver } from '@hookform/resolvers/zod';
+import { useState } from 'react';
 import { useForm, type Control } from 'react-hook-form';
 import { useTranslations } from 'use-intl';
 import { Button } from '@/components/ui/button';
@@ -10,19 +11,48 @@ import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
 import { useErrorMessage } from '@/i18n/use-error-message';
 import { useSignIn } from '../api/use-sign-in';
+import { CodeStep } from './code-step';
 import { businessesIn, type BusinessChoice } from '../lib/businesses';
+import { needsCode } from '../lib/needs-code';
 import { signInSchema, type SignInValues } from '../schemas/sign-in.schema';
 
+type SignInBody = SignInValues & { businessId?: string };
+
+/** Email and password, then a code when the person has turned that on. */
 export function SignInForm() {
+  const signIn = useSignIn();
+  const [waiting, setWaiting] = useState<SignInBody | null>(null);
+  const enter = (body: SignInBody) =>
+    signIn.mutate(body, { onError: (error) => needsCode(error) && setWaiting(body) });
+  const leaveCode = () => {
+    setWaiting(null);
+    signIn.reset();
+  };
+  if (!waiting) return <PasswordStep signIn={signIn} onEnter={enter} />;
+  return (
+    <CodeStep
+      error={signIn.error}
+      isPending={signIn.isPending}
+      onCode={(code) => signIn.mutate({ ...waiting, code })}
+      onBack={leaveCode}
+    />
+  );
+}
+
+interface PasswordStepProps {
+  signIn: ReturnType<typeof useSignIn>;
+  onEnter: (body: SignInBody) => void;
+}
+
+function PasswordStep({ signIn, onEnter }: PasswordStepProps) {
   const t = useTranslations('app.signIn');
   const errorMessage = useErrorMessage();
-  const signIn = useSignIn();
   const { control, handleSubmit, getValues } = useForm<SignInValues>({
     resolver: zodResolver(signInSchema),
     defaultValues: { email: '', password: '' },
   });
   const businesses = businessesIn(signIn.error);
-  const submit = handleSubmit((values) => signIn.mutate(values));
+  const submit = handleSubmit(onEnter);
   return (
     <Stack gap={4}>
       <SignInFields control={control} onSubmit={() => void submit()} />
@@ -35,7 +65,7 @@ export function SignInForm() {
       <BusinessSheet
         businesses={businesses}
         onClose={signIn.reset}
-        onPick={(businessId) => signIn.mutate({ ...getValues(), businessId })}
+        onPick={(businessId) => onEnter({ ...getValues(), businessId })}
       />
     </Stack>
   );
