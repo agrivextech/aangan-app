@@ -9,7 +9,7 @@ interface Preferences {
   theme: ThemeChoice;
   /** A chime for guests waiting, food that is ready and new kitchen tickets. */
   hasSound: boolean;
-  /** Opens with the fingerprint, face or PIN of this phone. */
+  /** Asks for the fingerprint, face or PIN on every return, not only after ending a shift. */
   hasLock: boolean;
   /** Alert topics turned on or off here; one not named keeps its usual setting. */
   alerts: Record<string, boolean>;
@@ -26,7 +26,7 @@ export const usePreferences = create<PreferencesState>()((setState, getState) =>
   locale: 'en',
   theme: 'system',
   hasSound: true,
-  hasLock: true,
+  hasLock: false,
   alerts: {},
   set: (change) => {
     setState(change);

@@ -19,6 +19,10 @@ describe('lock', () => {
     useSessionState.setState({ status: 'signed-in' });
   });
 
+  it('is off until someone wants it', () => {
+    expect(usePreferences.getInitialState().hasLock).toBe(false);
+  });
+
   it('locks a signed-in app', async () => {
     await lock();
     expect(isLocked()).toBe(true);

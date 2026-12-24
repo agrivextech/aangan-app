@@ -1888,8 +1888,8 @@
       "open": "Unlock",
       "password": "Sign in with password",
       "prompt": "Open Aangan",
-      "setting": "Open with fingerprint or face",
-      "settingHint": "Asks when the app opens, and after a minute away.",
+      "setting": "Ask for fingerprint or face every time",
+      "settingHint": "When the app opens, and after a minute away. Good for a phone that shows sales and reports.",
       "noPhoneLock": "Add a fingerprint, face or PIN in this phone's settings first.",
       "turnOn": "Turn on the app lock",
       "turnOff": "Turn off the app lock"
