@@ -1,0 +1,44 @@
+name: Security
+
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  GITLEAKS: 8.28.0
+  GITLEAKS_SHA256: a65b5253807a68ac0cafa4414031fd740aeb55f54fb7e55f386acb52e6a840eb
+  SEMGREP: 1.190.0
+  SEMGREP_RULES: bcee624f7732fd29d7fea9a3256a4aa9d3a9bbe3
+
+jobs:
+  secrets:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with: { fetch-depth: 0 }
+      - name: Look for keys and passwords in every commit
+        run: |
+          file="gitleaks_${GITLEAKS}_linux_x64.tar.gz"
+          curl -sSfLo "/tmp/$file" "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS}/$file"
+          echo "$GITLEAKS_SHA256  /tmp/$file" | sha256sum --check
+          tar xzf "/tmp/$file" -C /tmp gitleaks
+          /tmp/gitleaks git --redact --no-banner .
+
+  unsafe-code:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - name: Look for unsafe code
+        run: |
+          rules=/tmp/rules
+          git init -q "$rules"
+          git -C "$rules" fetch -q --depth 1 https://github.com/semgrep/semgrep-rules "$SEMGREP_RULES"
+          git -C "$rules" checkout -q FETCH_HEAD
+          # The rules' own test files are not rules.
+          find "$rules" -name '*.test.yaml' -delete
+          pipx run "semgrep==$SEMGREP" scan --error --severity ERROR --metrics off \
+            --config "$rules/javascript" --config "$rules/typescript" --config "$rules/dockerfile" .
