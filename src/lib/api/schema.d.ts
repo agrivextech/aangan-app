@@ -2388,6 +2388,54 @@ export interface paths {
         patch: operations["TdsRatesController_update"];
         trace?: never;
     };
+    "/v1/approvals": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ApprovalsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/approvals/limits": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ApprovalsController_limits"];
+        put: operations["ApprovalsController_saveLimits"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/approvals/{id}/approve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ApprovalsController_approve"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/orders/pickup": {
         parameters: {
             query?: never;
@@ -7069,12 +7117,12 @@ export interface components {
             /** @example Head waiter */
             name: string;
             description?: string;
-            permissions: ("business.manage" | "subscription.manage" | "staff.manage" | "salary.manage" | "device.manage" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.manage" | "promotion.manage" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.manage" | "cash.manage" | "expense.manage" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions: ("business.manage" | "subscription.manage" | "staff.manage" | "salary.manage" | "device.manage" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.manage" | "promotion.manage" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.manage" | "cash.manage" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
         };
         UpdateRoleDto: {
             /** @example Head waiter */
             name?: string;
-            permissions?: ("business.manage" | "subscription.manage" | "staff.manage" | "salary.manage" | "device.manage" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.manage" | "promotion.manage" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.manage" | "cash.manage" | "expense.manage" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions?: ("business.manage" | "subscription.manage" | "staff.manage" | "salary.manage" | "device.manage" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.manage" | "promotion.manage" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.manage" | "cash.manage" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
             description?: string | null;
         };
         StaffStatsDto: {
@@ -8073,6 +8121,7 @@ export interface components {
             id: string;
             name: string;
             code: string | null;
+            barcode: string | null;
             categoryId: string | null;
             baseUnitId: string;
             baseUnit: string;
@@ -8107,6 +8156,8 @@ export interface components {
             /** @example Chicken */
             name: string;
             code?: string;
+            /** @description Printed on the pack, for a scanner. Null clears it. */
+            barcode?: string | null;
             categoryId?: string;
             baseUnitId: string;
             purchaseUnitId?: string;
@@ -8130,6 +8181,8 @@ export interface components {
             /** @example Chicken */
             name?: string;
             code?: string;
+            /** @description Printed on the pack, for a scanner. Null clears it. */
+            barcode?: string | null;
             baseUnitId?: string;
             purchaseUnitId?: string;
             /** @description Thousandths of the base unit in one purchase unit */
@@ -8730,6 +8783,39 @@ export interface components {
             /** @description Hundredths of a percent: 1000 is 10% */
             rateBps: number;
             isActive?: boolean;
+        };
+        /** @enum {string} */
+        ApprovalKind: "ORDER" | "EXPENSE" | "DRAWER";
+        ApprovalDto: {
+            id: string;
+            kind: components["schemas"]["ApprovalKind"];
+            refId: string;
+            /** @description Paisa; below zero for a short drawer */
+            amount: number;
+            /** @description Order and supplier, or what was spent on */
+            detail: string;
+            requestedBy: string;
+            /** Format: date-time */
+            createdAt: string;
+            approvedBy: string | null;
+            /** Format: date-time */
+            approvedAt: string | null;
+            note: string | null;
+        };
+        ApprovalPageDto: {
+            data: components["schemas"]["ApprovalDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        ApprovalLimitsDto: {
+            /** @description Paisa; purchase orders above it wait for a manager. Null for no limit. */
+            order: number | null;
+            /** @description Paisa; expenses above it wait for a manager. Null for no limit. */
+            expense: number | null;
+            /** @description Paisa; drawers short or over by above it wait for a manager. Null for no limit. */
+            drawer: number | null;
+        };
+        ApproveDto: {
+            note?: string;
         };
         OrderLineAddonDto: {
             addonId: string;
@@ -10799,6 +10885,8 @@ export interface components {
             supplierPhone: string | null;
             /** @enum {string} */
             status: "DRAFT" | "SENT" | "PARTIALLY_RECEIVED" | "RECEIVED" | "CANCELLED";
+            /** @description Above the limit, until a manager approves it */
+            waitsForApproval: boolean;
             /** Format: date-time */
             expectedOn: string | null;
             total: number;
@@ -16240,6 +16328,8 @@ export interface operations {
             query?: {
                 /** @description Days the new stock should last */
                 days?: number;
+                /** @description Busier than usual by this percent, for a festival or booking */
+                extraPercent?: number;
             };
             header?: never;
             path?: never;
@@ -17263,6 +17353,96 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["TdsRateDto"];
                 };
+            };
+        };
+    };
+    ApprovalsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description The approved ones instead */
+                approved?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ApprovalPageDto"];
+                };
+            };
+        };
+    };
+    ApprovalsController_limits: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ApprovalLimitsDto"];
+                };
+            };
+        };
+    };
+    ApprovalsController_saveLimits: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ApprovalLimitsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ApprovalLimitsDto"];
+                };
+            };
+        };
+    };
+    ApprovalsController_approve: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ApproveDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };

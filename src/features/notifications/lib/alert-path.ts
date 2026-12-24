@@ -7,6 +7,7 @@ const PATHS: Record<string, string> = {
   'kot.new': '/kitchen',
   'reservation.online': '/bookings',
   'cash.difference': '/drawer',
+  'approval.waiting': '/approvals',
   'qr_payment.review': '/qr-payments',
 };
 

@@ -17,6 +17,7 @@ const NOTICE_KINDS = [
   'expense.due',
   'qr_payment.review',
   'account.new_device',
+  'approval.waiting',
 ] as const;
 
 /** The message key for an alert's kind label. */
