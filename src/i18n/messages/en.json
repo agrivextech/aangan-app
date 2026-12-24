@@ -1809,7 +1809,19 @@
       "allow": "Allow camera"
     },
     "addMore": "Add more",
-    "course": "When to cook it"
+    "course": "When to cook it",
+    "lock": {
+      "title": "Aangan is locked",
+      "hint": "Use your fingerprint, your face or this phone's PIN.",
+      "open": "Unlock",
+      "password": "Sign in with password",
+      "prompt": "Open Aangan",
+      "setting": "Open with fingerprint or face",
+      "settingHint": "Asks when the app opens, and after a minute away.",
+      "noPhoneLock": "Add a fingerprint, face or PIN in this phone's settings first.",
+      "turnOn": "Turn on the app lock",
+      "turnOff": "Turn off the app lock"
+    }
   },
   "reports": {
     "range": {
