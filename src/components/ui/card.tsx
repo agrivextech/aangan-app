@@ -33,7 +33,7 @@ export function Card({ label, onPress, edge = 'line', actions, children }: CardP
 }
 
 const styles = StyleSheet.create({
-  card: { borderWidth: 1, borderRadius: radius.md, overflow: 'hidden' },
+  card: { borderWidth: 1, borderRadius: radius.md, overflow: 'hidden', flexGrow: 1 },
   body: { gap: space(2), padding: space(3.5) },
   actions: {
     flexDirection: 'row',

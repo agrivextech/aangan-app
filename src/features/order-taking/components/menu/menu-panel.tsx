@@ -15,6 +15,7 @@ import {
   type PosItem,
   type PosMenu,
 } from '@/features/menu';
+import { useIsShort } from '@/hooks/use-content-width';
 import { useLocalName } from '@/i18n/use-local-name';
 import { space } from '@/theme/tokens';
 import { ItemTile } from './item-tile';
@@ -35,16 +36,25 @@ export function MenuPanel({ menu, counts, onPick, onOptions, width }: MenuPanelP
   const [query, setQuery] = useState('');
   const filter = useMenuFilter(menu);
   const isSearching = !!query.trim();
+  const isShort = useIsShort();
+  const filters = isSearching ? null : <MenuFilters menu={menu} filter={filter} />;
   const items = filterItems(isSearching ? menu.items : filter.items, filter.categoryId, query);
   return (
     <>
       <Stack gap={3} style={{ paddingTop: space(3), paddingBottom: space(0.5) }}>
         <MenuSearch value={query} onChange={setQuery} items={menu.items} onPick={onPick} />
-        {isSearching ? null : <MenuFilters menu={menu} filter={filter} />}
+        {isShort ? null : filters}
       </Stack>
       <TileGrid
         items={items}
         width={width}
+        header={
+          isShort && filters ? (
+            <Stack gap={3} style={{ marginHorizontal: -space(2.5), paddingBottom: space(1.5) }}>
+              {filters}
+            </Stack>
+          ) : undefined
+        }
         renderTile={(item) => (
           <ItemTile
             item={item}

@@ -4,6 +4,7 @@ import { useState, type ReactNode } from 'react';
 import { useTranslations } from 'use-intl';
 import { Screen } from '@/components/layout/screen';
 import { ChipGroup } from '@/components/ui/chip-group';
+import { Controls } from '@/components/ui/controls';
 import { IconButton } from '@/components/ui/icon-button';
 import { Segmented } from '@/components/ui/segmented';
 import { Stack } from '@/components/ui/stack';
@@ -38,7 +39,7 @@ export function KitchenScreen({ actions }: { actions?: ReactNode }) {
       }
     >
       <Stack gap={3} style={{ paddingVertical: space(3) }}>
-        <Stack style={{ paddingHorizontal: space(4) }}>
+        <Controls>
           <Segmented<View>
             label={t('title')}
             value={view}
@@ -49,7 +50,7 @@ export function KitchenScreen({ actions }: { actions?: ReactNode }) {
             ]}
             onChange={setView}
           />
-        </Stack>
+        </Controls>
         <StationFilter value={stationId} onChange={setStationId} />
       </Stack>
       {view === 'line' ? <TicketBoard query={open} /> : null}

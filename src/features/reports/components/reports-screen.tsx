@@ -3,6 +3,7 @@ import { useState, type ComponentType } from 'react';
 import { useTranslations } from 'use-intl';
 import { Screen } from '@/components/layout/screen';
 import { ChipGroup } from '@/components/ui/chip-group';
+import { Controls } from '@/components/ui/controls';
 import { ScrollBody } from '@/components/ui/scroll-body';
 import { Stack } from '@/components/ui/stack';
 import { usePullRefresh } from '@/hooks/use-pull-refresh';
@@ -38,9 +39,9 @@ export function ReportsScreen() {
   return (
     <Screen title={t('title')} backTo="/more">
       <Stack gap={3} style={{ paddingTop: space(3) }}>
-        <Stack style={{ paddingHorizontal: space(4) }}>
+        <Controls>
           <RangePicker range={range} onChange={setRange} />
-        </Stack>
+        </Controls>
         <ChipGroup
           label={t('tabsLabel')}
           chips={NAMES.map((id) => ({ id, label: t(`tabs.${id}`) }))}
@@ -48,7 +49,7 @@ export function ReportsScreen() {
           onChange={setName}
         />
       </Stack>
-      <ScrollBody key={name} {...pull}>
+      <ScrollBody isFull key={name} {...pull}>
         <Report range={range} />
       </ScrollBody>
     </Screen>

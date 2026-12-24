@@ -1,6 +1,5 @@
 import { useRouter } from 'expo-router';
 import { useDeferredValue, useState } from 'react';
-import { FlatList } from 'react-native';
 import { useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
 import { Screen } from '@/components/layout/screen';
@@ -8,6 +7,8 @@ import { Amount } from '@/components/ui/amount';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { ChipGroup } from '@/components/ui/chip-group';
+import { CardList } from '@/components/ui/card-list';
+import { Controls } from '@/components/ui/controls';
 import { EmptyState } from '@/components/ui/empty-state';
 import { SearchBox } from '@/components/ui/search-box';
 import { Row, Stack } from '@/components/ui/stack';
@@ -38,7 +39,7 @@ export function BillsScreen() {
   return (
     <Screen title={t('title')} backTo="/more">
       <Stack gap={3} style={{ paddingVertical: space(3) }}>
-        <Stack gap={2} style={{ paddingHorizontal: space(4) }}>
+        <Controls>
           <RangePicker range={range} onChange={setRange} />
           <SearchBox
             label={t('list.search')}
@@ -46,7 +47,7 @@ export function BillsScreen() {
             value={search}
             onChange={setSearch}
           />
-        </Stack>
+        </Controls>
         <ChipGroup<PaymentStatus | null>
           label={t('list.state')}
           chips={[
@@ -91,24 +92,17 @@ function BillList({ query }: { query: BillQuery }) {
   return (
     <QueryView query={bills}>
       {({ pages }) => (
-        <FlatList
-          data={pages.flatMap((page) => page.data)}
-          keyExtractor={(bill) => bill.id}
-          renderItem={({ item }) => <BillCard bill={item} />}
-          keyboardShouldPersistTaps="handled"
-          contentContainerStyle={{
-            gap: space(2.5),
-            paddingHorizontal: space(4),
-            paddingBottom: space(4),
-          }}
-          ListEmptyComponent={
+        <CardList
+          items={pages.flatMap((page) => page.data)}
+          renderCard={(item) => <BillCard bill={item} />}
+          empty={
             isNarrowed ? (
               <EmptyState title={t('noMatchTitle')} />
             ) : (
               <EmptyState title={t('emptyTitle')} description={t('emptyDescription')} />
             )
           }
-          ListFooterComponent={
+          footer={
             bills.hasNextPage ? (
               <Button
                 variant="secondary"

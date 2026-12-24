@@ -3,6 +3,7 @@ import { useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
 import { Screen } from '@/components/layout/screen';
 import { ChipGroup } from '@/components/ui/chip-group';
+import { Controls } from '@/components/ui/controls';
 import { SearchBox } from '@/components/ui/search-box';
 import { Segmented } from '@/components/ui/segmented';
 import { Stack } from '@/components/ui/stack';
@@ -25,7 +26,7 @@ export function OrdersScreen({ actions }: { actions?: ReactNode }) {
   return (
     <Screen title={t('title')} actions={actions}>
       <Stack gap={3} style={{ paddingVertical: space(3) }}>
-        <Stack gap={3} style={{ paddingHorizontal: space(4) }}>
+        <Controls>
           <ViewSwitch value={view} openCount={open.data?.length} onChange={setView} />
           <SearchBox
             label={t('search')}
@@ -33,7 +34,7 @@ export function OrdersScreen({ actions }: { actions?: ReactNode }) {
             value={filters.search}
             onChange={(search) => setFilters({ ...filters, search })}
           />
-        </Stack>
+        </Controls>
         <TypeChips
           orders={query.data ?? []}
           value={filters.type}

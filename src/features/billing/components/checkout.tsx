@@ -19,7 +19,7 @@ import { PayButton, PaymentPanel } from './pay/payment-panel';
 import { BillSide } from './summary/bill-side';
 
 /** From here the bill and the payment stand side by side. */
-const WIDE = 900;
+const WIDE = 768;
 
 export interface CheckoutProps extends CheckoutOptions {
   methods: PaymentMethod[];

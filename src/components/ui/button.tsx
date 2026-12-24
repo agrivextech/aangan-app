@@ -66,7 +66,7 @@ export function Button(props: ButtonProps) {
       onPress={onPress}
       style={({ pressed }) => [
         styles.base,
-        { height: control[size], paddingHorizontal: space(size === 'sm' ? 3 : 4) },
+        { minHeight: control[size], paddingHorizontal: space(size === 'sm' ? 3 : 4) },
         { backgroundColor: pressed ? look.pressed : look.fill, borderColor: look.border },
         isWide && styles.wide,
         isOff && styles.off,
@@ -79,7 +79,8 @@ export function Button(props: ButtonProps) {
         size={size === 'sm' ? 'sm' : size === 'lg' ? 'md' : 'base'}
         weight="medium"
         tone={look.text}
-        numberOfLines={1}
+        numberOfLines={2}
+        align="center"
         style={styles.label}
       >
         {label}
@@ -94,11 +95,12 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     gap: space(2),
+    paddingVertical: space(1.5),
     borderRadius: radius.sm,
     borderWidth: 1,
   },
   // Three in a wrapping row break onto a second line instead of cutting their words.
-  wide: { flex: 1, minWidth: 124 },
+  wide: { flex: 1, minWidth: 124, alignSelf: 'stretch' },
   off: { opacity: 0.45 },
   label: { flexShrink: 1 },
 });

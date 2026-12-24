@@ -44,11 +44,13 @@ export function Segmented<Value extends string>(props: SegmentedProps<Value>) {
 const styles = StyleSheet.create({
   box: { borderWidth: 1, borderRadius: radius.sm, padding: space(0.5), height: control.md },
   option: {
-    flex: 1,
+    // A longer name takes more of the row than a short one.
+    flexGrow: 1,
+    flexShrink: 1,
     height: '100%',
     alignItems: 'center',
     justifyContent: 'center',
     borderRadius: radius.sm - 1,
-    paddingHorizontal: space(2),
+    paddingHorizontal: space(1.5),
   },
 });

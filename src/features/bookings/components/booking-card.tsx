@@ -104,6 +104,6 @@ function DepositLine({ booking }: { booking: Booking }) {
 }
 
 const styles = StyleSheet.create({
-  card: { borderWidth: 1, borderRadius: radius.md, padding: space(3.5) },
+  card: { flexGrow: 1, borderWidth: 1, borderRadius: radius.md, padding: space(3.5) },
   time: { width: 62 },
 });
