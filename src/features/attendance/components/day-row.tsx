@@ -12,6 +12,7 @@ const TONES: Record<AttendanceDay['status'], BadgeTone> = {
   ABSENT: 'danger',
   LEAVE: 'brand',
   OFF: 'neutral',
+  HOLIDAY: 'neutral',
   UNPLANNED: 'neutral',
 };
 
