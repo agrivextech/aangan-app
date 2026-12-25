@@ -2356,6 +2356,12 @@
       "radius": "How near counts",
       "within": "Within {meters} m of the café",
       "saved": "Saved"
+    },
+    "targets": {
+      "title": "My targets this month",
+      "reached": "Reached {reached}",
+      "reachedOf": "Reached {reached} of {target}",
+      "notYet": "Not yet"
     }
   },
   "dailySummary": {

@@ -13,6 +13,7 @@ import { useColors } from '@/theme/use-colors';
 import { attendanceKeys, useClock } from '../api/use-clock';
 import { ClockCard } from './clock-card';
 import { MyDays } from './my-days';
+import { MyTargets } from './my-targets';
 import { TeamToday } from './team-today';
 import { WaitingPhones } from './waiting-phones';
 
@@ -31,6 +32,7 @@ export function AttendanceScreen() {
             <ClockCard clock={data} />
             {isManager ? <WaitingPhones /> : null}
             {isManager ? <TeamToday /> : null}
+            <MyTargets />
             <MyDays />
             {isManager ? <SetupRow isOn={data.usesPhone} /> : null}
           </ScrollBody>

@@ -5620,6 +5620,102 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/incentives/mine": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["IncentivesController_mine"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/incentives/rules": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["IncentivesController_list"];
+        put?: never;
+        post: operations["IncentivesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/incentives/rules/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["IncentivesController_update"];
+        post?: never;
+        delete: operations["IncentivesController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/incentives/months/{month}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["IncentivesController_sheet"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/incentives/months/{month}/approve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["IncentivesController_approve"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/incentives/months/{month}/undo": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["IncentivesController_undo"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/guest/tables/{token}": {
         parameters: {
             query?: never;
@@ -13465,6 +13561,82 @@ export interface components {
             /** @description Default today */
             givenOn?: string;
             note?: string;
+        };
+        IncentiveResultDto: {
+            ruleId: string;
+            rule: string;
+            /** @enum {string} */
+            measure: "SERVED_SALES" | "BILLED_SALES" | "SERVED_ORDERS" | "SOLD_ITEMS";
+            userId: string;
+            name: string;
+            achieved: number;
+            target: number;
+            /** @enum {string} */
+            reward: "FIXED" | "PERCENT" | "EACH";
+            rewardValue: number;
+            mostPaid: number | null;
+            /** @description Paisa */
+            earned: number;
+            /** @description Only people on the payroll are paid */
+            isOnPayroll: boolean;
+        };
+        IncentiveRuleDto: {
+            id: string;
+            name: string;
+            /** @enum {string} */
+            measure: "SERVED_SALES" | "BILLED_SALES" | "SERVED_ORDERS" | "SOLD_ITEMS";
+            menuItemIds: string[];
+            roleId: string | null;
+            role: string | null;
+            target: number;
+            /** @enum {string} */
+            reward: "FIXED" | "PERCENT" | "EACH";
+            rewardValue: number;
+            mostPaid: number | null;
+            startsOn: string;
+            endsOn: string | null;
+        };
+        SaveIncentiveRuleDto: {
+            /** @example Dessert month */
+            name: string;
+            /** @enum {string} */
+            measure: "SERVED_SALES" | "BILLED_SALES" | "SERVED_ORDERS" | "SOLD_ITEMS";
+            /** @description For SOLD_ITEMS: the dishes that count */
+            menuItemIds?: string[];
+            /** @description Everyone when left out */
+            roleId?: string;
+            /** @description A month: paisa for sales, a count for orders and dishes */
+            target: number;
+            /**
+             * @description FIXED once it is reached; PERCENT of sales or an amount for EACH one above it
+             * @enum {string}
+             */
+            reward: "FIXED" | "PERCENT" | "EACH";
+            /** @description Paisa for FIXED and EACH, hundredths of a percent for PERCENT */
+            rewardValue: number;
+            /** @description The most one person gets, paisa */
+            mostPaid?: number;
+            /**
+             * @description First day of the first Nepali month
+             * @example 2026-12-16
+             */
+            startsOn: string;
+            /** @description First day of the last Nepali month; goes on when left out */
+            endsOn?: string;
+        };
+        IncentiveSheetDto: {
+            startsOn: string;
+            endsOn: string;
+            isOver: boolean;
+            /** Format: date-time */
+            approvedAt: string | null;
+            /** @description What goes, or went, on the salaries, paisa */
+            payable: number;
+            rows: components["schemas"]["IncentiveResultDto"][];
+        };
+        ApproveIncentivesDto: {
+            /** @description The payable total shown on the sheet, paisa */
+            payable: number;
         };
         GuestPlaceDto: {
             business: string;
@@ -26152,6 +26324,181 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    IncentivesController_mine: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["IncentiveResultDto"][];
+                };
+            };
+        };
+    };
+    IncentivesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["IncentiveRuleDto"][];
+                };
+            };
+        };
+    };
+    IncentivesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveIncentiveRuleDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["IncentiveRuleDto"];
+                };
+            };
+        };
+    };
+    IncentivesController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveIncentiveRuleDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["IncentiveRuleDto"];
+                };
+            };
+        };
+    };
+    IncentivesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    IncentivesController_sheet: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description First day of a Nepali month */
+                month: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["IncentiveSheetDto"];
+                };
+            };
+        };
+    };
+    IncentivesController_approve: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description First day of a Nepali month */
+                month: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ApproveIncentivesDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["IncentiveSheetDto"];
+                };
+            };
+        };
+    };
+    IncentivesController_undo: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                /** @description First day of a Nepali month */
+                month: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["IncentiveSheetDto"];
+                };
             };
         };
     };
