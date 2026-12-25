@@ -21,6 +21,7 @@ export const NOTICE_KINDS = [
   'attendance.new_phone',
   'report.daily',
   'support.reply',
+  'account.closing',
 ] as const;
 
 /** The message key for an alert's kind label. */
