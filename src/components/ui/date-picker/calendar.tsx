@@ -8,7 +8,7 @@ import { useColors } from '@/theme/use-colors';
 import { IconButton } from '../icon-button';
 import { Row, Stack } from '../stack';
 import { Txt } from '../txt';
-import { bsOf, bsSpan, formatBs } from './bikram-sambat';
+import { bsOf, bsSpan, formatBs, hasBs } from './bikram-sambat';
 import {
   firstOfMonth,
   isIsoDay,
@@ -115,7 +115,7 @@ function DayButton({ day, isSelected, isInMonth, isDisabled, onSelect }: DayButt
         {Number(day.slice(8))}
       </Txt>
       <Txt size="xs" isNumeric tone={isSelected ? 'onBrand' : 'inkFaint'}>
-        {bsOf(day).day}
+        {hasBs(day) ? bsOf(day).day : null}
       </Txt>
     </Pressable>
   );

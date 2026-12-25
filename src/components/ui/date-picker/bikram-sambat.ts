@@ -9,6 +9,11 @@ export interface BsDay {
 
 const cache = new Map<string, BsDay>();
 
+/** The converter knows BS 2000 to 2090; a birthday or a new passport can fall outside it. */
+const KNOWN = { first: '1943-04-14', last: '2034-04-13' };
+
+export const hasBs = (iso: string) => iso >= KNOWN.first && iso <= KNOWN.last;
+
 /** The Bikram Sambat date of a day, for the second line under each AD date. */
 export function bsOf(iso: string): BsDay {
   const known = cache.get(iso);
@@ -43,7 +48,9 @@ export function bsMonthName(month: number, locale: string): string {
   return names[month - 1] ?? '';
 }
 
+/** Empty for a day the converter does not know. */
 export function formatBs(iso: string, locale: string): string {
+  if (!hasBs(iso)) return '';
   const { year, month, day } = bsOf(iso);
   return `${day} ${bsMonthName(month, locale)} ${year}`;
 }
@@ -56,6 +63,7 @@ interface SpanWords {
 
 /** The BS months a run of AD days touches, such as "Mangsir and Poush 2083". */
 export function bsSpan(first: string, last: string, { locale, joiner }: SpanWords): string {
+  if (!hasBs(first) || !hasBs(last)) return '';
   const start = bsOf(first);
   const end = bsOf(last);
   if (start.month === end.month) return `${bsMonthName(start.month, locale)} ${start.year}`;

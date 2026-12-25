@@ -4116,6 +4116,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/hotel/room-guests": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RoomChargesController_guests"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/stats/purchases": {
         parameters: {
             query?: never;
@@ -6420,6 +6436,1878 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/connector-api/messages": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ConnectorApiController_waiting"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/connector-api/messages/{id}/done": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ConnectorApiController_done"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/connector-api/calls": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ConnectorApiController_call"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/connectors": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ConnectorsController_list"];
+        put?: never;
+        post: operations["ConnectorsController_add"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/connectors/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ConnectorsController_save"];
+        post?: never;
+        delete: operations["ConnectorsController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/connectors/{id}/keys": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ConnectorsController_renew"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/connector-messages": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ConnectorsController_messages"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/connector-messages/{id}/retry": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ConnectorsController_retry"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/connector-messages/{id}/by-hand": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ConnectorsController_byHand"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stay-requests": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StayRequestsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stay-requests/{id}/close": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["StayRequestsController_close"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online/shops/{slug}/rooms": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GuestLinkController_search"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online/shops/{slug}/room-bookings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GuestLinkController_book"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel-guest/{token}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GuestLinkController_view"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel-guest/{token}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GuestLinkController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel-guest/{token}/stays/{id}/papers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GuestLinkController_prepare"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel-guest/{token}/stays/{id}/photos": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GuestLinkController_addPhoto"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel-guest/{token}/stays/{id}/requests": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GuestLinkController_ask"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel-calendars/{token}.ics": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ChannelApiController_calendar"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/channel-api/rates": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ChannelApiController_rates"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/channel-api/bookings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ChannelApiController_book"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/channel-api/bookings/{ref}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ChannelApiController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/channels": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HotelChannelsController_list"];
+        put?: never;
+        post: operations["HotelChannelsController_add"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/channels/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["HotelChannelsController_save"];
+        post?: never;
+        delete: operations["HotelChannelsController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/channels/{id}/key": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HotelChannelsController_makeKey"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/channels/{id}/read": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HotelChannelsController_read"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/venues": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["EventsSetupController_listVenue"];
+        put?: never;
+        post: operations["EventsSetupController_addVenue"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/venues/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["EventsSetupController_saveVenue"];
+        post?: never;
+        delete: operations["EventsSetupController_removeVenue"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/event-packages": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["EventsSetupController_listPackage"];
+        put?: never;
+        post: operations["EventsSetupController_addPackage"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/event-packages/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["EventsSetupController_savePackage"];
+        post?: never;
+        delete: operations["EventsSetupController_removePackage"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/event-gear": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["EventsSetupController_listGear"];
+        put?: never;
+        post: operations["EventsSetupController_addGear"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/event-gear/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["EventsSetupController_saveGear"];
+        post?: never;
+        delete: operations["EventsSetupController_removeGear"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/events": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HotelEventsController_list"];
+        put?: never;
+        post: operations["HotelEventsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/events/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HotelEventsController_get"];
+        put: operations["HotelEventsController_update"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/events/{id}/quote": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HotelEventsController_quote"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/events/{id}/confirm": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HotelEventsController_confirm"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/events/{id}/bill": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HotelEventsController_bill"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/events/{id}/finish": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HotelEventsController_finish"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/events/{id}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HotelEventsController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/performance": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PerformanceController_past"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/forecast": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PerformanceController_ahead"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/fx-accounts": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ForeignGuestsController_accounts"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/fx-receipts": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ForeignGuestsController_receipts"];
+        put?: never;
+        post: operations["ForeignGuestsController_give"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/register": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ForeignGuestsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/register/reported": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ForeignGuestsController_markReported"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stays/{id}/guests": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ForeignGuestsController_guests"];
+        put?: never;
+        post: operations["ForeignGuestsController_saveGuest"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stays/{id}/guests/{guestId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["ForeignGuestsController_removeGuest"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/housekeeping": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HousekeepingController_rooms"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/housekeeping/people": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HousekeepingController_people"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/housekeeping/report": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HousekeepingController_report"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/housekeeping/plan": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HousekeepingController_plan"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/housekeeping/rooms/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HousekeepingController_setCondition"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/repairs": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HousekeepingController_listRepairs"];
+        put?: never;
+        post: operations["HousekeepingController_askRepair"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/repairs/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["HousekeepingController_changeRepair"];
+        trace?: never;
+    };
+    "/v1/hotel/repairs/{id}/close": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HousekeepingController_closeRepair"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/lost-items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HousekeepingController_listLost"];
+        put?: never;
+        post: operations["HousekeepingController_addLost"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/lost-items/{id}/close": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HousekeepingController_closeLost"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/meals": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["NightAuditController_mealsToday"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/night-audit": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["NightAuditController_preview"];
+        put?: never;
+        post: operations["NightAuditController_close"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/night-audits": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["NightAuditController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/night-audits/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["NightAuditController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/accounts": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HotelAccountsController_list"];
+        put?: never;
+        post: operations["HotelAccountsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/accounts/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HotelAccountsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["HotelAccountsController_update"];
+        trace?: never;
+    };
+    "/v1/hotel/accounts/{id}/commissions": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HotelAccountsController_listCommissions"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/accounts/{id}/commissions/pay": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["HotelAccountsController_payCommissions"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/settings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HotelSettingsController_view"];
+        put: operations["HotelSettingsController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/room-types": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RoomsController_listTypes"];
+        put?: never;
+        post: operations["RoomsController_createType"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/room-types/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["RoomsController_removeType"];
+        options?: never;
+        head?: never;
+        patch: operations["RoomsController_updateType"];
+        trace?: never;
+    };
+    "/v1/hotel/rooms": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RoomsController_listRooms"];
+        put?: never;
+        post: operations["RoomsController_createRoom"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/rooms/many": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["RoomsController_createRooms"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/rooms/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["RoomsController_removeRoom"];
+        options?: never;
+        head?: never;
+        patch: operations["RoomsController_updateRoom"];
+        trace?: never;
+    };
+    "/v1/hotel/room-blocks": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RoomsController_listBlocks"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/rooms/{id}/blocks": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["RoomsController_block"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/room-blocks/{id}/release": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["RoomsController_release"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/offers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RatesController_offers"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/rate-plans": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RatesController_plans"];
+        put?: never;
+        post: operations["RatesController_createPlan"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/rate-plans/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["RatesController_removePlan"];
+        options?: never;
+        head?: never;
+        patch: operations["RatesController_updatePlan"];
+        trace?: never;
+    };
+    "/v1/hotel/seasons": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RatesController_seasons"];
+        put?: never;
+        post: operations["RatesController_addSeason"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/seasons/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["RatesController_saveSeason"];
+        post?: never;
+        delete: operations["RatesController_removeSeason"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/pricing-rules": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RatesController_rules"];
+        put?: never;
+        post: operations["RatesController_addRule"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/pricing-rules/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["RatesController_saveRule"];
+        post?: never;
+        delete: operations["RatesController_removeRule"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/guests": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GuestsController_list"];
+        put?: never;
+        post: operations["GuestsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/guests/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GuestsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["GuestsController_update"];
+        trace?: never;
+    };
+    "/v1/hotel/guests/{id}/files/{fileId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GuestsController_file"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/read-passport": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GuestsController_readPassport"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stays": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BookingsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stays/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BookingsController_stay"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["BookingsController_change"];
+        trace?: never;
+    };
+    "/v1/hotel/stays/{id}/no-show": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BookingsController_noShow"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/bookings/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BookingsController_booking"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["BookingsController_update"];
+        trace?: never;
+    };
+    "/v1/hotel/bookings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BookingsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/bookings/{id}/stays": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BookingsController_addStay"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/bookings/{id}/confirm": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BookingsController_confirm"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/bookings/{id}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BookingsController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/board": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["FrontDeskController_today"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/calendar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["FrontDeskController_calendar"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stays/{id}/room": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FrontDeskController_assign"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stays/{id}/check-in": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FrontDeskController_checkIn"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stays/{id}/prepare-check-out": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FrontDeskController_prepare"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/stays/{id}/check-out": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FrontDeskController_checkOut"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/folios": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["FoliosController_open"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/folios/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["FoliosController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["FoliosController_setBuyer"];
+        trace?: never;
+    };
+    "/v1/hotel/folios/{id}/charges": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FoliosController_charge"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/folios/{id}/split": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FoliosController_split"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/folios/{id}/move": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FoliosController_move"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/folios/{id}/invoice": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FoliosController_invoice"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/folios/{id}/payments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FoliosController_pay"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/folios/{id}/refunds": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FoliosController_refund"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/folio-charges/{id}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FoliosController_cancelCharge"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/services": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HotelServicesController_list"];
+        put?: never;
+        post: operations["HotelServicesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/services/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["HotelServicesController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["HotelServicesController_update"];
+        trace?: never;
+    };
+    "/v1/stats/customers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomerStatsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers/aging": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomerAgingController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomersController_list"];
+        put?: never;
+        post: operations["CustomersController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomersController_get"];
+        put?: never;
+        post?: never;
+        delete: operations["CustomersController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["CustomersController_update"];
+        trace?: never;
+    };
+    "/v1/customers/{id}/ledger": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomersController_statement"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers/{id}/settlements": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CustomersController_settle"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers/{id}/adjustments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CustomersController_adjust"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/qr-settings": {
         parameters: {
             query?: never;
@@ -6606,118 +8494,6 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["ImportsController_importCustomers"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/stats/customers": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomerStatsController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers/aging": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomerAgingController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomersController_list"];
-        put?: never;
-        post: operations["CustomersController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomersController_get"];
-        put?: never;
-        post?: never;
-        delete: operations["CustomersController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["CustomersController_update"];
-        trace?: never;
-    };
-    "/v1/customers/{id}/ledger": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomersController_statement"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers/{id}/settlements": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["CustomersController_settle"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers/{id}/adjustments": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["CustomersController_adjust"];
         delete?: never;
         options?: never;
         head?: never;
@@ -8843,12 +10619,12 @@ export interface components {
             /** @example Head waiter */
             name: string;
             description?: string;
-            permissions: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "staff.documents" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "staff.documents" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export" | "hotel.view" | "hotel.book" | "hotel.charge" | "hotel.housekeeping" | "hotel.audit" | "hotel.manage")[];
         };
         UpdateRoleDto: {
             /** @example Head waiter */
             name?: string;
-            permissions?: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "staff.documents" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions?: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "staff.documents" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export" | "hotel.view" | "hotel.book" | "hotel.charge" | "hotel.housekeeping" | "hotel.audit" | "hotel.manage")[];
             description?: string | null;
         };
         StaffStatsDto: {
@@ -9220,7 +10996,7 @@ export interface components {
             id: string;
             name: string;
             /** @enum {string} */
-            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
+            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
             sortOrder: number;
             isActive: boolean;
             /** @description Offered in the current branch */
@@ -9230,14 +11006,14 @@ export interface components {
             /** @example Fonepay QR */
             name: string;
             /** @enum {string} */
-            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
+            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
             sortOrder?: number;
         };
         UpdatePaymentMethodDto: {
             /** @example Fonepay QR */
             name?: string;
             /** @enum {string} */
-            type?: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
+            type?: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
             sortOrder?: number;
             /** @description Hide everywhere; history is kept */
             isActive?: boolean;
@@ -11585,7 +13361,7 @@ export interface components {
         };
         BranchPaymentDto: {
             /** @enum {string} */
-            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
+            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
             /** @description Paisa taken with tips, less refunds */
             net: number;
         };
@@ -12074,7 +13850,7 @@ export interface components {
             customerId?: string | null;
             paymentMethodId: string;
             /** @enum {string} */
-            methodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
+            methodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
             amount: number;
             tendered?: number | null;
             change?: number | null;
@@ -12097,6 +13873,8 @@ export interface components {
             reference?: string;
             /** @description Booking whose deposit pays this part */
             reservationId?: string;
+            /** @description Hotel guest whose room it goes on */
+            folioId?: string;
         };
         TakePaymentDto: {
             /** @description Several = split tender */
@@ -12310,6 +14088,21 @@ export interface components {
             /** @description Positive adds, negative removes */
             points: number;
             note: string;
+        };
+        /** @enum {string} */
+        MealPlan: "EP" | "CP" | "MAP" | "AP";
+        RoomGuestDto: {
+            folioId: string;
+            /** @example 204 */
+            room: string;
+            guest: string;
+            /** @description How many sleep in the room */
+            guests: number;
+            mealPlan: components["schemas"]["MealPlan"];
+            /** @description Paisa on the room so far */
+            due: number;
+            /** @description Pay the bill with this method and the folio */
+            paymentMethodId: string;
         };
         PurchaseStatsDto: {
             /** @description Bills dated in the window, paisa */
@@ -12963,7 +14756,7 @@ export interface components {
         DataExportDto: {
             /** @description The password of the owner asking */
             password: string;
-            sections: ("setup" | "menu" | "sales" | "customers" | "stock" | "money" | "accounting" | "staff" | "activity" | "files")[];
+            sections: ("setup" | "menu" | "sales" | "customers" | "stock" | "money" | "accounting" | "staff" | "hotel" | "activity" | "files")[];
         };
         ClosureDto: {
             reason: string;
@@ -13937,6 +15730,8 @@ export interface components {
             /** @enum {string} */
             menuFor: "TAKEAWAY" | "DELIVERY";
             isBookingOn: boolean;
+            /** @description Hotel rooms can be booked */
+            hasRooms: boolean;
             /**
              * @description Whether orders are taken now; bookings do not depend on it
              * @enum {string}
@@ -14132,6 +15927,12 @@ export interface components {
             /** @description Only for bills a device issued offline, sent through sync */
             offline?: components["schemas"]["OfflineBillDto"];
         };
+        BillStayDto: {
+            folioId: string;
+            folioNumber: number;
+            stayId?: string | null;
+            room?: string | null;
+        };
         BillDto: {
             subtotal: number;
             discountTotal: number;
@@ -14153,7 +15954,9 @@ export interface components {
             /** @example 2083/84 */
             fiscalYear: string;
             number: string;
-            orderId: string;
+            orderId?: string | null;
+            /** @description The hotel guest it is for, instead of an order */
+            stay?: components["schemas"]["BillStayDto"] | null;
             customerId?: string | null;
             buyerName?: string | null;
             buyerPan?: string | null;
@@ -14166,9 +15969,9 @@ export interface components {
             status: "ISSUED" | "CANCELLED";
             cashierId: string;
             cashierName?: string | null;
-            orderNumber: number;
-            /** @enum {string} */
-            orderType: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            orderNumber?: number | null;
+            /** @enum {string|null} */
+            orderType?: "DINE_IN" | "TAKEAWAY" | "DELIVERY" | null;
             /** @description Table names, when dine-in */
             tables: string[];
             /** @description Paisa taken back by credit notes so far */
@@ -14200,7 +16003,7 @@ export interface components {
             amount: number;
             methodName: string;
             /** @enum {string} */
-            methodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
+            methodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
             reference?: string | null;
             /** Format: date-time */
             createdAt: string;
@@ -14275,6 +16078,11 @@ export interface components {
         TicketPaymentDto: {
             method: string;
             amount: number;
+            /**
+             * @description The hotel room it was put on; the guest signs for it
+             * @example 204, Emma Wilson
+             */
+            room?: string | null;
         };
         PrintedTicketDto: {
             /** @enum {string} */
@@ -14329,7 +16137,7 @@ export interface components {
             /** @description The Firebase token of this phone */
             token: string;
             /** @description What this phone should not be told while the app is closed */
-            muted?: ("tables" | "food" | "kitchen" | "online" | "money" | "stock" | "other")[];
+            muted?: ("tables" | "food" | "kitchen" | "online" | "money" | "stock" | "hotel" | "other")[];
         };
         PhoneDto: {
             /** @description The Firebase token of this phone */
@@ -14399,6 +16207,8 @@ export interface components {
             hours: components["schemas"]["ShopHoursDto"];
             types: ("TAKEAWAY" | "DELIVERY")[];
             isBookingOn: boolean;
+            /** @description Rooms can be booked here too */
+            hasRooms: boolean;
         };
         UploadFileDto: {
             /** Format: binary */
@@ -14413,6 +16223,2089 @@ export interface components {
             sizeBytes: number;
             /** Format: date-time */
             createdAt: string;
+        };
+        ConnectorMessageDto: {
+            id: string;
+            event: string;
+            /** Format: date-time */
+            at: string;
+            data: Record<string, never>;
+        };
+        PhoneCallDto: {
+            /** @description Its number in the exchange; safe to resend */
+            ref: string;
+            extension: string;
+            number: string;
+            seconds: number;
+            /** @description Paisa before tax */
+            amount: number;
+            at?: string;
+        };
+        /** @enum {string} */
+        ConnectorKind: "DOOR_LOCK" | "TELEPHONE" | "WIFI";
+        ConnectorDto: {
+            id: string;
+            name: string;
+            kind: components["schemas"]["ConnectorKind"];
+            url: string | null;
+            isActive: boolean;
+            /** Format: date-time */
+            lastSentAt: string | null;
+            /** @description To be done by hand */
+            failed: number;
+            waiting: number;
+        };
+        SaveConnectorDto: {
+            /** @example Door locks */
+            name: string;
+            kind: components["schemas"]["ConnectorKind"];
+            /** @description Told by web address; without one it fetches its messages */
+            url?: string | null;
+            isActive: boolean;
+        };
+        ConnectorKeysDto: {
+            /** @description Shown this once */
+            key: string;
+            /** @description Checks who a message is from */
+            signingSecret: string;
+        };
+        /** @enum {string} */
+        HotelMessageStatus: "WAITING" | "SENT" | "FAILED" | "BY_HAND";
+        HotelMessageDto: {
+            id: string;
+            connector: string;
+            kind: components["schemas"]["ConnectorKind"];
+            event: string;
+            room: string | null;
+            guest: string | null;
+            status: components["schemas"]["HotelMessageStatus"];
+            tries: number;
+            lastError: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        /** @enum {string} */
+        StayRequestKind: "SERVICE" | "CLEANING" | "LATE_CHECK_OUT" | "CHECK_OUT" | "OTHER";
+        /** @enum {string} */
+        StayRequestStatus: "OPEN" | "DONE" | "REFUSED";
+        StaffStayRequestDto: {
+            id: string;
+            stayId: string;
+            kind: components["schemas"]["StayRequestKind"];
+            service: string | null;
+            quantity: number;
+            note: string | null;
+            status: components["schemas"]["StayRequestStatus"];
+            answer: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            guest: string;
+            room: string | null;
+        };
+        CloseRequestDto: {
+            /** @enum {string} */
+            status: "DONE" | "REFUSED";
+            /** @description What the guest is told */
+            answer?: string;
+        };
+        NightDto: {
+            date: string;
+            /** @description Paisa, tax as the hotel sets its prices */
+            price: number;
+        };
+        PlanOfferDto: {
+            ratePlanId: string;
+            name: string;
+            mealPlan: components["schemas"]["MealPlan"];
+            isRefundable: boolean;
+            nights: components["schemas"]["NightDto"][];
+            price: number;
+            /** @description With service charge, fee and VAT */
+            total: number;
+        };
+        OnlineRoomDto: {
+            roomTypeId: string;
+            name: string;
+            nameNe: string | null;
+            description: string | null;
+            beds: string | null;
+            sizeSqft: number | null;
+            maxAdults: number;
+            maxChildren: number;
+            amenities: string[];
+            imageIds: string[];
+            /** @description Rooms left, never said above five */
+            left: number;
+            plans: components["schemas"]["PlanOfferDto"][];
+        };
+        OnlineRoomsDto: {
+            place: components["schemas"]["ShopPlaceDto"];
+            today: string;
+            checkInMinute: number;
+            checkOutMinute: number;
+            freeCancelDays: number;
+            /** @description Booked at once, not after a call */
+            isInstant: boolean;
+            houseRules: string | null;
+            rooms: components["schemas"]["OnlineRoomDto"][];
+            images: components["schemas"]["GuestImageDto"][];
+        };
+        WantedRoomDto: {
+            roomTypeId: string;
+            ratePlanId: string;
+            adults: number;
+            children: number;
+        };
+        BookRoomsDto: {
+            /** @description Made on the phone; resending is safe */
+            clientId: string;
+            name: string;
+            /** @example 9841000000 */
+            phone: string;
+            email?: string;
+            arrival: string;
+            departure: string;
+            note?: string;
+            rooms: components["schemas"]["WantedRoomDto"][];
+        };
+        HotelPlaceDto: {
+            business: string;
+            branch: string;
+            phone: string | null;
+            address: string | null;
+        };
+        /** @enum {string} */
+        RoomBookingStatus: "TENTATIVE" | "CONFIRMED" | "CANCELLED";
+        /** @enum {string} */
+        StayStatus: "RESERVED" | "IN_HOUSE" | "CHECKED_OUT" | "CANCELLED" | "NO_SHOW";
+        GuestStayDto: {
+            id: string;
+            roomType: string;
+            /** @description Told once they have checked in */
+            room: string | null;
+            status: components["schemas"]["StayStatus"];
+            arrival: string;
+            departure: string;
+            adults: number;
+            children: number;
+            mealPlan: components["schemas"]["MealPlan"];
+            arrivesAt: string | null;
+            wifiCode: string | null;
+            isPrepared: boolean;
+            photos: number;
+        };
+        GuestBillRowDto: {
+            date: string;
+            name: string;
+            quantity: number;
+            amount: number;
+            /**
+             * @description Set when the name is the number of a printed bill
+             * @enum {string|null}
+             */
+            bill: "RESTAURANT" | "INVOICE" | null;
+        };
+        GuestBillDto: {
+            name: string;
+            rows: components["schemas"]["GuestBillRowDto"][];
+            /** @description Tax and fees on what is not invoiced yet */
+            tax: number;
+            paid: number;
+            due: number;
+        };
+        GuestServiceDto: {
+            id: string;
+            name: string;
+            nameNe: string | null;
+            /** @description Paisa with tax */
+            price: number;
+        };
+        StayRequestDto: {
+            id: string;
+            stayId: string;
+            kind: components["schemas"]["StayRequestKind"];
+            service: string | null;
+            quantity: number;
+            note: string | null;
+            status: components["schemas"]["StayRequestStatus"];
+            answer: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        GuestLinkDto: {
+            place: components["schemas"]["HotelPlaceDto"];
+            number: number;
+            bookerName: string;
+            status: components["schemas"]["RoomBookingStatus"];
+            /** Format: date-time */
+            holdUntil: string | null;
+            /** @description Nights still to come, with tax */
+            nightsTotal: number;
+            depositAsked: number;
+            paid: number;
+            canCancel: boolean;
+            /** @description Owed when called off now */
+            cancelFee: number;
+            checkInMinute: number;
+            checkOutMinute: number;
+            houseRules: string | null;
+            stays: components["schemas"]["GuestStayDto"][];
+            bills: components["schemas"]["GuestBillDto"][];
+            services: components["schemas"]["GuestServiceDto"][];
+            requests: components["schemas"]["StayRequestDto"][];
+        };
+        /** @enum {string} */
+        GuestIdType: "PASSPORT" | "CITIZENSHIP" | "NATIONAL_ID" | "DRIVING_LICENCE" | "VOTER_ID" | "INDIAN_ID" | "OTHER";
+        GuestPapersDto: {
+            /** @enum {string|null} */
+            gender?: "M" | "F" | "X" | null;
+            birthDate?: string | null;
+            /** @example NP */
+            nationality?: string | null;
+            address?: string | null;
+            idType?: components["schemas"]["GuestIdType"] | null;
+            idNumber?: string | null;
+            idExpiresOn?: string | null;
+            visaType?: string | null;
+            visaNumber?: string | null;
+            visaExpires?: string | null;
+            enteredNepal?: string | null;
+            comingFrom?: string | null;
+            goingTo?: string | null;
+            /** @example Trekking */
+            purpose?: string | null;
+            /** @example 14:30 */
+            arrivesAt?: string | null;
+            /** @description The guest agrees to the house rules */
+            acceptsRules: boolean;
+        };
+        AskDto: {
+            /** @description Made on the phone; resending is safe */
+            clientId: string;
+            kind: components["schemas"]["StayRequestKind"];
+            serviceId?: string;
+            /** @default 1 */
+            quantity: number;
+            note?: string;
+        };
+        ChannelDayDto: {
+            date: string;
+            /** @description Rooms left to sell */
+            left: number;
+            /** @description Paisa a night before tax */
+            price: number;
+            minNights: number;
+            isClosed: boolean;
+        };
+        ChannelRoomDto: {
+            roomCode: string;
+            rateCode: string;
+            name: string;
+            days: components["schemas"]["ChannelDayDto"][];
+        };
+        ChannelStayDto: {
+            roomCode: string;
+            rateCode: string;
+            arrival: string;
+            departure: string;
+            adults: number;
+            children: number;
+            /** @description Paisa before tax; our own if none */
+            nightPrice?: number;
+            guestName?: string;
+        };
+        ChannelBookingDto: {
+            /** @description Your number; sending it again changes it */
+            ref: string;
+            guestName: string;
+            phone?: string;
+            email?: string;
+            note?: string;
+            stays: components["schemas"]["ChannelStayDto"][];
+        };
+        ChannelTakenDto: {
+            /** @description The number at the front desk */
+            number: number;
+            /** @enum {string} */
+            change: "NEW" | "CHANGED" | "SAME";
+            /** @description Taken though no room is left */
+            isOverbooked: boolean;
+        };
+        ChannelCancelDto: {
+            /** @description Paisa a room, as told to the guest */
+            fee?: number;
+        };
+        /** @enum {string} */
+        ChannelKind: "ICAL" | "API";
+        ChannelLinkDto: {
+            roomTypeId: string;
+            ratePlanId: string;
+            /** @description What the other side calls it */
+            roomCode?: string | null;
+            rateCode?: string | null;
+            /** @description Its calendar for the room */
+            importUrl?: string | null;
+            id: string;
+            roomType: string;
+            ratePlan: string;
+            /** @description Path of the calendar others read */
+            exportPath: string;
+            /** Format: date-time */
+            readAt: string | null;
+            readError: string | null;
+        };
+        HotelChannelDto: {
+            id: string;
+            name: string;
+            kind: components["schemas"]["ChannelKind"];
+            accountId: string | null;
+            isActive: boolean;
+            hasKey: boolean;
+            /** @description Stays to come from it */
+            upcoming: number;
+            links: components["schemas"]["ChannelLinkDto"][];
+        };
+        SaveChannelLinkDto: {
+            roomTypeId: string;
+            ratePlanId: string;
+            /** @description What the other side calls it */
+            roomCode?: string | null;
+            rateCode?: string | null;
+            /** @description Its calendar for the room */
+            importUrl?: string | null;
+        };
+        SaveChannelDto: {
+            /** @example Airbnb */
+            name: string;
+            kind: components["schemas"]["ChannelKind"];
+            /** @description Agent whose terms apply */
+            accountId?: string | null;
+            isActive: boolean;
+            links: components["schemas"]["SaveChannelLinkDto"][];
+        };
+        ConnectionKeyDto: {
+            /** @description Shown this once */
+            key: string;
+        };
+        VenueDto: {
+            id: string;
+            name: string;
+            capacity: number;
+            price: number;
+            description: string | null;
+            imageIds: string[];
+            isActive: boolean;
+        };
+        SaveVenueDto: {
+            name: string;
+            capacity: number;
+            /** @description Paisa for one event */
+            price: number;
+            description?: string | null;
+            imageIds?: string[];
+            isActive?: boolean;
+        };
+        EventPackageDto: {
+            id: string;
+            name: string;
+            price: number;
+            minGuests: number;
+            includes: string | null;
+            /** @enum {string} */
+            taxClass: "STANDARD" | "EXEMPT";
+            isActive: boolean;
+        };
+        SaveEventPackageDto: {
+            name: string;
+            /** @description Paisa for one guest */
+            price: number;
+            minGuests: number;
+            includes?: string | null;
+            /** @enum {string} */
+            taxClass: "STANDARD" | "EXEMPT";
+            isActive?: boolean;
+        };
+        EventGearDto: {
+            id: string;
+            name: string;
+            quantity: number;
+            isActive: boolean;
+        };
+        SaveEventGearDto: {
+            /** @example Projector */
+            name: string;
+            /** @description How many there are */
+            quantity: number;
+            isActive?: boolean;
+        };
+        /** @enum {string} */
+        EventKind: "WEDDING" | "MEETING" | "PARTY" | "RELIGIOUS" | "OTHER";
+        /** @enum {string} */
+        EventStatus: "ENQUIRY" | "QUOTED" | "CONFIRMED" | "DONE" | "CANCELLED";
+        EventRowDto: {
+            id: string;
+            number: number;
+            title: string;
+            kind: components["schemas"]["EventKind"];
+            status: components["schemas"]["EventStatus"];
+            venueId: string;
+            venue: string;
+            /** Format: date-time */
+            startsAt: string;
+            /** Format: date-time */
+            endsAt: string;
+            guests: number;
+            contactName: string;
+            contactPhone: string | null;
+            /** @description Paisa with tax */
+            total: number;
+        };
+        EventLineDto: {
+            name: string;
+            quantity: number;
+            unitPrice: number;
+            /** @default 0 */
+            discount: number;
+            /** @enum {string} */
+            taxClass: "STANDARD" | "EXEMPT";
+        };
+        EventTaskDto: {
+            dueAt: string;
+            what: string;
+            assignedToId?: string | null;
+            isDone: boolean;
+            assignedTo: string | null;
+        };
+        GearUseRowDto: {
+            gearId: string;
+            quantity: number;
+            name: string;
+        };
+        EventClashDto: {
+            eventId: string;
+            title: string;
+            status: components["schemas"]["EventStatus"];
+        };
+        HotelEventDto: {
+            id: string;
+            number: number;
+            title: string;
+            kind: components["schemas"]["EventKind"];
+            status: components["schemas"]["EventStatus"];
+            venueId: string;
+            venue: string;
+            /** Format: date-time */
+            startsAt: string;
+            /** Format: date-time */
+            endsAt: string;
+            guests: number;
+            contactName: string;
+            contactPhone: string | null;
+            /** @description Paisa with tax */
+            total: number;
+            setupMinutes: number;
+            clearMinutes: number;
+            layout: string | null;
+            contactEmail: string | null;
+            customerId: string | null;
+            menu: string | null;
+            note: string | null;
+            depositAsked: number;
+            validUntil: string | null;
+            endReason: string | null;
+            folioId: string | null;
+            /** @description Left to pay on its bill */
+            due: number;
+            /** @description Paisa taken so far */
+            paid: number;
+            subtotal: number;
+            vat: number;
+            lines: components["schemas"]["EventLineDto"][];
+            tasks: components["schemas"]["EventTaskDto"][];
+            gear: components["schemas"]["GearUseRowDto"][];
+            /** @description Others asking for the hall at that time */
+            clashes: components["schemas"]["EventClashDto"][];
+        };
+        SaveEventTaskDto: {
+            dueAt: string;
+            what: string;
+            assignedToId?: string | null;
+            isDone: boolean;
+        };
+        GearUseDto: {
+            gearId: string;
+            quantity: number;
+        };
+        NewEventDto: {
+            title: string;
+            kind: components["schemas"]["EventKind"];
+            venueId: string;
+            startsAt: string;
+            endsAt: string;
+            /** @description The hall is taken this long before */
+            setupMinutes: number;
+            /** @description and this long after */
+            clearMinutes: number;
+            guests: number;
+            layout?: string | null;
+            contactName: string;
+            contactPhone?: string | null;
+            contactEmail?: string | null;
+            customerId?: string | null;
+            menu?: string | null;
+            note?: string | null;
+            depositAsked: number;
+            /** @description The price holds until then */
+            validUntil?: string | null;
+            lines: components["schemas"]["EventLineDto"][];
+            tasks: components["schemas"]["SaveEventTaskDto"][];
+            gear: components["schemas"]["GearUseDto"][];
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+        };
+        SaveEventDto: {
+            title: string;
+            kind: components["schemas"]["EventKind"];
+            venueId: string;
+            startsAt: string;
+            endsAt: string;
+            /** @description The hall is taken this long before */
+            setupMinutes: number;
+            /** @description and this long after */
+            clearMinutes: number;
+            guests: number;
+            layout?: string | null;
+            contactName: string;
+            contactPhone?: string | null;
+            contactEmail?: string | null;
+            customerId?: string | null;
+            menu?: string | null;
+            note?: string | null;
+            depositAsked: number;
+            /** @description The price holds until then */
+            validUntil?: string | null;
+            lines: components["schemas"]["EventLineDto"][];
+            tasks: components["schemas"]["SaveEventTaskDto"][];
+            gear: components["schemas"]["GearUseDto"][];
+        };
+        EndEventDto: {
+            reason: string;
+            /** @description Paisa kept for calling it off */
+            fee?: number;
+        };
+        PerformanceTotalsDto: {
+            rooms: number;
+            sold: number;
+            roomRevenue: number;
+            /** @description Percent of rooms sold */
+            occupancy: number;
+            /** @description Room revenue for each room sold */
+            adr: number;
+            /** @description Room revenue for each room there is */
+            revpar: number;
+            stays: number;
+            /** @description Average nights of a stay */
+            nights: number;
+            /** @description Average days from booking to coming */
+            daysAhead: number;
+            cancelled: number;
+            noShows: number;
+        };
+        PerformanceDayDto: {
+            rooms: number;
+            sold: number;
+            roomRevenue: number;
+            /** @description Percent of rooms sold */
+            occupancy: number;
+            /** @description Room revenue for each room sold */
+            adr: number;
+            /** @description Room revenue for each room there is */
+            revpar: number;
+            date: string;
+        };
+        PerformanceRowDto: {
+            key: string;
+            name: string | null;
+            nights: number;
+            roomRevenue: number;
+            adr: number;
+        };
+        PerformanceDto: {
+            totals: components["schemas"]["PerformanceTotalsDto"];
+            days: components["schemas"]["PerformanceDayDto"][];
+            rows: components["schemas"]["PerformanceRowDto"][];
+        };
+        ForecastDayDto: {
+            rooms: number;
+            sold: number;
+            roomRevenue: number;
+            /** @description Percent of rooms sold */
+            occupancy: number;
+            /** @description Room revenue for each room sold */
+            adr: number;
+            /** @description Room revenue for each room there is */
+            revpar: number;
+            date: string;
+            /** @description Nights booked in the last seven days */
+            newNights: number;
+            /** @description Overbooked by this many */
+            over: number;
+        };
+        ForeignMoneyDto: {
+            holdingId: string;
+            name: string;
+            code: string;
+            /** @description The rate is for this many */
+            unit: number;
+            /** @description Hundredths of a paisa, the latest set */
+            rate: number;
+            rateOn: string;
+        };
+        /** @enum {string} */
+        FxReceiptKind: "SETTLEMENT" | "EXCHANGE";
+        FxReceiptDto: {
+            id: string;
+            number: number;
+            kind: components["schemas"]["FxReceiptKind"];
+            day: string;
+            guestName: string;
+            nationality: string;
+            idNumber: string;
+            currency: string;
+            unit: number;
+            /** @description Hundredths */
+            amount: number;
+            /** @description Hundredths of a paisa */
+            rate: number;
+            rupees: number;
+            folioNumber: number | null;
+            isVoid: boolean;
+        };
+        NewFxReceiptDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            kind: components["schemas"]["FxReceiptKind"];
+            guestId: string;
+            /** @description The foreign cash account it goes into */
+            holdingId: string;
+            /** @description Hundredths of the foreign money */
+            amount: number;
+            /** @description The bill it settles */
+            folioId?: string;
+            /** @description Paisa of it for the bill; the rest is change in rupees */
+            paid?: number;
+        };
+        RegisterRowDto: {
+            stayId: string;
+            guestId: string;
+            name: string;
+            gender: string | null;
+            birthDate: string | null;
+            nationality: string | null;
+            address: string | null;
+            phone: string | null;
+            idType: components["schemas"]["GuestIdType"] | null;
+            idNumber: string | null;
+            visaType: string | null;
+            visaNumber: string | null;
+            visaExpires: string | null;
+            enteredNepal: string | null;
+            room: string | null;
+            arrival: string;
+            departure: string;
+            comingFrom: string | null;
+            goingTo: string | null;
+            purpose: string | null;
+            /** @description Still to ask */
+            missing: ("nationality" | "idNumber" | "birthDate" | "visaNumber" | "visaExpires" | "enteredNepal" | "comingFrom" | "goingTo" | "purpose")[];
+            reportedOn: string | null;
+            reportRef: string | null;
+        };
+        RegisterRefDto: {
+            stayId: string;
+            guestId: string;
+        };
+        MarkReportedDto: {
+            rows: components["schemas"]["RegisterRefDto"][];
+            /** @description The number FNMIS gave */
+            ref?: string;
+        };
+        StayGuestDto: {
+            guestId: string;
+            name: string;
+            nationality: string | null;
+            idNumber: string | null;
+            comingFrom: string | null;
+            goingTo: string | null;
+            purpose: string | null;
+            /** @description The room is in their name */
+            isLead: boolean;
+        };
+        AddStayGuestDto: {
+            comingFrom?: string | null;
+            goingTo?: string | null;
+            /** @example Trekking */
+            purpose?: string | null;
+            guestId: string;
+        };
+        /** @enum {string} */
+        RoomCondition: "DIRTY" | "CLEANING" | "CLEAN" | "INSPECTED";
+        /** @enum {string} */
+        HousekeepingKind: "DEPARTURE" | "STAYOVER" | "DEEP_CLEAN" | "EXTRA";
+        CleaningRoomDto: {
+            roomId: string;
+            number: string;
+            floor: string | null;
+            roomType: string;
+            condition: components["schemas"]["RoomCondition"];
+            /**
+             * @description LEAVING: due out today
+             * @enum {string}
+             */
+            occupancy: "EMPTY" | "STAYING" | "LEAVING" | "CLOSED";
+            /** @description A guest is coming today */
+            isWanted: boolean;
+            taskId: string | null;
+            kind: components["schemas"]["HousekeepingKind"] | null;
+            assignedToId: string | null;
+            assignedTo: string | null;
+            note: string | null;
+        };
+        CleanerDto: {
+            id: string;
+            name: string;
+        };
+        CleaningReportRowDto: {
+            userId: string | null;
+            name: string;
+            departures: number;
+            stayovers: number;
+            others: number;
+            /** @description Average, from started to done */
+            minutes: number;
+        };
+        PlanCleaningDto: {
+            roomIds: string[];
+            /** @description None to take it off somebody */
+            assignedToId?: string | null;
+            kind?: components["schemas"]["HousekeepingKind"];
+            note?: string | null;
+        };
+        SetConditionDto: {
+            condition: components["schemas"]["RoomCondition"];
+        };
+        /** @enum {string} */
+        RepairPriority: "LOW" | "NORMAL" | "HIGH" | "URGENT";
+        /** @enum {string} */
+        RepairStatus: "OPEN" | "DOING" | "DONE" | "CANCELLED";
+        RepairDto: {
+            id: string;
+            roomId: string | null;
+            room: string | null;
+            place: string | null;
+            title: string;
+            detail: string | null;
+            priority: components["schemas"]["RepairPriority"];
+            status: components["schemas"]["RepairStatus"];
+            imageIds: string[];
+            assignedToId: string | null;
+            assignedTo: string | null;
+            /** @description The room is closed for it */
+            isRoomClosed: boolean;
+            cost: number | null;
+            doneNote: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            closedAt: string | null;
+        };
+        RepairPageDto: {
+            data: components["schemas"]["RepairDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        NewRepairDto: {
+            /** @description A room, or */
+            roomId?: string;
+            /** @description somewhere else, like the lobby */
+            place?: string;
+            title: string;
+            detail?: string;
+            priority: components["schemas"]["RepairPriority"];
+            imageIds?: string[];
+            /** @description Close the room until this day */
+            closedUntil?: string;
+        };
+        ChangeRepairDto: {
+            assignedToId?: string | null;
+            priority?: components["schemas"]["RepairPriority"];
+            /** @description Work has begun */
+            status?: string;
+        };
+        CloseRepairDto: {
+            /** @enum {string} */
+            status: "DONE" | "CANCELLED";
+            note?: string;
+            /** @description Paisa it came to, for the record */
+            cost?: number;
+        };
+        /** @enum {string} */
+        LostItemStatus: "KEPT" | "RETURNED" | "DISPOSED";
+        LostItemDto: {
+            id: string;
+            what: string;
+            room: string | null;
+            place: string | null;
+            foundOn: string;
+            keptAt: string | null;
+            status: components["schemas"]["LostItemStatus"];
+            /** @description The last guest of that room then */
+            guest: string | null;
+            guestPhone: string | null;
+            note: string | null;
+        };
+        LostItemPageDto: {
+            data: components["schemas"]["LostItemDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        SaveLostItemDto: {
+            what: string;
+            roomId?: string;
+            place?: string;
+            foundOn: string;
+            keptAt?: string;
+        };
+        CloseLostItemDto: {
+            /** @enum {string} */
+            status: "RETURNED" | "DISPOSED";
+            /** @description Who took it, or why it was thrown away */
+            note: string;
+        };
+        RoomMealsDto: {
+            stayId: string;
+            room: string;
+            guest: string;
+            adults: number;
+            children: number;
+            likes: string | null;
+            meals: ("BREAKFAST" | "LUNCH" | "DINNER")[];
+        };
+        MealsDueDto: {
+            date: string;
+            rooms: components["schemas"]["RoomMealsDto"][];
+        };
+        AuditWaitingDto: {
+            /**
+             * @description Somebody expected and not here, or due out and still here
+             * @enum {string}
+             */
+            kind: "ARRIVAL" | "DEPARTURE";
+            stayId: string;
+            guest: string;
+            room: string | null;
+        };
+        AuditPreviewDto: {
+            rooms: number;
+            closedRooms: number;
+            sold: number;
+            guests: number;
+            arrivals: number;
+            departures: number;
+            noShows: number;
+            cancellations: number;
+            /** @description Paisa without VAT */
+            roomRevenue: number;
+            feeRevenue: number;
+            serviceRevenue: number;
+            /** @description Restaurant bills charged to rooms */
+            restaurantTotal: number;
+            moneyTaken: number;
+            moneyReturned: number;
+            /** @description Billed and unpaid, by the guest bills */
+            guestsOwe: number;
+            /** @description The same, by the ledger */
+            booksSay: number;
+            /** @description Held for guests who have not come yet */
+            advances: number;
+            date: string;
+            /** @description The day has begun, so it can be closed */
+            hasBegun: boolean;
+            waiting: components["schemas"]["AuditWaitingDto"][];
+        };
+        CloseDayDto: {
+            /** @description The day being closed, as shown */
+            date: string;
+        };
+        GuestBillLeftDto: {
+            id: string;
+            number: number;
+            name: string;
+            room: string | null;
+            due: number;
+        };
+        NightAuditDetailDto: {
+            rooms: number;
+            closedRooms: number;
+            sold: number;
+            guests: number;
+            arrivals: number;
+            departures: number;
+            noShows: number;
+            cancellations: number;
+            /** @description Paisa without VAT */
+            roomRevenue: number;
+            feeRevenue: number;
+            serviceRevenue: number;
+            /** @description Restaurant bills charged to rooms */
+            restaurantTotal: number;
+            moneyTaken: number;
+            moneyReturned: number;
+            /** @description Billed and unpaid, by the guest bills */
+            guestsOwe: number;
+            /** @description The same, by the ledger */
+            booksSay: number;
+            /** @description Held for guests who have not come yet */
+            advances: number;
+            id: string;
+            date: string;
+            /** @description Percent of rooms sold */
+            occupancy: number;
+            /** @description Average paisa a sold room */
+            adr: number;
+            /** @description Average paisa a room there is */
+            revpar: number;
+            /** Format: date-time */
+            closedAt: string;
+            open: components["schemas"]["GuestBillLeftDto"][];
+        };
+        NightAuditDto: {
+            rooms: number;
+            closedRooms: number;
+            sold: number;
+            guests: number;
+            arrivals: number;
+            departures: number;
+            noShows: number;
+            cancellations: number;
+            /** @description Paisa without VAT */
+            roomRevenue: number;
+            feeRevenue: number;
+            serviceRevenue: number;
+            /** @description Restaurant bills charged to rooms */
+            restaurantTotal: number;
+            moneyTaken: number;
+            moneyReturned: number;
+            /** @description Billed and unpaid, by the guest bills */
+            guestsOwe: number;
+            /** @description The same, by the ledger */
+            booksSay: number;
+            /** @description Held for guests who have not come yet */
+            advances: number;
+            id: string;
+            date: string;
+            /** @description Percent of rooms sold */
+            occupancy: number;
+            /** @description Average paisa a sold room */
+            adr: number;
+            /** @description Average paisa a room there is */
+            revpar: number;
+            /** Format: date-time */
+            closedAt: string;
+        };
+        NightAuditPageDto: {
+            data: components["schemas"]["NightAuditDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        /** @enum {string} */
+        HotelAccountKind: "COMPANY" | "AGENT";
+        HotelAccountDto: {
+            id: string;
+            customerId: string;
+            kind: components["schemas"]["HotelAccountKind"];
+            name: string;
+            phone: string | null;
+            panNumber: string | null;
+            contactPerson: string | null;
+            ratePlanId: string | null;
+            /** @description Hundredths of a percent */
+            discountBp: number;
+            /** @description Hundredths of a percent */
+            commissionBp: number;
+            isPayer: boolean;
+            creditLimit: number;
+            /** @description Paisa owed on credit now */
+            balance: number;
+            note: string | null;
+            isActive: boolean;
+            /** @description Commission earned and not paid yet */
+            commissionDue: number;
+        };
+        HotelAccountPageDto: {
+            data: components["schemas"]["HotelAccountDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        SaveHotelAccountDto: {
+            kind: components["schemas"]["HotelAccountKind"];
+            /** @description A customer already here, or */
+            customerId?: string;
+            /** @description the name of a new one */
+            name?: string;
+            phone?: string;
+            panNumber?: string;
+            contactPerson?: string | null;
+            /** @description A plan agreed with them */
+            ratePlanId?: string | null;
+            /** @description Hundredths of a percent */
+            discountBp: number;
+            /** @description Hundredths of a percent */
+            commissionBp: number;
+            /** @description The nights go on its bill, not the guest’s */
+            isPayer: boolean;
+            /** @description Paisa it may owe */
+            creditLimit?: number;
+            note?: string | null;
+        };
+        UpdateHotelAccountDto: {
+            /** @description the name of a new one */
+            name?: string;
+            phone?: string;
+            panNumber?: string;
+            contactPerson?: string | null;
+            /** @description A plan agreed with them */
+            ratePlanId?: string | null;
+            /** @description Hundredths of a percent */
+            discountBp?: number;
+            /** @description Hundredths of a percent */
+            commissionBp?: number;
+            /** @description The nights go on its bill, not the guest’s */
+            isPayer?: boolean;
+            /** @description Paisa it may owe */
+            creditLimit?: number;
+            note?: string | null;
+            isActive?: boolean;
+        };
+        CommissionDto: {
+            id: string;
+            stayId: string;
+            guest: string;
+            bookingNumber: number;
+            departure: string;
+            /** @description The nights, without VAT */
+            base: number;
+            /** @description Hundredths of a percent */
+            rateBp: number;
+            amount: number;
+            paidOn: string | null;
+        };
+        PayCommissionDto: {
+            ids: string[];
+            paymentMethodId: string;
+            /** @description Tax held back, if any */
+            tdsRateId?: string;
+        };
+        HotelSettingsDto: {
+            isEnabled: boolean;
+            /** @description Minutes after midnight */
+            checkInMinute: number;
+            checkOutMinute: number;
+            /** @description Room and service prices already hold the tax */
+            ratesIncludeTax: boolean;
+            /** @description Service charge on nights too */
+            isRoomServiceCharged: boolean;
+            /** @description Luxury fee, for five star hotels */
+            luxuryFeeBp: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            earlyCheckInBp: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            lateCheckOutBp: number;
+            /** @description Free to cancel until this many days before */
+            freeCancelDays: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            cancelFeeBp: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            noShowFeeBp: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            depositBp: number;
+            holdHours: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            overbookBp: number;
+            needsInspection: boolean;
+            /** @description Rooms sold on the hotel's own page */
+            isOnlineOn: boolean;
+            /** @description Booked at once, not held for the desk */
+            isOnlineInstant: boolean;
+            roomChargeLimit: number | null;
+            houseRules: string | null;
+            /** @description The day the front desk is on */
+            businessDate: string;
+        };
+        SaveHotelSettingsDto: {
+            isEnabled?: boolean;
+            /** @description Minutes after midnight */
+            checkInMinute?: number;
+            checkOutMinute?: number;
+            /** @description Room and service prices already hold the tax */
+            ratesIncludeTax?: boolean;
+            /** @description Service charge on nights too */
+            isRoomServiceCharged?: boolean;
+            /** @description Luxury fee, for five star hotels */
+            luxuryFeeBp?: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            earlyCheckInBp?: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            lateCheckOutBp?: number;
+            /** @description Free to cancel until this many days before */
+            freeCancelDays?: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            cancelFeeBp?: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            noShowFeeBp?: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            depositBp?: number;
+            holdHours?: number;
+            /** @description Hundredths of a percent: 5000 is half */
+            overbookBp?: number;
+            needsInspection?: boolean;
+            /** @description Rooms sold on the hotel's own page */
+            isOnlineOn?: boolean;
+            /** @description Booked at once, not held for the desk */
+            isOnlineInstant?: boolean;
+            roomChargeLimit?: number | null;
+            houseRules?: string | null;
+        };
+        RoomTypeDto: {
+            id: string;
+            code: string;
+            name: string;
+            nameNe: string | null;
+            description: string | null;
+            beds: string | null;
+            sizeSqft: number | null;
+            baseGuests: number;
+            maxAdults: number;
+            maxChildren: number;
+            amenities: string[];
+            imageIds: string[];
+            sortOrder: number;
+            isActive: boolean;
+            /** @description Rooms of this type in use */
+            rooms: number;
+        };
+        SaveRoomTypeDto: {
+            /** @example DLX */
+            code: string;
+            /** @example Deluxe */
+            name: string;
+            nameNe?: string | null;
+            description?: string | null;
+            /** @example One king bed */
+            beds?: string | null;
+            sizeSqft?: number | null;
+            /** @description Guests the price covers */
+            baseGuests: number;
+            maxAdults: number;
+            maxChildren: number;
+            amenities?: string[];
+            imageIds?: string[];
+            sortOrder?: number;
+            isActive?: boolean;
+        };
+        UpdateRoomTypeDto: {
+            /** @example DLX */
+            code?: string;
+            /** @example Deluxe */
+            name?: string;
+            nameNe?: string | null;
+            description?: string | null;
+            /** @example One king bed */
+            beds?: string | null;
+            sizeSqft?: number | null;
+            /** @description Guests the price covers */
+            baseGuests?: number;
+            maxAdults?: number;
+            maxChildren?: number;
+            amenities?: string[];
+            imageIds?: string[];
+            sortOrder?: number;
+            isActive?: boolean;
+        };
+        RoomDto: {
+            id: string;
+            number: string;
+            roomTypeId: string;
+            roomType: string;
+            floor: string | null;
+            condition: components["schemas"]["RoomCondition"];
+            extension: string | null;
+            lockRef: string | null;
+            note: string | null;
+            isActive: boolean;
+        };
+        SaveRoomDto: {
+            /** @example 204 */
+            number: string;
+            roomTypeId: string;
+            floor?: string | null;
+            /** @description Telephone in the room */
+            extension?: string | null;
+            /** @description Its name in the key system */
+            lockRef?: string | null;
+            note?: string | null;
+            isActive?: boolean;
+        };
+        AddRoomsDto: {
+            roomTypeId: string;
+            floor?: string | null;
+            /** @example 201 */
+            from: number;
+            /** @example 212 */
+            to: number;
+        };
+        UpdateRoomDto: {
+            /** @example 204 */
+            number?: string;
+            roomTypeId?: string;
+            floor?: string | null;
+            /** @description Telephone in the room */
+            extension?: string | null;
+            /** @description Its name in the key system */
+            lockRef?: string | null;
+            note?: string | null;
+            isActive?: boolean;
+        };
+        /** @enum {string} */
+        RoomBlockKind: "OUT_OF_ORDER" | "HELD";
+        RoomBlockDto: {
+            id: string;
+            roomId: string;
+            room: string;
+            kind: components["schemas"]["RoomBlockKind"];
+            startsOn: string;
+            endsOn: string;
+            reason: string;
+        };
+        BlockRoomDto: {
+            kind: components["schemas"]["RoomBlockKind"];
+            startsOn: string;
+            /** @description The first day it can be used again */
+            endsOn: string;
+            reason: string;
+        };
+        TypeOfferDto: {
+            roomTypeId: string;
+            name: string;
+            /** @description Rooms still free on every night */
+            left: number;
+            fits: boolean;
+            plans: components["schemas"]["PlanOfferDto"][];
+        };
+        RoomRateDto: {
+            roomTypeId: string;
+            price: number;
+            extraAdult: number;
+            extraChild: number;
+        };
+        RatePlanDto: {
+            id: string;
+            code: string;
+            name: string;
+            description: string | null;
+            mealPlan: components["schemas"]["MealPlan"];
+            isRefundable: boolean;
+            isPublic: boolean;
+            isFixed: boolean;
+            minNights: number;
+            isActive: boolean;
+            rates: components["schemas"]["RoomRateDto"][];
+        };
+        SaveRatePlanDto: {
+            /** @example BB */
+            code: string;
+            name: string;
+            description?: string | null;
+            mealPlan: components["schemas"]["MealPlan"];
+            isRefundable: boolean;
+            /** @description Offered on the hotel's web page */
+            isPublic: boolean;
+            /** @description Seasons and pricing rules leave it alone */
+            isFixed: boolean;
+            minNights: number;
+            isActive?: boolean;
+            /** @description Room types it is for */
+            rates: components["schemas"]["RoomRateDto"][];
+        };
+        UpdateRatePlanDto: {
+            /** @example BB */
+            code?: string;
+            name?: string;
+            description?: string | null;
+            mealPlan?: components["schemas"]["MealPlan"];
+            isRefundable?: boolean;
+            /** @description Offered on the hotel's web page */
+            isPublic?: boolean;
+            /** @description Seasons and pricing rules leave it alone */
+            isFixed?: boolean;
+            minNights?: number;
+            isActive?: boolean;
+            /** @description Room types it is for */
+            rates?: components["schemas"]["RoomRateDto"][];
+        };
+        SeasonDto: {
+            id: string;
+            name: string;
+            startsOn: string;
+            endsOn: string;
+            weekdays: number[];
+            ratePlanId: string | null;
+            roomTypeId: string | null;
+            price: number | null;
+            changeBp: number | null;
+            minNights: number | null;
+            isClosed: boolean;
+        };
+        SaveSeasonDto: {
+            name: string;
+            startsOn: string;
+            /** @description The last day, included */
+            endsOn: string;
+            /** @description 0 is Sunday; none for all */
+            weekdays: number[];
+            ratePlanId?: string | null;
+            roomTypeId?: string | null;
+            /** @description The night's price, or */
+            price?: number | null;
+            /** @description Hundredths of a percent: -1000 is 10% less */
+            changeBp?: number | null;
+            minNights?: number | null;
+            isClosed?: boolean;
+        };
+        /** @enum {string} */
+        PricingRuleKind: "OCCUPANCY" | "LAST_MINUTE" | "EARLY_BIRD" | "LONG_STAY";
+        PricingRuleDto: {
+            id: string;
+            name: string;
+            kind: components["schemas"]["PricingRuleKind"];
+            threshold: number;
+            /** @description Hundredths of a percent: -1000 is 10% less */
+            changeBp: number;
+            roomTypeId: string | null;
+            isActive: boolean;
+        };
+        SavePricingRuleDto: {
+            name: string;
+            kind: components["schemas"]["PricingRuleKind"];
+            /** @description Percent full, days ahead or nights */
+            threshold: number;
+            /** @description Hundredths of a percent: -1000 is 10% less */
+            changeBp: number;
+            roomTypeId?: string | null;
+            isActive?: boolean;
+        };
+        HotelGuestDto: {
+            id: string;
+            name: string;
+            phone: string | null;
+            email: string | null;
+            gender: string | null;
+            birthDate: string | null;
+            nationality: string | null;
+            address: string | null;
+            idType: components["schemas"]["GuestIdType"] | null;
+            idNumber: string | null;
+            idExpiresOn: string | null;
+            idFileIds: string[];
+            visaType: string | null;
+            visaNumber: string | null;
+            visaExpires: string | null;
+            enteredNepal: string | null;
+            likes: string | null;
+            isVip: boolean;
+            warning: string | null;
+            /** @description Stays finished so far */
+            stays: number;
+            lastStay: string | null;
+        };
+        GuestPageDto: {
+            data: components["schemas"]["HotelGuestDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        SaveGuestDto: {
+            /** @enum {string|null} */
+            gender?: "M" | "F" | "X" | null;
+            birthDate?: string | null;
+            /** @example NP */
+            nationality?: string | null;
+            address?: string | null;
+            idType?: components["schemas"]["GuestIdType"] | null;
+            idNumber?: string | null;
+            idExpiresOn?: string | null;
+            visaType?: string | null;
+            visaNumber?: string | null;
+            visaExpires?: string | null;
+            enteredNepal?: string | null;
+            name: string;
+            phone?: string | null;
+            email?: string | null;
+            /** @description Private files */
+            idFileIds?: string[];
+            /** @description What they like */
+            likes?: string | null;
+            isVip?: boolean;
+            /** @description Why to ask a manager first */
+            warning?: string | null;
+        };
+        ReadPassportDto: {
+            /** @description The two lines a passport scanner types */
+            lines: string;
+        };
+        PassportDto: {
+            name: string;
+            nationality: string;
+            idNumber: string;
+            birthDate: string;
+            gender: string;
+            idExpiresOn: string;
+        };
+        UpdateGuestDto: {
+            /** @enum {string|null} */
+            gender?: "M" | "F" | "X" | null;
+            birthDate?: string | null;
+            /** @example NP */
+            nationality?: string | null;
+            address?: string | null;
+            idType?: components["schemas"]["GuestIdType"] | null;
+            idNumber?: string | null;
+            idExpiresOn?: string | null;
+            visaType?: string | null;
+            visaNumber?: string | null;
+            visaExpires?: string | null;
+            enteredNepal?: string | null;
+            name?: string;
+            phone?: string | null;
+            email?: string | null;
+            /** @description Private files */
+            idFileIds?: string[];
+            /** @description What they like */
+            likes?: string | null;
+            isVip?: boolean;
+            /** @description Why to ask a manager first */
+            warning?: string | null;
+        };
+        /** @enum {string} */
+        RoomBookingSource: "WALK_IN" | "PHONE" | "EMAIL" | "WEBSITE" | "AGENT" | "COMPANY" | "CHANNEL";
+        StayDto: {
+            id: string;
+            bookingId: string;
+            bookingNumber: number;
+            bookerName: string;
+            groupName: string | null;
+            source: components["schemas"]["RoomBookingSource"];
+            bookingStatus: components["schemas"]["RoomBookingStatus"];
+            account: string | null;
+            guestId: string;
+            guest: string;
+            guestPhone: string | null;
+            nationality: string | null;
+            isVip: boolean;
+            warning: string | null;
+            isIdKnown: boolean;
+            roomTypeId: string;
+            roomType: string;
+            roomId: string | null;
+            room: string | null;
+            ratePlanId: string;
+            ratePlan: string;
+            mealPlan: components["schemas"]["MealPlan"];
+            status: components["schemas"]["StayStatus"];
+            arrival: string;
+            departure: string;
+            nights: number;
+            adults: number;
+            children: number;
+            arrivesAt: string | null;
+            isRoomFixed: boolean;
+            canCharge: boolean;
+            note: string | null;
+            /** @description Paisa for all nights, before tax */
+            price: number;
+            /** Format: date-time */
+            checkedInAt: string | null;
+            /** Format: date-time */
+            checkedOutAt: string | null;
+        };
+        StayPageDto: {
+            data: components["schemas"]["StayDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        StayFolioDto: {
+            id: string;
+            number: number;
+            name: string;
+            stayId: string | null;
+            isOpen: boolean;
+            due: number;
+        };
+        StayMoveDto: {
+            from: string | null;
+            to: string;
+            reason: string | null;
+            /** Format: date-time */
+            at: string;
+        };
+        StayDetailDto: {
+            id: string;
+            bookingId: string;
+            bookingNumber: number;
+            bookerName: string;
+            groupName: string | null;
+            source: components["schemas"]["RoomBookingSource"];
+            bookingStatus: components["schemas"]["RoomBookingStatus"];
+            account: string | null;
+            guestId: string;
+            guest: string;
+            guestPhone: string | null;
+            nationality: string | null;
+            isVip: boolean;
+            warning: string | null;
+            isIdKnown: boolean;
+            roomTypeId: string;
+            roomType: string;
+            roomId: string | null;
+            room: string | null;
+            ratePlanId: string;
+            ratePlan: string;
+            mealPlan: components["schemas"]["MealPlan"];
+            status: components["schemas"]["StayStatus"];
+            arrival: string;
+            departure: string;
+            nights: number;
+            adults: number;
+            children: number;
+            arrivesAt: string | null;
+            isRoomFixed: boolean;
+            canCharge: boolean;
+            note: string | null;
+            /** @description Paisa for all nights, before tax */
+            price: number;
+            /** Format: date-time */
+            checkedInAt: string | null;
+            /** Format: date-time */
+            checkedOutAt: string | null;
+            nightPrices: components["schemas"]["NightDto"][];
+            folios: components["schemas"]["StayFolioDto"][];
+            moves: components["schemas"]["StayMoveDto"][];
+        };
+        ChangeStayDto: {
+            arrival?: string;
+            departure?: string;
+            roomTypeId?: string;
+            ratePlanId?: string;
+            adults?: number;
+            children?: number;
+            /** @description Agreed paisa for nights not posted */
+            nightPrice?: number;
+            canCharge?: boolean;
+            isRoomFixed?: boolean;
+            /** @example 14:30 */
+            arrivesAt?: string | null;
+            note?: string | null;
+        };
+        NoShowDto: {
+            /** @description Paisa; the usual if none */
+            fee?: number;
+        };
+        RoomBookingDto: {
+            id: string;
+            number: number;
+            status: components["schemas"]["RoomBookingStatus"];
+            source: components["schemas"]["RoomBookingSource"];
+            bookerName: string;
+            bookerPhone: string | null;
+            bookerEmail: string | null;
+            groupName: string | null;
+            accountId: string | null;
+            account: string | null;
+            /** Format: date-time */
+            holdUntil: string | null;
+            depositAsked: number;
+            note: string | null;
+            cancelReason: string | null;
+            /** @description For the link to the guest's own page */
+            trackToken: string;
+            /** Format: date-time */
+            createdAt: string;
+            stays: components["schemas"]["StayDto"][];
+            folios: components["schemas"]["StayFolioDto"][];
+        };
+        NewStayDto: {
+            roomTypeId: string;
+            ratePlanId: string;
+            roomId?: string;
+            arrival: string;
+            departure: string;
+            adults: number;
+            children: number;
+            /** @description A known guest, or */
+            guestId?: string;
+            /** @description a name; the booker when left out */
+            guestName?: string;
+            /** @description Agreed paisa a night, over the rates */
+            nightPrice?: number;
+            note?: string;
+            /**
+             * @description Rooms like this one
+             * @default 1
+             */
+            count: number;
+        };
+        NewBookingDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            source: components["schemas"]["RoomBookingSource"];
+            bookerName: string;
+            bookerPhone?: string;
+            bookerEmail?: string;
+            groupName?: string;
+            /** @description Company or travel agent */
+            accountId?: string;
+            /** @description All nights on one shared bill */
+            isOneBill?: boolean;
+            /** @description Holds the rooms for a while only */
+            isTentative?: boolean;
+            depositAsked?: number;
+            note?: string;
+            stays: components["schemas"]["NewStayDto"][];
+        };
+        UpdateBookingDto: {
+            bookerName?: string;
+            bookerPhone?: string;
+            bookerEmail?: string;
+            groupName?: string;
+            depositAsked?: number;
+            note?: string;
+        };
+        AddStayDto: {
+            roomTypeId: string;
+            ratePlanId: string;
+            roomId?: string;
+            arrival: string;
+            departure: string;
+            adults: number;
+            children: number;
+            /** @description A known guest, or */
+            guestId?: string;
+            /** @description a name; the booker when left out */
+            guestName?: string;
+            /** @description Agreed paisa a night, over the rates */
+            nightPrice?: number;
+            note?: string;
+            /**
+             * @description Rooms like this one
+             * @default 1
+             */
+            count: number;
+        };
+        CancelStaysDto: {
+            reason: string;
+            /** @description Only this room; all when left out */
+            stayId?: string;
+            /** @description Paisa per room; the usual if none */
+            fee?: number;
+        };
+        BoardCountsDto: {
+            /** @description Rooms not closed today */
+            rooms: number;
+            inHouse: number;
+            guests: number;
+            arrivals: number;
+            departures: number;
+            free: number;
+            notReady: number;
+        };
+        BoardRoomDto: {
+            id: string;
+            number: string;
+            floor: string | null;
+            roomTypeId: string;
+            roomType: string;
+            condition: components["schemas"]["RoomCondition"];
+            /** @description Clean enough to give to a guest */
+            isReady: boolean;
+            block: components["schemas"]["RoomBlockKind"] | null;
+            blockReason: string | null;
+            /** @description The stay in the room now */
+            stayId: string | null;
+            /** @description The stay that comes today */
+            nextStayId: string | null;
+        };
+        BoardDto: {
+            /** @description The hotel's day; the night audit moves it */
+            businessDate: string;
+            counts: components["schemas"]["BoardCountsDto"];
+            rooms: components["schemas"]["BoardRoomDto"][];
+            /** @description Here, or arriving today */
+            stays: components["schemas"]["StayDto"][];
+        };
+        CalendarStayDto: {
+            id: string;
+            bookingId: string;
+            roomId: string | null;
+            roomTypeId: string;
+            guest: string;
+            arrival: string;
+            departure: string;
+            status: string;
+            isTentative: boolean;
+        };
+        CalendarBlockDto: {
+            id: string;
+            roomId: string;
+            startsOn: string;
+            endsOn: string;
+            reason: string;
+        };
+        CalendarNightDto: {
+            roomTypeId: string;
+            date: string;
+            rooms: number;
+            /** @description Below zero when overbooked */
+            left: number;
+        };
+        CalendarDto: {
+            businessDate: string;
+            stays: components["schemas"]["CalendarStayDto"][];
+            blocks: components["schemas"]["CalendarBlockDto"][];
+            nights: components["schemas"]["CalendarNightDto"][];
+        };
+        AssignRoomDto: {
+            /** @description None to take away */
+            roomId: string | null;
+            reason?: string;
+        };
+        CheckInDto: {
+            /** @description A share of a night for coming early */
+            earlyFee?: number;
+            /** @description Give the room though it is not clean */
+            acceptsUnclean?: boolean;
+        };
+        PrepareCheckOutDto: {
+            /** @description Paisa for leaving late */
+            lateFee?: number;
+        };
+        FolioRowDto: {
+            id: string;
+            number: number;
+            name: string;
+            stayId: string | null;
+            bookingId: string | null;
+            room: string | null;
+            /** @description The guest is staying now */
+            isHere: boolean;
+            due: number;
+        };
+        FolioPageDto: {
+            data: components["schemas"]["FolioRowDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        /** @enum {string} */
+        FolioStatus: "OPEN" | "CLOSED";
+        /** @enum {string} */
+        FolioLineKind: "NIGHT" | "SERVICE" | "FEE" | "EVENT";
+        FolioLineDto: {
+            id: string;
+            kind: components["schemas"]["FolioLineKind"];
+            date: string;
+            name: string;
+            quantity: number;
+            unitPrice: number;
+            discount: number;
+            amount: number;
+            /** @enum {string} */
+            taxClass: "STANDARD" | "EXEMPT";
+            note: string | null;
+            billId: string | null;
+            voidReason: string | null;
+        };
+        FolioBillDto: {
+            /** @description The payment that put it on the room */
+            id: string;
+            billId: string;
+            number: string;
+            /** @description Paisa of the bill on this folio */
+            amount: number;
+            /** @description Paisa taken off again by credit notes */
+            credited: number;
+            /** @enum {string} */
+            status: "ISSUED" | "CANCELLED";
+            /** @description The hotel invoice, not a restaurant bill */
+            isInvoice: boolean;
+            /** Format: date-time */
+            at: string;
+        };
+        FolioMoneyRowDto: {
+            id: string;
+            method: string;
+            /** @enum {string} */
+            methodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
+            /** @description Paisa taken, below zero when given back */
+            amount: number;
+            reference: string | null;
+            /** Format: date-time */
+            at: string;
+        };
+        FolioTotalsDto: {
+            /** @description Not invoiced yet, before tax */
+            net: number;
+            serviceCharge: number;
+            luxuryFee: number;
+            vat: number;
+            /** @description Not invoiced yet, with tax */
+            waiting: number;
+            /** @description Invoices and restaurant bills */
+            billed: number;
+            paid: number;
+            /** @description Below zero when the guest is owed */
+            due: number;
+        };
+        FolioDto: {
+            id: string;
+            number: number;
+            name: string;
+            status: components["schemas"]["FolioStatus"];
+            bookingId: string | null;
+            stayId: string | null;
+            room: string | null;
+            customerId: string | null;
+            customer: string | null;
+            isMain: boolean;
+            takesNights: boolean;
+            buyerPan: string | null;
+            buyerAddress: string | null;
+            lines: components["schemas"]["FolioLineDto"][];
+            bills: components["schemas"]["FolioBillDto"][];
+            money: components["schemas"]["FolioMoneyRowDto"][];
+            totals: components["schemas"]["FolioTotalsDto"];
+        };
+        FolioBuyerDto: {
+            name?: string;
+            buyerPan?: string | null;
+            buyerAddress?: string | null;
+            customerId?: string | null;
+        };
+        AddChargeDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            /** @description One of the hotel services, or */
+            serviceId?: string;
+            /** @description a charge written by hand */
+            name?: string;
+            /** @description Paisa for one; the usual price if none */
+            unitPrice?: number;
+            quantity: number;
+            discount?: number;
+            note?: string | null;
+        };
+        OpenFolioDto: {
+            /** @example Yeti Travels */
+            name: string;
+            customerId?: string;
+        };
+        MoveItemsDto: {
+            toFolioId: string;
+            /** @description Charges not invoiced yet */
+            lineIds: string[];
+            /** @description Restaurant bills on the room */
+            chargeIds: string[];
+        };
+        InvoiceFolioDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+        };
+        FolioMoneyDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            paymentMethodId: string;
+            amount: number;
+            reference?: string;
+            /** @description Who takes it on credit */
+            customerId?: string;
+        };
+        CancelChargeDto: {
+            reason: string;
+        };
+        HotelServiceDto: {
+            id: string;
+            name: string;
+            nameNe: string | null;
+            price: number;
+            /** @enum {string} */
+            taxClass: "STANDARD" | "EXEMPT";
+            isServiceChargeable: boolean;
+            isAskable: boolean;
+            isActive: boolean;
+        };
+        SaveHotelServiceDto: {
+            /** @example Airport pickup */
+            name: string;
+            nameNe?: string | null;
+            price: number;
+            /** @enum {string} */
+            taxClass: "STANDARD" | "EXEMPT";
+            isServiceChargeable: boolean;
+            /** @description Guests can ask for it from their phone */
+            isAskable: boolean;
+            isActive?: boolean;
+        };
+        UpdateHotelServiceDto: {
+            /** @example Airport pickup */
+            name?: string;
+            nameNe?: string | null;
+            price?: number;
+            /** @enum {string} */
+            taxClass?: "STANDARD" | "EXEMPT";
+            isServiceChargeable?: boolean;
+            /** @description Guests can ask for it from their phone */
+            isAskable?: boolean;
+            isActive?: boolean;
+        };
+        CustomerStatsDto: {
+            total: number;
+            /** @description Added in the window */
+            added: number;
+            /** @description Customers with money owing */
+            owing: number;
+            /** @description What customers owe on credit, paisa */
+            owed: number;
+            /** @description Loyalty points not yet redeemed */
+            points: number;
+            windowDays: number;
+        };
+        AgingRowDto: {
+            /** @description Not due yet */
+            current: number;
+            days1to30: number;
+            days31to60: number;
+            days61to90: number;
+            over90: number;
+            /** @description Everything late */
+            overdue: number;
+            total: number;
+            customerId: string;
+            name: string;
+            phone: string | null;
+            creditLimit: number;
+            /** @description The customer’s own terms, else the business’s */
+            creditDays: number;
+            /** @description The oldest due not paid */
+            oldestDueOn: string;
+            /** @description Days the oldest due is late; 0 if not due */
+            daysLate: number;
+        };
+        AgingDto: {
+            date: string;
+            /** @description All matching customers */
+            totals: components["schemas"]["AgingBucketsDto"];
+            data: components["schemas"]["AgingRowDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        AddressDto: {
+            /** @example Home */
+            label: string;
+            address: string;
+            landmark?: string;
+            latitude?: number;
+            longitude?: number;
+            isDefault?: boolean;
+        };
+        CustomerDto: {
+            id: string;
+            name: string;
+            phone?: string | null;
+            email?: string | null;
+            panNumber?: string | null;
+            birthday?: string | null;
+            note?: string | null;
+            creditLimit: number;
+            creditDays: number | null;
+            wantsOffers: boolean;
+            /** @description Paisa owed; negative = in credit */
+            balance: number;
+            loyaltyPoints: number;
+            loyaltyTierId?: string | null;
+            addresses: components["schemas"]["AddressDto"][];
+            /** Format: date-time */
+            createdAt: string;
+        };
+        CustomerPageDto: {
+            data: components["schemas"]["CustomerDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        CreateCustomerDto: {
+            /** @example Sita Sharma */
+            name: string;
+            /** @example 9841000000 */
+            phone?: string;
+            email?: string;
+            panNumber?: string;
+            /** Format: date-time */
+            birthday?: string;
+            note?: string;
+            /** @description Paisa the customer may owe */
+            creditLimit?: number;
+            /** @description Days to pay; null follows the business terms */
+            creditDays?: number | null;
+            /** @description Off: left out of campaigns */
+            wantsOffers?: boolean;
+            /** @description Replaces the saved addresses */
+            addresses?: components["schemas"]["AddressDto"][];
+            /** @description Paisa already owed, carried over */
+            openingBalance?: number;
+        };
+        UpdateCustomerDto: {
+            /** @example Sita Sharma */
+            name?: string;
+            /** @description Paisa the customer may owe */
+            creditLimit?: number;
+            /** @description Days to pay; null follows the business terms */
+            creditDays?: number | null;
+            /** @description Off: left out of campaigns */
+            wantsOffers?: boolean;
+            /** @description Replaces the saved addresses */
+            addresses?: components["schemas"]["AddressDto"][];
+            phone?: string | null;
+            email?: string | null;
+            panNumber?: string | null;
+            /** Format: date-time */
+            birthday?: string | null;
+            note?: string | null;
+        };
+        LedgerEntryDto: {
+            id: string;
+            /** @enum {string} */
+            type: "OPENING" | "SALE" | "PAYMENT" | "ADJUSTMENT";
+            amount: number;
+            /** @description Owed after this entry */
+            balanceAfter: number;
+            billId?: string | null;
+            /** @example THM-0042 */
+            billNumber?: string | null;
+            paymentId?: string | null;
+            note?: string | null;
+            /** @description When a charge falls due */
+            dueOn: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        SettleCreditDto: {
+            clientId: string;
+            paymentMethodId: string;
+            amount: number;
+            reference?: string;
+        };
+        AdjustBalanceDto: {
+            /** @description Positive adds to what they owe; negative writes off */
+            amount: number;
+            /** @example Write-off approved by owner */
+            reason: string;
         };
         QrSettingsDto: {
             isEnabled: boolean;
@@ -14595,146 +18488,6 @@ export interface components {
             /** @description Say what would happen without saving */
             isCheck: boolean;
             rows: components["schemas"]["CustomerRowDto"][];
-        };
-        CustomerStatsDto: {
-            total: number;
-            /** @description Added in the window */
-            added: number;
-            /** @description Customers with money owing */
-            owing: number;
-            /** @description What customers owe on credit, paisa */
-            owed: number;
-            /** @description Loyalty points not yet redeemed */
-            points: number;
-            windowDays: number;
-        };
-        AgingRowDto: {
-            /** @description Not due yet */
-            current: number;
-            days1to30: number;
-            days31to60: number;
-            days61to90: number;
-            over90: number;
-            /** @description Everything late */
-            overdue: number;
-            total: number;
-            customerId: string;
-            name: string;
-            phone: string | null;
-            creditLimit: number;
-            /** @description The customer’s own terms, else the business’s */
-            creditDays: number;
-            /** @description The oldest due not paid */
-            oldestDueOn: string;
-            /** @description Days the oldest due is late; 0 if not due */
-            daysLate: number;
-        };
-        AgingDto: {
-            date: string;
-            /** @description All matching customers */
-            totals: components["schemas"]["AgingBucketsDto"];
-            data: components["schemas"]["AgingRowDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        AddressDto: {
-            /** @example Home */
-            label: string;
-            address: string;
-            landmark?: string;
-            latitude?: number;
-            longitude?: number;
-            isDefault?: boolean;
-        };
-        CustomerDto: {
-            id: string;
-            name: string;
-            phone?: string | null;
-            email?: string | null;
-            panNumber?: string | null;
-            birthday?: string | null;
-            note?: string | null;
-            creditLimit: number;
-            creditDays: number | null;
-            wantsOffers: boolean;
-            /** @description Paisa owed; negative = in credit */
-            balance: number;
-            loyaltyPoints: number;
-            loyaltyTierId?: string | null;
-            addresses: components["schemas"]["AddressDto"][];
-            /** Format: date-time */
-            createdAt: string;
-        };
-        CustomerPageDto: {
-            data: components["schemas"]["CustomerDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        CreateCustomerDto: {
-            /** @example Sita Sharma */
-            name: string;
-            /** @example 9841000000 */
-            phone?: string;
-            email?: string;
-            panNumber?: string;
-            /** Format: date-time */
-            birthday?: string;
-            note?: string;
-            /** @description Paisa the customer may owe */
-            creditLimit?: number;
-            /** @description Days to pay; null follows the business terms */
-            creditDays?: number | null;
-            /** @description Off: left out of campaigns */
-            wantsOffers?: boolean;
-            /** @description Replaces the saved addresses */
-            addresses?: components["schemas"]["AddressDto"][];
-            /** @description Paisa already owed, carried over */
-            openingBalance?: number;
-        };
-        UpdateCustomerDto: {
-            /** @example Sita Sharma */
-            name?: string;
-            /** @description Paisa the customer may owe */
-            creditLimit?: number;
-            /** @description Days to pay; null follows the business terms */
-            creditDays?: number | null;
-            /** @description Off: left out of campaigns */
-            wantsOffers?: boolean;
-            /** @description Replaces the saved addresses */
-            addresses?: components["schemas"]["AddressDto"][];
-            phone?: string | null;
-            email?: string | null;
-            panNumber?: string | null;
-            /** Format: date-time */
-            birthday?: string | null;
-            note?: string | null;
-        };
-        LedgerEntryDto: {
-            id: string;
-            /** @enum {string} */
-            type: "OPENING" | "SALE" | "PAYMENT" | "ADJUSTMENT";
-            amount: number;
-            /** @description Owed after this entry */
-            balanceAfter: number;
-            billId?: string | null;
-            /** @example THM-0042 */
-            billNumber?: string | null;
-            paymentId?: string | null;
-            note?: string | null;
-            /** @description When a charge falls due */
-            dueOn: string | null;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        SettleCreditDto: {
-            clientId: string;
-            paymentMethodId: string;
-            amount: number;
-            reference?: string;
-        };
-        AdjustBalanceDto: {
-            /** @description Positive adds to what they owe; negative writes off */
-            amount: number;
-            /** @example Write-off approved by owner */
-            reason: string;
         };
         ShelfStoreDto: {
             id: string;
@@ -14979,7 +18732,7 @@ export interface components {
             isActive?: boolean;
         };
         /** @enum {string} */
-        PaymentMethodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
+        PaymentMethodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
         MethodAccountDto: {
             methodId: string;
             name: string;
@@ -23818,6 +27571,25 @@ export interface operations {
             };
         };
     };
+    RoomChargesController_guests: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomGuestDto"][];
+                };
+            };
+        };
+    };
     PurchaseStatsController_get: {
         parameters: {
             query?: never;
@@ -27756,6 +31528,3528 @@ export interface operations {
             };
         };
     };
+    ConnectorApiController_waiting: {
+        parameters: {
+            query?: never;
+            header: {
+                authorization: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConnectorMessageDto"][];
+                };
+            };
+        };
+    };
+    ConnectorApiController_done: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ConnectorApiController_call: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PhoneCallDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ConnectorsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConnectorDto"][];
+                };
+            };
+        };
+    };
+    ConnectorsController_add: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveConnectorDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConnectorKeysDto"];
+                };
+            };
+        };
+    };
+    ConnectorsController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveConnectorDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ConnectorsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ConnectorsController_renew: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConnectorKeysDto"];
+                };
+            };
+        };
+    };
+    ConnectorsController_messages: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelMessageDto"][];
+                };
+            };
+        };
+    };
+    ConnectorsController_retry: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ConnectorsController_byHand: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    StayRequestsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StaffStayRequestDto"][];
+                };
+            };
+        };
+    };
+    StayRequestsController_close: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CloseRequestDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    GuestLinkController_search: {
+        parameters: {
+            query: {
+                arrival: string;
+                departure: string;
+                adults?: number;
+                children?: number;
+            };
+            header?: never;
+            path: {
+                slug: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OnlineRoomsDto"];
+                };
+            };
+        };
+    };
+    GuestLinkController_book: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                slug: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["BookRoomsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FollowLinkDto"];
+                };
+            };
+        };
+    };
+    GuestLinkController_view: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestLinkDto"];
+                };
+            };
+        };
+    };
+    GuestLinkController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestLinkDto"];
+                };
+            };
+        };
+    };
+    GuestLinkController_prepare: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["GuestPapersDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestLinkDto"];
+                };
+            };
+        };
+    };
+    GuestLinkController_addPhoto: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "multipart/form-data": components["schemas"]["UploadFileDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestLinkDto"];
+                };
+            };
+        };
+    };
+    GuestLinkController_ask: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AskDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestLinkDto"];
+                };
+            };
+        };
+    };
+    ChannelApiController_calendar: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ChannelApiController_rates: {
+        parameters: {
+            query: {
+                from: string;
+                /** @description The last night, at most a year on */
+                to: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ChannelRoomDto"][];
+                };
+            };
+        };
+    };
+    ChannelApiController_book: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ChannelBookingDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ChannelTakenDto"];
+                };
+            };
+        };
+    };
+    ChannelApiController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                ref: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ChannelCancelDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    HotelChannelsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelChannelDto"][];
+                };
+            };
+        };
+    };
+    HotelChannelsController_add: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveChannelDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelChannelDto"];
+                };
+            };
+        };
+    };
+    HotelChannelsController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveChannelDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelChannelDto"];
+                };
+            };
+        };
+    };
+    HotelChannelsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    HotelChannelsController_makeKey: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConnectionKeyDto"];
+                };
+            };
+        };
+    };
+    HotelChannelsController_read: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    EventsSetupController_listVenue: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["VenueDto"][];
+                };
+            };
+        };
+    };
+    EventsSetupController_addVenue: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveVenueDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["VenueDto"];
+                };
+            };
+        };
+    };
+    EventsSetupController_saveVenue: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveVenueDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["VenueDto"];
+                };
+            };
+        };
+    };
+    EventsSetupController_removeVenue: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    EventsSetupController_listPackage: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EventPackageDto"][];
+                };
+            };
+        };
+    };
+    EventsSetupController_addPackage: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveEventPackageDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EventPackageDto"];
+                };
+            };
+        };
+    };
+    EventsSetupController_savePackage: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveEventPackageDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EventPackageDto"];
+                };
+            };
+        };
+    };
+    EventsSetupController_removePackage: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    EventsSetupController_listGear: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EventGearDto"][];
+                };
+            };
+        };
+    };
+    EventsSetupController_addGear: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveEventGearDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EventGearDto"];
+                };
+            };
+        };
+    };
+    EventsSetupController_saveGear: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveEventGearDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EventGearDto"];
+                };
+            };
+        };
+    };
+    EventsSetupController_removeGear: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    HotelEventsController_list: {
+        parameters: {
+            query: {
+                from: string;
+                to: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["EventRowDto"][];
+                };
+            };
+        };
+    };
+    HotelEventsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewEventDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelEventDto"];
+                };
+            };
+        };
+    };
+    HotelEventsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelEventDto"];
+                };
+            };
+        };
+    };
+    HotelEventsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveEventDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelEventDto"];
+                };
+            };
+        };
+    };
+    HotelEventsController_quote: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelEventDto"];
+                };
+            };
+        };
+    };
+    HotelEventsController_confirm: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelEventDto"];
+                };
+            };
+        };
+    };
+    HotelEventsController_bill: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelEventDto"];
+                };
+            };
+        };
+    };
+    HotelEventsController_finish: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelEventDto"];
+                };
+            };
+        };
+    };
+    HotelEventsController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["EndEventDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelEventDto"];
+                };
+            };
+        };
+    };
+    PerformanceController_past: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+                by?: "ROOM_TYPE" | "RATE_PLAN" | "SOURCE" | "ACCOUNT" | "COUNTRY";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PerformanceDto"];
+                };
+            };
+        };
+    };
+    PerformanceController_ahead: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForecastDayDto"][];
+                };
+            };
+        };
+    };
+    ForeignGuestsController_accounts: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForeignMoneyDto"][];
+                };
+            };
+        };
+    };
+    ForeignGuestsController_receipts: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FxReceiptDto"][];
+                };
+            };
+        };
+    };
+    ForeignGuestsController_give: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewFxReceiptDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FxReceiptDto"];
+                };
+            };
+        };
+    };
+    ForeignGuestsController_list: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+                /** @description Nepali guests too */
+                isEveryone?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RegisterRowDto"][];
+                };
+            };
+        };
+    };
+    ForeignGuestsController_markReported: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["MarkReportedDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ForeignGuestsController_guests: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayGuestDto"][];
+                };
+            };
+        };
+    };
+    ForeignGuestsController_saveGuest: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddStayGuestDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayGuestDto"][];
+                };
+            };
+        };
+    };
+    ForeignGuestsController_removeGuest: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                guestId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayGuestDto"][];
+                };
+            };
+        };
+    };
+    HousekeepingController_rooms: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CleaningRoomDto"][];
+                };
+            };
+        };
+    };
+    HousekeepingController_people: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CleanerDto"][];
+                };
+            };
+        };
+    };
+    HousekeepingController_report: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CleaningReportRowDto"][];
+                };
+            };
+        };
+    };
+    HousekeepingController_plan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlanCleaningDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CleaningRoomDto"][];
+                };
+            };
+        };
+    };
+    HousekeepingController_setCondition: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetConditionDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CleaningRoomDto"][];
+                };
+            };
+        };
+    };
+    HousekeepingController_listRepairs: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                view?: "OPEN" | "CLOSED";
+                roomId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RepairPageDto"];
+                };
+            };
+        };
+    };
+    HousekeepingController_askRepair: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewRepairDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RepairDto"];
+                };
+            };
+        };
+    };
+    HousekeepingController_changeRepair: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ChangeRepairDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RepairDto"];
+                };
+            };
+        };
+    };
+    HousekeepingController_closeRepair: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CloseRepairDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RepairDto"];
+                };
+            };
+        };
+    };
+    HousekeepingController_listLost: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                status?: components["schemas"]["LostItemStatus"];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LostItemPageDto"];
+                };
+            };
+        };
+    };
+    HousekeepingController_addLost: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveLostItemDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LostItemDto"];
+                };
+            };
+        };
+    };
+    HousekeepingController_closeLost: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CloseLostItemDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LostItemDto"];
+                };
+            };
+        };
+    };
+    NightAuditController_mealsToday: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MealsDueDto"];
+                };
+            };
+        };
+    };
+    NightAuditController_preview: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AuditPreviewDto"];
+                };
+            };
+        };
+    };
+    NightAuditController_close: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CloseDayDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NightAuditDetailDto"];
+                };
+            };
+        };
+    };
+    NightAuditController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NightAuditPageDto"];
+                };
+            };
+        };
+    };
+    NightAuditController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NightAuditDetailDto"];
+                };
+            };
+        };
+    };
+    HotelAccountsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                kind?: components["schemas"]["HotelAccountKind"];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelAccountPageDto"];
+                };
+            };
+        };
+    };
+    HotelAccountsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveHotelAccountDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelAccountDto"];
+                };
+            };
+        };
+    };
+    HotelAccountsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelAccountDto"];
+                };
+            };
+        };
+    };
+    HotelAccountsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateHotelAccountDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelAccountDto"];
+                };
+            };
+        };
+    };
+    HotelAccountsController_listCommissions: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CommissionDto"][];
+                };
+            };
+        };
+    };
+    HotelAccountsController_payCommissions: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PayCommissionDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CommissionDto"][];
+                };
+            };
+        };
+    };
+    HotelSettingsController_view: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelSettingsDto"];
+                };
+            };
+        };
+    };
+    HotelSettingsController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveHotelSettingsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelSettingsDto"];
+                };
+            };
+        };
+    };
+    RoomsController_listTypes: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomTypeDto"][];
+                };
+            };
+        };
+    };
+    RoomsController_createType: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveRoomTypeDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomTypeDto"];
+                };
+            };
+        };
+    };
+    RoomsController_removeType: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RoomsController_updateType: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateRoomTypeDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomTypeDto"];
+                };
+            };
+        };
+    };
+    RoomsController_listRooms: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomDto"][];
+                };
+            };
+        };
+    };
+    RoomsController_createRoom: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveRoomDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomDto"];
+                };
+            };
+        };
+    };
+    RoomsController_createRooms: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddRoomsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomDto"][];
+                };
+            };
+        };
+    };
+    RoomsController_removeRoom: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RoomsController_updateRoom: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateRoomDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomDto"];
+                };
+            };
+        };
+    };
+    RoomsController_listBlocks: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomBlockDto"][];
+                };
+            };
+        };
+    };
+    RoomsController_block: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["BlockRoomDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomBlockDto"];
+                };
+            };
+        };
+    };
+    RoomsController_release: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RatesController_offers: {
+        parameters: {
+            query: {
+                arrival: string;
+                departure: string;
+                adults?: number;
+                children?: number;
+                accountId?: string;
+                /** @description A stay being changed, not counted */
+                stayId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TypeOfferDto"][];
+                };
+            };
+        };
+    };
+    RatesController_plans: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RatePlanDto"][];
+                };
+            };
+        };
+    };
+    RatesController_createPlan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveRatePlanDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RatePlanDto"];
+                };
+            };
+        };
+    };
+    RatesController_removePlan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RatesController_updatePlan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateRatePlanDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RatePlanDto"];
+                };
+            };
+        };
+    };
+    RatesController_seasons: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SeasonDto"][];
+                };
+            };
+        };
+    };
+    RatesController_addSeason: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveSeasonDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SeasonDto"];
+                };
+            };
+        };
+    };
+    RatesController_saveSeason: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveSeasonDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SeasonDto"];
+                };
+            };
+        };
+    };
+    RatesController_removeSeason: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RatesController_rules: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PricingRuleDto"][];
+                };
+            };
+        };
+    };
+    RatesController_addRule: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SavePricingRuleDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PricingRuleDto"];
+                };
+            };
+        };
+    };
+    RatesController_saveRule: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SavePricingRuleDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PricingRuleDto"];
+                };
+            };
+        };
+    };
+    RatesController_removeRule: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    GuestsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestPageDto"];
+                };
+            };
+        };
+    };
+    GuestsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveGuestDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelGuestDto"];
+                };
+            };
+        };
+    };
+    GuestsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelGuestDto"];
+                };
+            };
+        };
+    };
+    GuestsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateGuestDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelGuestDto"];
+                };
+            };
+        };
+    };
+    GuestsController_file: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                fileId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    GuestsController_readPassport: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReadPassportDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PassportDto"];
+                };
+            };
+        };
+    };
+    BookingsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                view?: "UPCOMING" | "IN_HOUSE" | "PAST" | "CANCELLED" | "TENTATIVE";
+                accountId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayPageDto"];
+                };
+            };
+        };
+    };
+    BookingsController_stay: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayDetailDto"];
+                };
+            };
+        };
+    };
+    BookingsController_change: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ChangeStayDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayDetailDto"];
+                };
+            };
+        };
+    };
+    BookingsController_noShow: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NoShowDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayDetailDto"];
+                };
+            };
+        };
+    };
+    BookingsController_booking: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomBookingDto"];
+                };
+            };
+        };
+    };
+    BookingsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateBookingDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomBookingDto"];
+                };
+            };
+        };
+    };
+    BookingsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["NewBookingDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomBookingDto"];
+                };
+            };
+        };
+    };
+    BookingsController_addStay: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddStayDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomBookingDto"];
+                };
+            };
+        };
+    };
+    BookingsController_confirm: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomBookingDto"];
+                };
+            };
+        };
+    };
+    BookingsController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelStaysDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomBookingDto"];
+                };
+            };
+        };
+    };
+    FrontDeskController_today: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BoardDto"];
+                };
+            };
+        };
+    };
+    FrontDeskController_calendar: {
+        parameters: {
+            query: {
+                from: string;
+                to: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CalendarDto"];
+                };
+            };
+        };
+    };
+    FrontDeskController_assign: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AssignRoomDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayDetailDto"];
+                };
+            };
+        };
+    };
+    FrontDeskController_checkIn: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CheckInDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayDetailDto"];
+                };
+            };
+        };
+    };
+    FrontDeskController_prepare: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PrepareCheckOutDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayDetailDto"];
+                };
+            };
+        };
+    };
+    FrontDeskController_checkOut: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StayDetailDto"];
+                };
+            };
+        };
+    };
+    FoliosController_open: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioPageDto"];
+                };
+            };
+        };
+    };
+    FoliosController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioDto"];
+                };
+            };
+        };
+    };
+    FoliosController_setBuyer: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["FolioBuyerDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioDto"];
+                };
+            };
+        };
+    };
+    FoliosController_charge: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddChargeDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioDto"];
+                };
+            };
+        };
+    };
+    FoliosController_split: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OpenFolioDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioDto"];
+                };
+            };
+        };
+    };
+    FoliosController_move: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["MoveItemsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioDto"];
+                };
+            };
+        };
+    };
+    FoliosController_invoice: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["InvoiceFolioDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioDto"];
+                };
+            };
+        };
+    };
+    FoliosController_pay: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["FolioMoneyDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioDto"];
+                };
+            };
+        };
+    };
+    FoliosController_refund: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["FolioMoneyDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioDto"];
+                };
+            };
+        };
+    };
+    FoliosController_cancelCharge: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelChargeDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FolioDto"];
+                };
+            };
+        };
+    };
+    HotelServicesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelServiceDto"][];
+                };
+            };
+        };
+    };
+    HotelServicesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveHotelServiceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelServiceDto"];
+                };
+            };
+        };
+    };
+    HotelServicesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    HotelServicesController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateHotelServiceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HotelServiceDto"];
+                };
+            };
+        };
+    };
+    CustomerStatsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerStatsDto"];
+                };
+            };
+        };
+    };
+    CustomerAgingController_get: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description At the end of this day; today */
+                date?: string;
+                /** @description Only those with a due paid late */
+                overdue?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AgingDto"];
+                };
+            };
+        };
+    };
+    CustomersController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description Only customers who owe money */
+                owing?: boolean;
+                /** @description Birthday today or within this many days; 0 is today only */
+                birthdayWithin?: number;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerPageDto"];
+                };
+            };
+        };
+    };
+    CustomersController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateCustomerDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
+    CustomersController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
+    CustomersController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    CustomersController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateCustomerDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
+    CustomersController_statement: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LedgerEntryDto"][];
+                };
+            };
+        };
+    };
+    CustomersController_settle: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SettleCreditDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
+    CustomersController_adjust: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AdjustBalanceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
     QrSettingsController_get: {
         parameters: {
             query?: never;
@@ -28068,238 +35362,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["ImportResultDto"];
-                };
-            };
-        };
-    };
-    CustomerStatsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerStatsDto"];
-                };
-            };
-        };
-    };
-    CustomerAgingController_get: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                /** @description At the end of this day; today */
-                date?: string;
-                /** @description Only those with a due paid late */
-                overdue?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["AgingDto"];
-                };
-            };
-        };
-    };
-    CustomersController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                /** @description Only customers who owe money */
-                owing?: boolean;
-                /** @description Birthday today or within this many days; 0 is today only */
-                birthdayWithin?: number;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerPageDto"];
-                };
-            };
-        };
-    };
-    CustomersController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateCustomerDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
-                };
-            };
-        };
-    };
-    CustomersController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
-                };
-            };
-        };
-    };
-    CustomersController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    CustomersController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateCustomerDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
-                };
-            };
-        };
-    };
-    CustomersController_statement: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["LedgerEntryDto"][];
-                };
-            };
-        };
-    };
-    CustomersController_settle: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SettleCreditDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
-                };
-            };
-        };
-    };
-    CustomersController_adjust: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["AdjustBalanceDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
                 };
             };
         };

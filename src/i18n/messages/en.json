@@ -194,7 +194,7 @@
     "INVOICE_ALREADY_ENTERED": "This invoice number from the supplier is already entered this fiscal year.",
     "RECEIVED_TOO_HIGH": "You can't receive more than was sent.",
     "REQUEST_NOT_FOUND": "That request no longer exists.",
-    "REQUEST_CLOSED": "This request is already answered.",
+    "REQUEST_CLOSED": "Somebody else has answered it already.",
     "REQUEST_NOT_SENT": "Nothing has been sent for this request yet.",
     "FILE_TOO_LARGE": "This photo is too big. Take a smaller one.",
     "DEPOSIT_METHOD_NOT_ALLOWED": "A deposit can't use this payment method. Pick cash, card, bank or a wallet.",
@@ -223,7 +223,63 @@
     "MEMBERSHIP_NEEDS_CUSTOMER": "Choose the customer first; a membership belongs to someone.",
     "MEMBERSHIP_USED_TODAY": "This membership was just used up for today. Try again to bill without it.",
     "COUPON_NOT_INVITED": "This coupon is only for the customers it was sent to.",
-    "NOT_A_CENTRAL_KITCHEN": "This branch does not send stock to others. Pick another."
+    "NOT_A_CENTRAL_KITCHEN": "This branch does not send stock to others. Pick another.",
+    "HOTEL_OFF": "The hotel is not switched on for this branch. Turn it on in settings.",
+    "HOTEL_NOT_FOUND": "This could not be found. It may have been removed.",
+    "HOTEL_NAME_TAKEN": "Another one already has this name or code.",
+    "HOTEL_IN_USE": "It is in use, so it cannot be deleted. Switch it off instead.",
+    "ROOM_TYPE_NOT_FOUND": "That room type is not here any more.",
+    "ROOM_NOT_FOUND": "That room is not here any more.",
+    "ROOM_HAS_GUEST": "A guest is staying in or booked into that room.",
+    "ROOM_NOT_FREE": "The room is taken or closed on those days.",
+    "ROOM_NOT_READY": "The room has not been cleaned yet.",
+    "ROOM_REQUIRED_FIRST": "Give the guest a room first.",
+    "NO_ROOMS_LEFT": "No room of this type is left on one of the days.",
+    "RATE_NOT_FOUND": "This rate has no price for that room type.",
+    "STAY_DATES_INVALID": "The departure must be after the arrival.",
+    "STAY_IN_PAST": "The arrival is before today.",
+    "STAY_TOO_SHORT": "Those days are sold for longer stays only.",
+    "DATES_CLOSED": "Those days are closed for sale.",
+    "TOO_MANY_GUESTS": "That is more guests than the room type takes.",
+    "STAY_NOT_FOUND": "This stay could not be found.",
+    "STAY_STEP_NOT_ALLOWED": "The stay has moved on since. Refresh and look again.",
+    "STAY_NOT_TODAY": "The guest is not due yet. Change the dates first.",
+    "STAY_OVERDUE": "The stay should have ended. Extend it or check the guest out.",
+    "GUEST_NOT_FOUND": "That guest is not here any more.",
+    "GUEST_ID_REQUIRED": "Record the guest's nationality and ID before checking in.",
+    "BOOKING_NOT_FOUND": "This booking could not be found.",
+    "BOOKING_CLOSED": "The booking is cancelled.",
+    "ACCOUNT_NOT_FOUND": "That company or agent is not here any more.",
+    "FOLIO_NOT_FOUND": "This guest bill could not be found.",
+    "FOLIO_CLOSED": "This guest bill is closed.",
+    "FOLIO_NOT_SETTLED": "The guest bill still has money to settle.",
+    "FOLIO_NOTHING_TO_BILL": "There is nothing left to invoice.",
+    "FOLIO_LINE_BILLED": "It is already on an invoice. Give a credit note instead.",
+    "FOLIO_REFUND_TOO_HIGH": "That is more than the guest has paid ahead.",
+    "ROOM_CHARGE_REFUSED": "Nothing can be charged to this room.",
+    "ROOM_CHARGE_LIMIT": "The guest would owe more than the hotel allows.",
+    "CLEANER_NOT_FOUND": "That person does not do the cleaning here.",
+    "AUDIT_WRONG_DAY": "That day is already closed, or it is not over yet.",
+    "AUDIT_ARRIVALS_LEFT": "Check in, move or mark the guests who did not come first.",
+    "COMMISSION_PAID": "Some of this commission has been paid already.",
+    "FX_NO_RATE": "Set today's rate for that currency first.",
+    "FX_NOT_ENOUGH": "The foreign money is worth less than that.",
+    "PASSPORT_UNREADABLE": "Those lines could not be read. Scan again or type the details.",
+    "VENUE_TAKEN": "Another event has the hall at that time.",
+    "VENUE_TOO_SMALL": "That is more guests than the hall takes.",
+    "GEAR_TAKEN": "Not enough of that equipment is free then.",
+    "EVENT_CLOSED": "The event is over or was called off.",
+    "EVENT_STEP": "Confirm the event first.",
+    "EVENT_NOT_BILLED": "Put the event on its bill and invoice it first.",
+    "ADDRESS_NOT_ALLOWED": "Use a public address that starts with https://.",
+    "CHANNEL_NOT_FOUND": "That channel is not here any more.",
+    "CHANNEL_KEY_WRONG": "That key is not known.",
+    "CHANNEL_CODE_UNKNOWN": "No room is linked to that room and rate code.",
+    "CHANNEL_GUEST_HERE": "The guest has arrived. The front desk has to change it.",
+    "REQUESTS_WAITING": "Wait until the desk has answered the others.",
+    "PHOTOS_FULL": "No more photos can be added.",
+    "HOTEL_KEY_MISSING": "The server is missing its encryption key. Ask Aangan support.",
+    "SERVICE_NOT_FOUND": "That service is not here any more."
   },
   "form": {
     "required": "Fill this in.",
@@ -290,7 +346,10 @@
       "bills": "Sales bills",
       "printer": "Receipt printer",
       "approvals": "Approvals",
-      "attendance": "Attendance"
+      "attendance": "Attendance",
+      "front-desk": "Front desk",
+      "housekeeping": "Housekeeping",
+      "repairs": "Repairs"
     },
     "officeTitle": "Your work is in the back office",
     "officeHint": "Accounts, reports and staff records are kept there. Open it on a computer to do your work.",
@@ -665,7 +724,8 @@
         "turn": "Guest {guest} of {guests}",
         "fewer": "One guest less",
         "more": "One guest more"
-      }
+      },
+      "charge": "Put {amount} on the room"
     },
     "paid": {
       "title": "Bill {number} paid",
@@ -704,6 +764,21 @@
       "booked": "Deposit for {when}",
       "use": "Use",
       "useOf": "Use the deposit from {name}"
+    },
+    "room": {
+      "charge": "Charge to a room",
+      "title": "Whose room takes {amount}?",
+      "description": "Ask the guest their name and check it here. They pay when they leave the hotel.",
+      "search": "Room number or name",
+      "nobody": "No guest matches. Check the room number with the front desk.",
+      "part": "Room {room}, {guest}",
+      "stay": "{guests, plural, one {# guest} other {# guests}}, {meals}",
+      "meals": {
+        "EP": "no meals included",
+        "CP": "breakfast included",
+        "MAP": "breakfast and one meal included",
+        "AP": "all meals included"
+      }
     }
   },
   "takeaway": {
@@ -1279,7 +1354,17 @@
       "support_reply": "Answer from Aangan",
       "account_closing": "Account closing",
       "cheque_due": "Cheque due",
-      "staff_document_ending": "Document ending"
+      "staff_document_ending": "Document ending",
+      "hotel_cleaning": "Room to clean",
+      "hotel_room_ready": "Room ready",
+      "hotel_repair": "Repair",
+      "hotel_audit_due": "Night audit",
+      "hotel_channel_booking": "Channel booking",
+      "hotel_overbooked": "Overbooked",
+      "hotel_channel_problem": "Channel problem",
+      "hotel_web_booking": "Room booked online",
+      "hotel_request": "Guest request",
+      "hotel_connector_failed": "Connection failed"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {
@@ -1322,6 +1407,10 @@
       "other": {
         "label": "Everything else",
         "detail": "Printing trouble, low ratings and new phones for attendance"
+      },
+      "hotel": {
+        "label": "Hotel",
+        "detail": "Rooms to clean, repairs, guest requests and bookings"
       }
     }
   },
@@ -2110,7 +2199,9 @@
       "tables": "Table {tables}",
       "DINE_IN": "Dine-in",
       "TAKEAWAY": "Takeaway",
-      "DELIVERY": "Delivery"
+      "DELIVERY": "Delivery",
+      "room": "Room {room}",
+      "folio": "Guest bill"
     },
     "stats": {
       "sales": "Billed",
@@ -2169,7 +2260,8 @@
         "roundingAdjustment": "Rounding",
         "total": "Total"
       },
-      "noLines": "Nothing on this bill."
+      "noLines": "Nothing on this bill.",
+      "folioLine": "{when}, {place}, by {cashier}. Fiscal year {year}."
     },
     "buyer": {
       "title": "Buyer",
@@ -2237,7 +2329,8 @@
       "CUSTOMER_CREDIT": "Customer credit",
       "GIFT_VOUCHER": "Gift voucher",
       "OTHER": "Other",
-      "DEPOSIT": "Booking deposit"
+      "DEPOSIT": "Booking deposit",
+      "ROOM": "Charged to a room"
     }
   },
   "today": {
@@ -2388,5 +2481,141 @@
     "off": "Off",
     "saved": "Saved",
     "sent": "Sent. Look in your alerts."
+  },
+  "hotel": {
+    "condition": {
+      "DIRTY": "Dirty",
+      "CLEANING": "Being cleaned",
+      "CLEAN": "Clean",
+      "INSPECTED": "Checked"
+    },
+    "house": {
+      "view": "Show rooms",
+      "floorType": "{type}, floor {floor}",
+      "occupancy": {
+        "EMPTY": "Empty",
+        "STAYING": "Staying",
+        "LEAVING": "Leaving today",
+        "CLOSED": "Closed"
+      },
+      "kinds": {
+        "DEPARTURE": "After a guest leaves",
+        "STAYOVER": "Daily clean",
+        "DEEP_CLEAN": "Deep clean",
+        "EXTRA": "Extra clean"
+      },
+      "mark": {
+        "CLEANING": "Start",
+        "CLEAN": "Mark clean",
+        "INSPECTED": "Mark checked",
+        "DIRTY": "Mark dirty"
+      },
+      "changed": "Room {room} updated",
+      "spot": {
+        "room": "Room",
+        "notRoom": "Not in a room",
+        "place": "Where",
+        "placeExample": "Lobby, garden, stairs"
+      },
+      "open": "Room {room}, more to do",
+      "roomTitle": "Room {room}",
+      "wantedToday": "A guest is coming today",
+      "givenTo": "For {name}",
+      "views": {
+        "MINE": "Mine",
+        "TODO": "To do",
+        "ALL": "All rooms"
+      },
+      "emptyTitle": "No rooms to clean",
+      "emptyAbout": "Rooms show here when a guest leaves or a clean is planned."
+    },
+    "repairs": {
+      "add": "Report a problem",
+      "submit": "Report",
+      "asked": "Problem reported",
+      "what": "What is wrong",
+      "priority": "How urgent",
+      "priorities": {
+        "LOW": "Can wait",
+        "NORMAL": "Normal",
+        "HIGH": "Soon",
+        "URGENT": "Urgent"
+      },
+      "statuses": {
+        "OPEN": "Reported",
+        "DOING": "Being fixed",
+        "DONE": "Fixed",
+        "CANCELLED": "Not needed"
+      },
+      "roomClosed": "Room closed",
+      "photos": "Photos",
+      "photosHint": "Up to 4, so whoever fixes it brings the right tools.",
+      "start": "Start work",
+      "started": "Work started",
+      "finish": "Mark fixed",
+      "finishTitle": "{title} is fixed",
+      "finishOpens": "The room opens for guests again.",
+      "finished": "Repair finished",
+      "doneNote": "What was done",
+      "emptyTitle": "Nothing here",
+      "emptyAbout": "Report anything broken and see it through until it is fixed."
+    },
+    "lost": {
+      "add": "Add a found thing",
+      "addAbout": "We look up who had the room that day.",
+      "submit": "Keep it",
+      "added": "Found thing saved",
+      "what": "What",
+      "whatExample": "Blue scarf",
+      "keptAt": "Kept at",
+      "keptAtExample": "Front desk drawer",
+      "inRoom": "Found in room {room}"
+    },
+    "requests": {
+      "kinds": {
+        "SERVICE": "A service",
+        "CLEANING": "Clean my room",
+        "LATE_CHECK_OUT": "Leave later",
+        "CHECK_OUT": "Ready to leave",
+        "OTHER": "Something else"
+      },
+      "service": "{count} × {name}",
+      "markDone": "Done",
+      "done": "Request done",
+      "refuse": "Refuse",
+      "refused": "The guest sees your answer",
+      "refuseTitle": "Refuse “{what}”?",
+      "refuseAbout": "The guest reads your answer on their page.",
+      "answer": "Answer to the guest",
+      "emptyTitle": "Nobody is waiting",
+      "emptyAbout": "Guests ask from the link in their booking. New requests show here at once."
+    },
+    "desk": {
+      "view": "Show",
+      "count": "{name} {count}",
+      "views": {
+        "requests": "Requests",
+        "arriving": "Arriving",
+        "leaving": "Leaving",
+        "staying": "Staying"
+      },
+      "empty": {
+        "arriving": "Nobody else arrives today",
+        "leaving": "Nobody else leaves today",
+        "staying": "Nobody is staying"
+      },
+      "vip": "VIP",
+      "noRoom": "No room yet",
+      "people": "{roomType}, {adults, plural, one {# adult} other {# adults}}{children, plural, =0 {} one { and # child} other { and # children}}",
+      "days": "{from} to {to}",
+      "checkIn": "Check in",
+      "checkedIn": "{guest} is checked in",
+      "stops": {
+        "tentative": "Confirm the booking in the back office first.",
+        "papers": "ID still missing. Add it in the back office, or ask the guest to use their link.",
+        "room": "Pick a room in the back office first.",
+        "dirty": "The room is not clean yet."
+      }
+    }
   }
 }

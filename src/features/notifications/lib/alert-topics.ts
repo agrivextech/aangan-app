@@ -4,6 +4,7 @@ export const ALERT_TOPICS = [
   'food',
   'kitchen',
   'online',
+  'hotel',
   'money',
   'stock',
   'other',
@@ -18,6 +19,7 @@ const HEARD_WITH: Record<AlertTopic, readonly string[]> = {
   food: ['order.take'],
   kitchen: ['kitchen.view'],
   online: ['order.take', 'reservation.manage'],
+  hotel: ['hotel.view', 'hotel.housekeeping', 'hotel.manage'],
   money: ['cash.manage', 'expense.manage', 'payment.refund', 'bill.cancel', 'business.manage'],
   stock: ['stock.adjust', 'stock.manage', 'stock.shelf', 'purchase.manage'],
   other: ['report.view', 'bill.create'],
@@ -43,6 +45,10 @@ const URGENT = {
   'kot.new': 'kitchen',
   'order.online': 'online',
   'reservation.online': 'online',
+  'hotel.cleaning': 'hotel',
+  'hotel.room_ready': 'hotel',
+  'hotel.repair': 'hotel',
+  'hotel.request': 'hotel',
 } as const satisfies Record<string, AlertTopic>;
 export type UrgentType = keyof typeof URGENT;
 

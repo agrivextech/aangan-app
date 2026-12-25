@@ -15,3 +15,16 @@ describe('Bikram Sambat', () => {
     expect(bsSpan('2026-12-17', '2026-12-19', { locale: 'en', joiner: 'and' })).toBe('Poush 2083');
   });
 });
+
+describe('days the converter does not know', () => {
+  it('leaves the Nepali date out instead of failing', () => {
+    expect(formatBs('2036-12-26', 'en')).toBe('');
+    expect(formatBs('1930-05-01', 'en')).toBe('');
+    expect(bsSpan('2034-04-01', '2034-04-30', { locale: 'en', joiner: 'and' })).toBe('');
+  });
+
+  it('knows every day up to its last', () => {
+    expect(formatBs('1943-04-14', 'en')).toBe('1 Baishakh 2000');
+    expect(formatBs('2034-04-13', 'en')).not.toBe('');
+  });
+});

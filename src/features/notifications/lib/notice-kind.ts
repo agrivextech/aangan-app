@@ -24,6 +24,16 @@ export const NOTICE_KINDS = [
   'report.daily',
   'support.reply',
   'account.closing',
+  'hotel.cleaning',
+  'hotel.room_ready',
+  'hotel.repair',
+  'hotel.audit_due',
+  'hotel.channel_booking',
+  'hotel.overbooked',
+  'hotel.channel_problem',
+  'hotel.web_booking',
+  'hotel.request',
+  'hotel.connector_failed',
 ] as const;
 
 /** The message key for an alert's kind label. */
