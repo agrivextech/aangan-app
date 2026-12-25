@@ -6,8 +6,10 @@ import { TextField } from '@/components/ui/text-field';
 import { Txt } from '@/components/ui/txt';
 import { useRequests } from '../../api/use-requests';
 import { useAskForm } from '../../hooks/use-ask-form';
+import { canAsk } from '../../lib/ask-from';
 import type { Shelf } from '../../types';
 import { ItemLines } from '../shared/item-lines';
+import { KitchenField } from '../shared/kitchen-field';
 import { ShelfPage } from '../shared/shelf-page';
 import { StoreField } from '../shared/store-field';
 import { RequestCard } from './request-card';
@@ -15,7 +17,7 @@ import { RequestCard } from './request-card';
 /** Ask another store for items, then follow what happened to earlier requests. */
 export function RequestsTab({ shelf }: { shelf: Shelf }) {
   const t = useTranslations('stock.requests');
-  if (shelf.stores.length < 2)
+  if (!canAsk(shelf))
     return <EmptyState title={t('oneStoreTitle')} description={t('oneStoreHint')} />;
   return <AskPage shelf={shelf} />;
 }
@@ -30,6 +32,7 @@ function AskPage({ shelf }: { shelf: Shelf }) {
       isPending={form.isPending}
       onSubmit={form.submit}
     >
+      <KitchenField shelf={shelf} value={form.kitchenId} onChange={form.setKitchenId} />
       <StoreField
         label={t('store')}
         stores={shelf.stores}

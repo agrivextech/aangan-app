@@ -6852,6 +6852,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/inventory/requests/to-prepare": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StockRequestsController_toPrepare"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/inventory/requests/{id}/send": {
         parameters: {
             query?: never;
@@ -9098,6 +9114,8 @@ export interface components {
              * @enum {string}
              */
             qrOrdering?: "MENU_ONLY" | "APPROVAL" | "AUTO";
+            /** @description Makes stock for the others, who may ask it for items */
+            isCentralKitchen?: boolean;
             id: string;
             isActive: boolean;
             /** Format: date-time */
@@ -9147,6 +9165,8 @@ export interface components {
              * @enum {string}
              */
             qrOrdering?: "MENU_ONLY" | "APPROVAL" | "AUTO";
+            /** @description Makes stock for the others, who may ask it for items */
+            isCentralKitchen?: boolean;
         };
         UpdateBranchDto: {
             /** @example Patan */
@@ -9183,6 +9203,8 @@ export interface components {
              * @enum {string}
              */
             qrOrdering?: "MENU_ONLY" | "APPROVAL" | "AUTO";
+            /** @description Makes stock for the others, who may ask it for items */
+            isCentralKitchen?: boolean;
             isActive?: boolean;
             panNumber?: string | null;
             address?: string | null;
@@ -14727,9 +14749,16 @@ export interface components {
             /** @description What a full bottle holds, thousandths, for bottles poured by the peg */
             bottleSize: number | null;
         };
+        CentralKitchenDto: {
+            /** @description The branch */
+            id: string;
+            name: string;
+        };
         ShelfDto: {
             stores: components["schemas"]["ShelfStoreDto"][];
             items: components["schemas"]["ShelfItemDto"][];
+            /** @description Other branches this one may ask for stock */
+            centralKitchens: components["schemas"]["CentralKitchenDto"][];
         };
         CountSheetDto: {
             /** @description Still to count today */
@@ -14750,6 +14779,11 @@ export interface components {
             id: string;
             storeId: string;
             store: string;
+            /** @description The branch that needs it */
+            branchId: string;
+            branch: string;
+            /** @description The central kitchen asked; null for the branch's own store */
+            centralKitchen: string | null;
             /** @enum {string} */
             status: "OPEN" | "SENT" | "RECEIVED" | "DECLINED" | "CANCELLED";
             requestedById: string;
@@ -14765,9 +14799,26 @@ export interface components {
         AskForStockDto: {
             /** @description The store that needs it */
             storeId: string;
+            /** @description The central kitchen to ask; left out, it is the branch's own store */
+            centralKitchenId?: string;
             /** @example Before the evening rush */
             note?: string;
             lines: components["schemas"]["ItemQuantityDto"][];
+        };
+        ToPrepareDto: {
+            stockItemId: string;
+            name: string;
+            unit: string;
+            /** @description In all the open requests */
+            asked: number;
+            /** @description In every store of this branch */
+            held: number;
+            /** @description What is still to make or buy */
+            short: number;
+            /** @description Requests it is on */
+            requests: number;
+            /** @description Made in-house from a recipe */
+            isPrepared: boolean;
         };
         SendRequestDto: {
             /** @description Defaults to the branch default store */
@@ -28439,6 +28490,25 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["StockRequestDto"][];
+                };
+            };
+        };
+    };
+    StockRequestsController_toPrepare: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ToPrepareDto"][];
                 };
             };
         };
