@@ -20,6 +20,7 @@ export const NOTICE_KINDS = [
   'approval.waiting',
   'attendance.new_phone',
   'report.daily',
+  'support.reply',
 ] as const;
 
 /** The message key for an alert's kind label. */

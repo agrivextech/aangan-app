@@ -1261,7 +1261,8 @@
       "approval_waiting": "Approval",
       "account_new_device": "New sign-in",
       "attendance_new_phone": "New phone",
-      "report_daily": "Daily summary"
+      "report_daily": "Daily summary",
+      "support_reply": "Answer from Aangan"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {
