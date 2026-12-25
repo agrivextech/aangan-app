@@ -362,7 +362,8 @@
       "allSubMenus": "पूरा मेनु",
       "scanUnknown": "{code} बारकोड भएको परिकार छैन।",
       "scanSoldOut": "{name} सकिएको छ।",
-      "left": "{count} बाँकी"
+      "left": "{count} बाँकी",
+      "perKilo": "प्रति केजी"
     },
     "item": {
       "size": "साइज",
@@ -375,7 +376,8 @@
       "less": "एक घटाउनुहोस्",
       "more": "एक थप्नुहोस्",
       "add": "{amount} मा थप्नुहोस्",
-      "soldOut": "सकियो"
+      "soldOut": "सकियो",
+      "weight": "तौल (केजी)"
     },
     "ticket": {
       "title": "अर्डर",

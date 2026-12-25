@@ -9,6 +9,7 @@ import { toast } from '@/components/ui/toast-store';
 import {
   filterItems,
   findByCode,
+  findByScaleLabel,
   itemsInSubMenu,
   sellingCategories,
   sellingSubMenus,
@@ -25,7 +26,7 @@ export interface MenuPanelProps {
   menu: PosMenu;
   /** How many of each item are already on the unsent picks, keyed by menu item id. */
   counts: Map<string, number>;
-  onPick: (item: PosItem) => void;
+  onPick: (item: PosItem, grams?: number) => void;
   /** Holding a dish opens its options, even when none are needed. */
   onOptions: (item: PosItem) => void;
   width: number;
@@ -121,17 +122,18 @@ interface MenuSearchProps {
   value: string;
   onChange: (value: string) => void;
   items: PosItem[];
-  onPick: (item: PosItem) => void;
+  onPick: (item: PosItem, grams?: number) => void;
 }
 
 function MenuSearch({ value, onChange, items, onPick }: MenuSearchProps) {
   const t = useTranslations('order.menu');
   const localName = useLocalName();
   const pickCode = (code: string) => {
-    const item = findByCode(items, code);
+    const label = findByScaleLabel(items, code);
+    const item = label?.item ?? findByCode(items, code);
     if (!item) toast.error(t('scanUnknown', { code }));
     else if (item.isSoldOut) toast.error(t('scanSoldOut', { name: localName(item) }));
-    else onPick(item);
+    else onPick(item, label?.grams);
   };
   return (
     <Stack style={{ paddingHorizontal: space(4) }}>

@@ -788,6 +788,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/accounting/export": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BooksExportController_send"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/permissions": {
         parameters: {
             query?: never;
@@ -8735,6 +8751,14 @@ export interface components {
             difference: number;
             balanced: boolean;
         };
+        BooksRangeDto: {
+            /** @description Defaults the range to this year */
+            fiscalYearId?: string;
+            /** @description Defaults to the fiscal year start */
+            from?: string;
+            /** @description Defaults to today */
+            to?: string;
+        };
         PermissionItemDto: {
             code: string;
             label: string;
@@ -9332,6 +9356,7 @@ export interface components {
             prepMinutes?: number | null;
             isServiceChargeable: boolean;
             isCombo: boolean;
+            isByWeight: boolean;
             isActive: boolean;
             sortOrder: number;
             variants: components["schemas"]["VariantDto"][];
@@ -9376,6 +9401,8 @@ export interface components {
             /** @description Minutes the kitchen needs */
             prepMinutes?: number | null;
             isServiceChargeable?: boolean;
+            /** @description Prices are for one kilogram */
+            isByWeight?: boolean;
             isActive?: boolean;
             sortOrder?: number;
             variants?: components["schemas"]["VariantInputDto"][];
@@ -9406,6 +9433,8 @@ export interface components {
             /** @description Minutes the kitchen needs */
             prepMinutes?: number | null;
             isServiceChargeable?: boolean;
+            /** @description Prices are for one kilogram */
+            isByWeight?: boolean;
             isActive?: boolean;
             sortOrder?: number;
             variants?: components["schemas"]["VariantInputDto"][];
@@ -9574,6 +9603,8 @@ export interface components {
             taxClass: "STANDARD" | "EXEMPT";
             isServiceChargeable: boolean;
             isCombo: boolean;
+            /** @description Prices are for one kilogram */
+            isByWeight: boolean;
             isSoldOut: boolean;
             /** @description Sold out because an ingredient is used up */
             isOutOfStock: boolean;
@@ -10565,6 +10596,8 @@ export interface components {
             nameNe?: string | null;
             unitPrice: number;
             quantity: number;
+            /** @description Weight of one, for a dish sold by weight */
+            grams: number | null;
             lineTotal: number;
             note?: string | null;
             course: number;
@@ -10650,6 +10683,8 @@ export interface components {
             menuItemId: string;
             variantId?: string;
             quantity: number;
+            /** @description Weight of one; needed for a dish sold by weight */
+            grams?: number;
             note?: string;
             /**
              * @description Starters 1, mains 2, ...
@@ -17213,6 +17248,29 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["CashFlowDto"];
+                };
+            };
+        };
+    };
+    BooksExportController_send: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["BooksRangeDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/zip": string;
                 };
             };
         };

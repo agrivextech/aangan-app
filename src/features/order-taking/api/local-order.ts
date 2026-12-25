@@ -41,6 +41,7 @@ const toOrderLine = (line: CartLine, taxOf: TaxOf): OrderLine => ({
   nameNe: line.nameNe ?? null,
   unitPrice: line.unitPrice,
   quantity: line.quantity,
+  grams: line.grams ?? null,
   lineTotal: lineTotal(line),
   note: line.note ?? null,
   course: courseOf(line),

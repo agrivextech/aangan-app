@@ -18,7 +18,7 @@ import { useOrderTicket, type OrderTicket } from '../api/use-order-ticket';
 import { buildLine } from '../lib/build-line';
 import type { OrderTarget } from '../types';
 import { OrderActionsMenu } from './actions/order-actions-menu';
-import { ItemSheet } from './item/item-sheet';
+import { ItemSheet, type ItemSheetProps } from './item/item-sheet';
 import { MenuPanel } from './menu/menu-panel';
 import { TicketBar } from './ticket/ticket-bar';
 import { TicketPanel } from './ticket/ticket-panel';
@@ -99,6 +99,9 @@ function OrderFrame({ ticket, target, action, children }: OrderFrameProps) {
   );
 }
 
+type Picking = Pick<ItemSheetProps, 'item' | 'weighed'>;
+const NOTHING: Picking = { item: null };
+
 interface MenuSideProps {
   menu: PosMenu;
   ticket: OrderTicket;
@@ -106,11 +109,11 @@ interface MenuSideProps {
 }
 
 function MenuSide({ menu, ticket, width }: MenuSideProps) {
-  const [picking, setPicking] = useState<PosItem | null>(null);
+  const [picking, setPicking] = useState(NOTHING);
   const counts = countsOf(ticket);
-  const pick = (item: PosItem) =>
+  const pick = (item: PosItem, weighed?: number) =>
     needsChoice(item, menu.addonGroups)
-      ? setPicking(item)
+      ? setPicking({ item, weighed })
       : ticket.add(buildLine({ item, addons: [], quantity: 1 }));
   return (
     <View style={styles.menu}>
@@ -118,15 +121,15 @@ function MenuSide({ menu, ticket, width }: MenuSideProps) {
         menu={menuAfterPicks(menu, counts)}
         counts={counts}
         onPick={pick}
-        onOptions={setPicking}
+        onOptions={(item) => setPicking({ item })}
         width={width}
       />
       <ItemSheet
-        item={picking}
+        {...picking}
         groups={menu.addonGroups}
         presets={menu.notePresets}
         onAdd={ticket.add}
-        onClose={() => setPicking(null)}
+        onClose={() => setPicking(NOTHING)}
       />
     </View>
   );

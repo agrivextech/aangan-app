@@ -51,7 +51,7 @@ export function groupsFor(item: PosItem, groups: AddonGroup[]): AddonGroup[] {
     .filter((group): group is AddonGroup => !!group?.isActive);
 }
 
-/** Items with a variant or add-ons open a picker; the rest go straight on the order. */
+/** Items with a variant, add-ons or a weight open a picker; the rest go straight on the order. */
 export function needsChoice(item: PosItem, groups: AddonGroup[]): boolean {
-  return item.variants.length > 0 || groupsFor(item, groups).length > 0;
+  return item.isByWeight || item.variants.length > 0 || groupsFor(item, groups).length > 0;
 }

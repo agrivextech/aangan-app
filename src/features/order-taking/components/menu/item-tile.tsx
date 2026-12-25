@@ -78,7 +78,14 @@ function ItemMeta({ item }: { item: PosItem }) {
   const hasOptions = item.variants.length > 0 || item.addonGroupIds.length > 0;
   return (
     <Row justify="space-between" gap={2}>
-      <Amount paisa={item.price} size="sm" tone="inkMuted" />
+      <Row gap={1}>
+        <Amount paisa={item.price} size="sm" tone="inkMuted" />
+        {item.isByWeight ? (
+          <Txt size="sm" tone="inkMuted">
+            {t('perKilo')}
+          </Txt>
+        ) : null}
+      </Row>
       {item.left !== null ? (
         <Txt size="sm" weight="medium" tone="warning">
           {t('left', { count: item.left })}

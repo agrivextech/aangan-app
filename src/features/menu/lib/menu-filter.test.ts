@@ -18,6 +18,7 @@ const item = (over: Partial<PosItem>): PosItem => ({
   taxClass: 'STANDARD',
   isServiceChargeable: true,
   isCombo: false,
+  isByWeight: false,
   isSoldOut: false,
   isOutOfStock: false,
   left: null,
