@@ -49,10 +49,10 @@ function BillFacts({ bill }: { bill: SaleBill }) {
   const stamp = useStamp();
   return (
     <Txt tone="inkMuted">
-      {t('line', {
+      {t(bill.orderNumber ? 'line' : 'folioLine', {
         when: stamp(bill.issuedAt),
         place: place(bill),
-        order: bill.orderNumber,
+        order: bill.orderNumber ?? 0,
         cashier: bill.cashierName ?? '',
         year: bill.fiscalYear,
       })}

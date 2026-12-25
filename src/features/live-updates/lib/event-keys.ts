@@ -3,6 +3,7 @@ import { approvalKeys } from '@/features/approvals';
 import { attendanceKeys } from '@/features/attendance';
 import { billKeys } from '@/features/billing';
 import { bookingKeys } from '@/features/bookings';
+import { hotelKeys } from '@/features/hotel';
 import { kitchenKeys } from '@/features/kitchen';
 import { posMenuKeys } from '@/features/menu';
 import { notificationKeys } from '@/features/notifications';
@@ -23,6 +24,7 @@ export const EVENT_KEYS: Readonly<Record<string, readonly QueryKey[]>> = {
   'table_call.updated': [callKeys.all()],
   'reservation.updated': [requestKeys.all(), bookingKeys.all(), billKeys.deposits()],
   'attendance.updated': [attendanceKeys.all()],
+  'hotel.updated': [hotelKeys.all(), billKeys.rooms()],
   'qr_payment.updated': [qrKeys.all()],
 };
 

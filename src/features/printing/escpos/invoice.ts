@@ -60,10 +60,15 @@ const totals: Lines = (r, { kind, totals: sums, totalInWords }) => {
   r.text(totalInWords);
 };
 
+/** The guest signs for what goes on their room; the hotel keeps the slip. */
+const roomSlip = (r: Receipt, room: string) =>
+  r.pair('Room', room).feed(3).rule().text('Guest signature');
+
 const footer: Lines = (r, t) => {
   const label = t.kind === 'BILL' ? 'Paid by' : 'Refunded by';
   const { date, time } = toKathmandu(t.printedAt);
   for (const { method, amount } of t.payments) r.pair(`${label} ${method}`, money(amount));
+  for (const { room } of t.payments) if (room) roomSlip(r, room);
   optional(r, 'Cashier', t.cashier);
   r.pair('Printed by', t.printedBy).pair('Printed at', `${date} ${time}`);
   if (t.footer) r.rule().text(t.footer, { align: 'center' });

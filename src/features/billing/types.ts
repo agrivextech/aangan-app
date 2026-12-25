@@ -26,3 +26,4 @@ export interface QrCollection {
   parts: TenderDraft[];
   payments: Payment[];
 }
+export type RoomGuest = components['schemas']['RoomGuestDto'];

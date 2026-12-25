@@ -1,5 +1,5 @@
 import type { components } from '@/lib/api/schema';
-import type { HeldDeposit, MethodType, PaymentMethod } from '../types';
+import type { HeldDeposit, MethodType, PaymentMethod, RoomGuest } from '../types';
 
 export interface TenderDraft {
   clientId: string;
@@ -12,6 +12,8 @@ export interface TenderDraft {
   reference?: string;
   /** The booking whose deposit pays this part. */
   reservationId?: string;
+  /** The hotel guest whose bill this part goes on. */
+  folioId?: string;
 }
 
 type Tender = components['schemas']['TenderDto'];
@@ -60,7 +62,7 @@ export const takesReference = (type: MethodType) => !['CASH', 'CUSTOMER_CREDIT']
 export const takesTip = (type: MethodType) => !['CUSTOMER_CREDIT', 'GIFT_VOUCHER'].includes(type);
 
 export function toTender(draft: TenderDraft): Tender {
-  const { clientId, method, amount, tip, tendered, reference, reservationId } = draft;
+  const { clientId, method, amount, tip, tendered, reference, reservationId, folioId } = draft;
   return {
     clientId,
     paymentMethodId: method.id,
@@ -69,6 +71,7 @@ export function toTender(draft: TenderDraft): Tender {
     tendered: method.type === 'CASH' && changeOf(draft) > 0 ? tendered : undefined,
     reference: reference?.trim() || undefined,
     reservationId,
+    folioId,
   };
 }
 
@@ -81,6 +84,17 @@ export const depositTender = (
   method: { id: held.paymentMethodId, name, type: 'DEPOSIT' },
   amount: Math.min(held.amount, remaining),
   reservationId: held.reservationId,
+});
+
+/** Goes on the guest's bill, to be paid when they leave. */
+export const roomTender = (
+  { folioId, paymentMethodId }: RoomGuest,
+  { clientId, name, amount }: { clientId: string; name: string; amount: number },
+): TenderDraft => ({
+  clientId,
+  method: { id: paymentMethodId, name, type: 'ROOM' },
+  amount,
+  folioId,
 });
 
 /** Parts collected with an automatic QR wait for the guest; the rest is taken at once. */

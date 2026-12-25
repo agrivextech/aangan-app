@@ -38,6 +38,14 @@ export function useHeldDeposits() {
   });
 }
 
+/** Hotel guests whose room a bill can go on; empty where there is no hotel. */
+export function useRoomGuests() {
+  return useQuery({
+    queryKey: billKeys.rooms(),
+    queryFn: async () => unwrap(await api.GET('/v1/hotel/room-guests')),
+  });
+}
+
 /** Issued bills on the order; one still unpaid is what the till collects on. */
 export function useOrderBills(orderId: string) {
   return useQuery({

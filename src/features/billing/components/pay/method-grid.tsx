@@ -1,5 +1,6 @@
 import {
   Banknote,
+  BedDouble,
   CalendarCheck,
   CreditCard,
   Gift,
@@ -28,6 +29,7 @@ const ICONS: Record<MethodType, LucideIcon> = {
   CUSTOMER_CREDIT: UserRound,
   GIFT_VOUCHER: Gift,
   DEPOSIT: CalendarCheck,
+  ROOM: BedDouble,
   OTHER: Wallet,
 };
 

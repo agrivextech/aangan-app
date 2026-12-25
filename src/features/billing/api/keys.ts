@@ -9,5 +9,6 @@ export const billKeys = {
   preview: (orderId: string, body: PreviewBody) => ['bill-preview', orderId, body] as const,
   previews: (orderId: string) => ['bill-preview', orderId] as const,
   deposits: () => ['held-deposits'] as const,
+  rooms: () => ['room-guests'] as const,
   methods: () => ['payment-methods'] as const,
 };

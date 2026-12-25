@@ -12,6 +12,7 @@ import { AmountEntry } from './amount-entry';
 import { DepositOffer } from './deposit-offer';
 import { DivideEqually } from './divide-equally';
 import { MethodGrid } from './method-grid';
+import { RoomCharge } from './room-charge';
 import { TenderList } from './tender-list';
 
 export interface PaymentPanelProps {
@@ -31,6 +32,7 @@ export function PaymentPanel({ entry, methods, tableIds }: PaymentPanelProps) {
       <DueHeader remaining={entry.remaining} paid={entry.paid} />
       <TenderList entry={entry} />
       <DepositOffer entry={entry} tableIds={tableIds} />
+      <RoomCharge entry={entry} />
       <MethodGrid entry={entry} methods={methods} />
       <AmountEntry entry={entry} />
       <DivideEqually entry={entry} />
@@ -73,6 +75,8 @@ export function PayButton({ entry, due, qrMethodIds, isPaying, onPay }: PayButto
   const t = useTranslations('billing.pay');
   const tenders = entry.all();
   const { direct, byQr } = splitByQr(tenders, qrMethodIds);
+  // Nobody hands anything over now, so "Take" would be wrong.
+  const isAllOnRoom = tenders.length > 0 && tenders.every((tender) => tender.folioId);
   const amount = formatMoney(collectedBy(byQr));
   const tips = collectedBy(tenders) - paidBy(tenders);
   const qrLabel = direct.length
@@ -81,7 +85,11 @@ export function PayButton({ entry, due, qrMethodIds, isPaying, onPay }: PayButto
   return (
     <Button
       size="lg"
-      label={byQr.length ? qrLabel : t('take', { amount: formatMoney(due + tips) })}
+      label={
+        byQr.length
+          ? qrLabel
+          : t(isAllOnRoom ? 'charge' : 'take', { amount: formatMoney(due + tips) })
+      }
       isDisabled={!entry.canPay || due === 0}
       isLoading={isPaying}
       onPress={() => onPay(tenders)}

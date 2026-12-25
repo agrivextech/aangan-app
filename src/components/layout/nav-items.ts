@@ -1,5 +1,8 @@
 import {
   BadgeCheck,
+  BedDouble,
+  Brush,
+  Wrench,
   Boxes,
   CalendarDays,
   ChartColumn,
@@ -30,6 +33,9 @@ export type NavLabel =
   | 'qr-payments'
   | 'reports'
   | 'bills'
+  | 'front-desk'
+  | 'housekeeping'
+  | 'repairs'
   | 'approvals'
   | 'attendance'
   | 'printer';
@@ -42,6 +48,8 @@ export interface NavItem {
   permission?: string;
   /** Only in branches that collect with an automatic QR. */
   needsQr?: boolean;
+  /** Only in branches that let rooms. */
+  needsHotel?: boolean;
 }
 
 /** Sections with a tab of their own; "More" always comes last. */
@@ -56,6 +64,27 @@ export const TAB_ITEMS: NavItem[] = [
 export const MORE_ITEMS: NavItem[] = [
   { href: '/reports', label: 'reports', icon: FileChartColumn, permission: 'report.view' },
   { href: '/approvals', label: 'approvals', icon: BadgeCheck, permission: 'spend.approve' },
+  {
+    href: '/front-desk',
+    label: 'front-desk',
+    icon: BedDouble,
+    permission: 'hotel.view',
+    needsHotel: true,
+  },
+  {
+    href: '/housekeeping',
+    label: 'housekeeping',
+    icon: Brush,
+    permission: 'hotel.housekeeping',
+    needsHotel: true,
+  },
+  {
+    href: '/repairs',
+    label: 'repairs',
+    icon: Wrench,
+    permission: 'hotel.housekeeping',
+    needsHotel: true,
+  },
   { href: '/attendance', label: 'attendance', icon: Clock },
   { href: '/takeaway', label: 'takeaway', icon: ShoppingBag, permission: 'order.take' },
   { href: '/delivery', label: 'delivery', icon: Truck, permission: 'order.take' },

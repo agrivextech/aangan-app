@@ -10,6 +10,12 @@ const PATHS: Record<string, string> = {
   'approval.waiting': '/approvals',
   'attendance.new_phone': '/attendance',
   'qr_payment.review': '/qr-payments',
+  'hotel.cleaning': '/housekeeping',
+  'hotel.room_ready': '/front-desk',
+  'hotel.repair': '/repairs',
+  'hotel.request': '/front-desk',
+  'hotel.web_booking': '/front-desk',
+  'hotel.channel_booking': '/front-desk',
   'report.daily': '/today',
 };
 
