@@ -3012,6 +3012,278 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/quotations": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["QuotationsController_list"];
+        put?: never;
+        post: operations["QuotationsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/quotations/preview": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["QuotationsController_preview"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/quotations/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["QuotationsController_get"];
+        put: operations["QuotationsController_update"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/quotations/{id}/versions/{revision}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["QuotationsController_version"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/quotations/{id}/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["QuotationsController_move"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/quotations/{id}/order": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["QuotationsController_order"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/membership-plans": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["MembershipsController_listPlans"];
+        put?: never;
+        post: operations["MembershipsController_createPlan"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/membership-plans/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["MembershipsController_updatePlan"];
+        trace?: never;
+    };
+    "/v1/memberships": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["MembershipsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/memberships/summary": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["MembershipsController_summary"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/memberships/{id}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["MembershipsController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/campaigns": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CampaignsController_list"];
+        put?: never;
+        post: operations["CampaignsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/campaigns/audience": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CampaignsController_size"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/campaigns/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CampaignsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/campaigns/{id}/stop": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CampaignsController_stop"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/campaigns/{id}/guests": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CampaignsController_guests"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/campaigns/{id}/guests/{customerId}/contacted": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CampaignsController_contacted"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/data-export": {
         parameters: {
             query?: never;
@@ -7826,12 +8098,12 @@ export interface components {
             /** @example Head waiter */
             name: string;
             description?: string;
-            permissions: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
         };
         UpdateRoleDto: {
             /** @example Head waiter */
             name?: string;
-            permissions?: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions?: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
             description?: string | null;
         };
         StaffStatsDto: {
@@ -10016,6 +10288,350 @@ export interface components {
             /** @description Kept inside the team */
             isNote?: boolean;
         };
+        QuotationRowDto: {
+            id: string;
+            number: number;
+            revision: number;
+            /** @enum {string} */
+            status: "DRAFT" | "SENT" | "ACCEPTED" | "DECLINED" | "ORDERED";
+            /** @description Past its date without an answer */
+            isExpired: boolean;
+            customerId: string | null;
+            customerName: string;
+            customerPhone: string | null;
+            customerAddress: string | null;
+            customerPan: string | null;
+            /** @enum {string} */
+            orderType: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            /** Format: date-time */
+            eventAt: string | null;
+            guests: number | null;
+            /** @example 2027-01-31 */
+            validUntil: string;
+            terms: string | null;
+            declinedReason: string | null;
+            orderId: string | null;
+            subtotal: number;
+            serviceCharge: number;
+            deliveryCharge: number;
+            taxableAmount: number;
+            exemptAmount: number;
+            vatAmount: number;
+            roundingAdjustment: number;
+            total: number;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        QuotationPageDto: {
+            data: components["schemas"]["QuotationRowDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        QuotationLineInputDto: {
+            menuItemId: string;
+            variantId?: string;
+            quantity: number;
+            /** @description The agreed price, paisa */
+            unitPrice: number;
+            note?: string;
+        };
+        PreviewQuotationDto: {
+            /** @enum {string} */
+            orderType: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            /** @description Paisa */
+            deliveryCharge?: number;
+            lines: components["schemas"]["QuotationLineInputDto"][];
+        };
+        QuotationTotalsDto: {
+            subtotal: number;
+            serviceCharge: number;
+            deliveryCharge: number;
+            vatAmount: number;
+            roundingAdjustment: number;
+            total: number;
+        };
+        CreateQuotationDto: {
+            customerId?: string;
+            customerName: string;
+            customerPhone?: string;
+            customerAddress?: string;
+            customerPan?: string;
+            /** @enum {string} */
+            orderType: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            eventAt?: string;
+            guests?: number;
+            /** @example 2027-01-31 */
+            validUntil: string;
+            terms?: string;
+            /** @description Paisa */
+            deliveryCharge?: number;
+            lines: components["schemas"]["QuotationLineInputDto"][];
+            /** @description Made by the client, so a retry adds nothing */
+            clientId: string;
+        };
+        QuotationSellerDto: {
+            name: string;
+            branch: string;
+            panNumber: string | null;
+            address: string | null;
+            phone: string | null;
+        };
+        QuotationLineDto: {
+            menuItemId: string;
+            variantId: string | null;
+            name: string;
+            note: string | null;
+            quantity: number;
+            unitPrice: number;
+            /** @description Before service charge and VAT */
+            amount: number;
+        };
+        QuotationVersionDto: {
+            revision: number;
+            /** Format: date-time */
+            sentAt: string;
+            total: number;
+        };
+        QuotationDto: {
+            id: string;
+            number: number;
+            revision: number;
+            /** @enum {string} */
+            status: "DRAFT" | "SENT" | "ACCEPTED" | "DECLINED" | "ORDERED";
+            /** @description Past its date without an answer */
+            isExpired: boolean;
+            seller: components["schemas"]["QuotationSellerDto"];
+            customerId: string | null;
+            customerName: string;
+            customerPhone: string | null;
+            customerAddress: string | null;
+            customerPan: string | null;
+            /** @enum {string} */
+            orderType: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            /** Format: date-time */
+            eventAt: string | null;
+            guests: number | null;
+            /** @example 2027-01-31 */
+            validUntil: string;
+            terms: string | null;
+            declinedReason: string | null;
+            orderId: string | null;
+            subtotal: number;
+            serviceCharge: number;
+            deliveryCharge: number;
+            taxableAmount: number;
+            exemptAmount: number;
+            vatAmount: number;
+            roundingAdjustment: number;
+            total: number;
+            /** Format: date-time */
+            createdAt: string;
+            lines: components["schemas"]["QuotationLineDto"][];
+            /** @description Newest first */
+            versions: components["schemas"]["QuotationVersionDto"][];
+        };
+        SaveQuotationDto: {
+            customerId?: string;
+            customerName: string;
+            customerPhone?: string;
+            customerAddress?: string;
+            customerPan?: string;
+            /** @enum {string} */
+            orderType: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            eventAt?: string;
+            guests?: number;
+            /** @example 2027-01-31 */
+            validUntil: string;
+            terms?: string;
+            /** @description Paisa */
+            deliveryCharge?: number;
+            lines: components["schemas"]["QuotationLineInputDto"][];
+        };
+        MoveQuotationDto: {
+            /** @enum {string} */
+            status: "SENT" | "ACCEPTED" | "DECLINED";
+            /** @description Why the customer said no */
+            reason?: string;
+        };
+        OrderQuotationDto: {
+            /** @description For guests at a table */
+            tableIds?: string[];
+        };
+        MembershipPlanDto: {
+            id: string;
+            name: string;
+            menuItemId: string;
+            dish: string;
+            /** @description Before VAT unless the menu includes it */
+            price: number;
+            months: number;
+            discountBp: number;
+            maxDiscount: number | null;
+            usesPerDay: number;
+            isCombinable: boolean;
+            isActive: boolean;
+            /** @description People on it today */
+            members: number;
+        };
+        CreateMembershipPlanDto: {
+            name: string;
+            /** @description The dish that sells it; its price is the fee */
+            menuItemId: string;
+            months: number;
+            /** @description Off the bill, in basis points */
+            discountBp: number;
+            /** @description The most it takes off one bill, paisa */
+            maxDiscount?: number | null;
+            usesPerDay: number;
+            /** @description On top of promotions and coupons */
+            isCombinable: boolean;
+            isActive?: boolean;
+        };
+        UpdateMembershipPlanDto: {
+            name?: string;
+            months?: number;
+            /** @description Off the bill, in basis points */
+            discountBp?: number;
+            /** @description The most it takes off one bill, paisa */
+            maxDiscount?: number | null;
+            usesPerDay?: number;
+            /** @description On top of promotions and coupons */
+            isCombinable?: boolean;
+            isActive?: boolean;
+        };
+        MembershipDto: {
+            id: string;
+            plan: string;
+            customerId: string;
+            customerName: string;
+            customerPhone: string | null;
+            billId: string;
+            /** @example 2027-01-01 */
+            startsOn: string;
+            /** @example 2027-12-31 */
+            endsOn: string;
+            discountBp: number;
+            /** Format: date-time */
+            cancelledAt: string | null;
+            cancelReason: string | null;
+            uses: number;
+            /** @description Taken off their bills so far, paisa */
+            saved: number;
+        };
+        MembershipPageDto: {
+            data: components["schemas"]["MembershipDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        MembershipSummaryDto: {
+            /** @description People with one today */
+            members: number;
+            endingSoon: number;
+            sold: number;
+            /** @description From selling them, before VAT, paisa */
+            income: number;
+            /** @description Given to members, paisa */
+            discount: number;
+            /** @description Bills members used it on, paisa */
+            memberSales: number;
+        };
+        CancelMembershipDto: {
+            reason: string;
+        };
+        CouponDto: {
+            id: string;
+            code: string;
+            /** @enum {string} */
+            discountType: "PERCENT" | "AMOUNT";
+            value: number;
+            minOrderAmount: number;
+            maxDiscount: number | null;
+            /** Format: date-time */
+            startsAt: string | null;
+            /** Format: date-time */
+            endsAt: string | null;
+            usageLimit: number | null;
+            perCustomerLimit: number | null;
+            usedCount: number;
+            isActive: boolean;
+        };
+        CampaignDto: {
+            id: string;
+            name: string;
+            /** @enum {string} */
+            audience: "ALL" | "LAPSED" | "NEW" | "BIG_SPENDERS" | "BIRTHDAY" | "MEMBERS_ENDING";
+            days: number | null;
+            minSpent: number | null;
+            message: string;
+            coupon: components["schemas"]["CouponDto"];
+            isRunning: boolean;
+            /** Format: date-time */
+            createdAt: string;
+            invited: number;
+            contacted: number;
+            /** @description Invited customers who used it */
+            used: number;
+            /** @description Taken off their bills, paisa */
+            discount: number;
+            /** @description The bills it was used on, paisa */
+            sales: number;
+        };
+        CampaignPageDto: {
+            data: components["schemas"]["CampaignDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        AudienceDto: {
+            /**
+             * @description LAPSED: came before, not in the last `days`. NEW: first bill within `days`. BIG_SPENDERS: spent `minSpent` within `days`. BIRTHDAY and MEMBERS_ENDING: within the next `days`.
+             * @enum {string}
+             */
+            audience: "ALL" | "LAPSED" | "NEW" | "BIG_SPENDERS" | "BIRTHDAY" | "MEMBERS_ENDING";
+            days?: number;
+            /** @description Paisa */
+            minSpent?: number;
+        };
+        AudienceSizeDto: {
+            customers: number;
+            /** @description Those with a phone number */
+            reachable: number;
+        };
+        CreateCampaignDto: {
+            /**
+             * @description LAPSED: came before, not in the last `days`. NEW: first bill within `days`. BIG_SPENDERS: spent `minSpent` within `days`. BIRTHDAY and MEMBERS_ENDING: within the next `days`.
+             * @enum {string}
+             */
+            audience: "ALL" | "LAPSED" | "NEW" | "BIG_SPENDERS" | "BIRTHDAY" | "MEMBERS_ENDING";
+            days?: number;
+            /** @description Paisa */
+            minSpent?: number;
+            /** @example DASHAIN25 */
+            code: string;
+            /** @enum {string} */
+            discountType: "PERCENT" | "AMOUNT";
+            /** @description Basis points for PERCENT, paisa for AMOUNT */
+            value: number;
+            minOrderAmount?: number;
+            maxDiscount?: number | null;
+            /** @description Made by the client, so a retry adds nothing */
+            clientId: string;
+            name: string;
+            message: string;
+            /**
+             * @description Last day of the offer
+             * @example 2027-01-31
+             */
+            endsOn: string;
+        };
+        CampaignGuestDto: {
+            customerId: string;
+            name: string;
+            phone: string | null;
+            /** Format: date-time */
+            contactedAt: string | null;
+            hasUsed: boolean;
+        };
+        CampaignGuestPageDto: {
+            data: components["schemas"]["CampaignGuestDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
         DataExportDto: {
             /** @description The password of the owner asking */
             password: string;
@@ -11019,7 +11635,7 @@ export interface components {
         };
         AppliedDiscountDto: {
             /** @enum {string} */
-            source: "MANUAL" | "PROMOTION" | "COUPON" | "LOYALTY";
+            source: "MANUAL" | "PROMOTION" | "COUPON" | "LOYALTY" | "MEMBERSHIP";
             reason?: string | null;
             amount: number;
         };
@@ -11314,23 +11930,6 @@ export interface components {
             endsAt?: string | null;
             priority?: number;
             isActive?: boolean;
-        };
-        CouponDto: {
-            id: string;
-            code: string;
-            /** @enum {string} */
-            discountType: "PERCENT" | "AMOUNT";
-            value: number;
-            minOrderAmount: number;
-            maxDiscount: number | null;
-            /** Format: date-time */
-            startsAt: string | null;
-            /** Format: date-time */
-            endsAt: string | null;
-            usageLimit: number | null;
-            perCustomerLimit: number | null;
-            usedCount: number;
-            isActive: boolean;
         };
         CreateCouponDto: {
             /** @example DASHAIN25 */
@@ -11792,6 +12391,8 @@ export interface components {
             note?: string;
             /** @description Paisa the customer may owe */
             creditLimit?: number;
+            /** @description Off: left out of campaigns */
+            wantsOffers?: boolean;
             address?: string;
         };
         ImportCustomersDto: {
@@ -11869,6 +12470,7 @@ export interface components {
             note?: string | null;
             creditLimit: number;
             creditDays: number | null;
+            wantsOffers: boolean;
             /** @description Paisa owed; negative = in credit */
             balance: number;
             loyaltyPoints: number;
@@ -11895,6 +12497,8 @@ export interface components {
             creditLimit?: number;
             /** @description Days to pay; null follows the business terms */
             creditDays?: number | null;
+            /** @description Off: left out of campaigns */
+            wantsOffers?: boolean;
             /** @description Replaces the saved addresses */
             addresses?: components["schemas"]["AddressDto"][];
             /** @description Paisa already owed, carried over */
@@ -11907,6 +12511,8 @@ export interface components {
             creditLimit?: number;
             /** @description Days to pay; null follows the business terms */
             creditDays?: number | null;
+            /** @description Off: left out of campaigns */
+            wantsOffers?: boolean;
             /** @description Replaces the saved addresses */
             addresses?: components["schemas"]["AddressDto"][];
             phone?: string | null;
@@ -19687,6 +20293,493 @@ export interface operations {
         requestBody?: never;
         responses: {
             200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    QuotationsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                status?: "DRAFT" | "SENT" | "ACCEPTED" | "DECLINED" | "ORDERED";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QuotationPageDto"];
+                };
+            };
+        };
+    };
+    QuotationsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateQuotationDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QuotationDto"];
+                };
+            };
+        };
+    };
+    QuotationsController_preview: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PreviewQuotationDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QuotationTotalsDto"];
+                };
+            };
+        };
+    };
+    QuotationsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QuotationDto"];
+                };
+            };
+        };
+    };
+    QuotationsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveQuotationDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QuotationDto"];
+                };
+            };
+        };
+    };
+    QuotationsController_version: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                revision: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QuotationDto"];
+                };
+            };
+        };
+    };
+    QuotationsController_move: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["MoveQuotationDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QuotationDto"];
+                };
+            };
+        };
+    };
+    QuotationsController_order: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OrderQuotationDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_listPlans: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipPlanDto"][];
+                };
+            };
+        };
+    };
+    MembershipsController_createPlan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateMembershipPlanDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipPlanDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_updatePlan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMembershipPlanDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipPlanDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description ENDING: active, and over within 14 days */
+                state?: "ACTIVE" | "ENDING" | "ENDED";
+                customerId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipPageDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_summary: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipSummaryDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelMembershipDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipDto"];
+                };
+            };
+        };
+    };
+    CampaignsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CampaignPageDto"];
+                };
+            };
+        };
+    };
+    CampaignsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateCampaignDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CampaignDto"];
+                };
+            };
+        };
+    };
+    CampaignsController_size: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AudienceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AudienceSizeDto"];
+                };
+            };
+        };
+    };
+    CampaignsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CampaignDto"];
+                };
+            };
+        };
+    };
+    CampaignsController_stop: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CampaignDto"];
+                };
+            };
+        };
+    };
+    CampaignsController_guests: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+            };
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CampaignGuestPageDto"];
+                };
+            };
+        };
+    };
+    CampaignsController_contacted: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                customerId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
                 headers: {
                     [name: string]: unknown;
                 };
