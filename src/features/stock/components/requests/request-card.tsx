@@ -34,7 +34,10 @@ export function RequestCard({ request }: { request: StockRequest }) {
         <Row gap={3} align="flex-start">
           <Stack isGrowing>
             <Txt size="md" weight="semibold">
-              {t('for', { store: request.store })}
+              {t(request.centralKitchen ? 'forFrom' : 'for', {
+                store: request.store,
+                kitchen: request.centralKitchen ?? '',
+              })}
             </Txt>
             <Txt size="sm" tone="inkMuted">
               {t('askedBy', { name: request.requestedBy, at })}

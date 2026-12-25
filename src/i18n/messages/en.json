@@ -222,7 +222,8 @@
     "OWNER_ONLY": "Only an owner can do this.",
     "MEMBERSHIP_NEEDS_CUSTOMER": "Choose the customer first; a membership belongs to someone.",
     "MEMBERSHIP_USED_TODAY": "This membership was just used up for today. Try again to bill without it.",
-    "COUPON_NOT_INVITED": "This coupon is only for the customers it was sent to."
+    "COUPON_NOT_INVITED": "This coupon is only for the customers it was sent to.",
+    "NOT_A_CENTRAL_KITCHEN": "This branch does not send stock to others. Pick another."
   },
   "form": {
     "required": "Fill this in.",
@@ -1638,7 +1639,7 @@
       "earlier": "Earlier requests",
       "empty": "Nothing asked for yet.",
       "oneStoreTitle": "This branch has one store",
-      "oneStoreHint": "Requests move items between stores. A manager can add a kitchen or bar store in the back office.",
+      "oneStoreHint": "Add a second store, or turn on a central kitchen for another branch, in the back office.",
       "for": "For {store}",
       "askedBy": "{name}, {at}",
       "statuses": {
@@ -1658,7 +1659,10 @@
       "arrivedOf": "Amount of {name} that arrived",
       "confirm": "Take it in",
       "received": "Items taken in",
-      "tooMuch": "Each amount must be a number, and no more than was sent."
+      "tooMuch": "Each amount must be a number, and no more than was sent.",
+      "askFrom": "Ask from",
+      "ownStore": "Our own store",
+      "forFrom": "For {store}, from {kitchen}"
     },
     "waste": {
       "about": "Write it down as it goes in the bin.",
