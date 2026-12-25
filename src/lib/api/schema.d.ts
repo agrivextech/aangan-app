@@ -180,6 +180,38 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/auth/email/send": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["EmailLinkController_send"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/auth/email/confirm": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["EmailLinkController_confirm"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/auth/code": {
         parameters: {
             query?: never;
@@ -6829,6 +6861,8 @@ export interface components {
             id: string;
             name: string;
             email?: string | null;
+            /** @description They opened the link mailed to this address */
+            isEmailVerified: boolean;
             phone?: string | null;
             role: string;
             permissions: string[];
@@ -6849,6 +6883,9 @@ export interface components {
             newPassword: string;
             /** @description The refresh token of this session, kept alive */
             refreshToken: string;
+        };
+        ConfirmEmailDto: {
+            token: string;
         };
         SignInCodeStatusDto: {
             isOn: boolean;
@@ -12707,7 +12744,7 @@ export interface components {
             sendsAtMinute: number;
             /** @description By mail too, not only as an alert */
             isMailed: boolean;
-            /** @description Has an address mail can go to */
+            /** @description Has confirmed an address mail can go to */
             canMail: boolean;
         };
         SaveDailySummaryDto: {
@@ -13462,6 +13499,44 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["AuthTokensDto"];
                 };
+            };
+        };
+    };
+    EmailLinkController_send: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    EmailLinkController_confirm: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ConfirmEmailDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };
