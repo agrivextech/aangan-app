@@ -15,6 +15,7 @@ export const attendanceKeys = {
   team: () => ['attendance', 'team'] as const,
   rules: () => ['attendance', 'rules'] as const,
   phones: () => ['attendance', 'phones'] as const,
+  targets: () => ['attendance', 'targets'] as const,
 };
 
 const RECENT_DAYS = 14;

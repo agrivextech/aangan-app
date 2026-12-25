@@ -2356,6 +2356,12 @@
       "radius": "कति नजिक हुनुपर्छ",
       "within": "क्याफेबाट {meters} मिटर भित्र",
       "saved": "सुरक्षित भयो"
+    },
+    "targets": {
+      "title": "यो महिनाको मेरो लक्ष्य",
+      "reached": "{reached} पुग्यो",
+      "reachedOf": "{target} मध्ये {reached} पुग्यो",
+      "notYet": "अझै छैन"
     }
   },
   "dailySummary": {
