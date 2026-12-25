@@ -14,6 +14,8 @@ export default function TabsLayout() {
         <Tabs.Screen name="tables" />
         <Tabs.Screen name="orders" />
         <Tabs.Screen name="kitchen" />
+        <Tabs.Screen name="front-desk" />
+        <Tabs.Screen name="housekeeping" />
         <Tabs.Screen name="more" />
       </Tabs>
     </BesideRail>

@@ -1,5 +1,6 @@
 import { useQuery } from '@tanstack/react-query';
 import { useCan } from '@/features/auth';
+import { useStayRequests } from '@/features/hotel';
 import { presetRange } from '@/features/reports';
 import { api } from '@/lib/api/client';
 import { unwrap } from '@/lib/api/unwrap';
@@ -34,3 +35,7 @@ export function useFeedbackAttention() {
     enabled: useCan()('report.view'),
   });
 }
+
+/** What guests staying here asked for on their own page and still wait on. */
+export const useStayAttention = (): number =>
+  useStayRequests(useCan()('hotel.view')).data?.length ?? 0;

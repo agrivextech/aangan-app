@@ -13,11 +13,12 @@ export const useBoard = () =>
   });
 
 /** Still waiting for an answer; the API sends the latest answered ones along. */
-export const useStayRequests = () =>
+export const useStayRequests = (isEnabled = true) =>
   useQuery({
     queryKey: hotelKeys.of('requests'),
     queryFn: async () => unwrap(await api.GET('/v1/hotel/stay-requests')),
     select: (requests) => requests.filter(({ status }) => status === 'OPEN'),
+    enabled: isEnabled,
   });
 
 export interface RequestEnd {

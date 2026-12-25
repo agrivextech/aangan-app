@@ -279,7 +279,8 @@
     "REQUESTS_WAITING": "अघिल्ला अनुरोधको जवाफ आएपछि मात्र पठाउनुहोस्।",
     "PHOTOS_FULL": "अब थप फोटो राख्न मिल्दैन।",
     "HOTEL_KEY_MISSING": "सर्भरमा इन्क्रिप्सन कुञ्जी छैन। आँगन सहायतालाई भन्नुहोस्।",
-    "SERVICE_NOT_FOUND": "त्यो सेवा अब यहाँ छैन।"
+    "SERVICE_NOT_FOUND": "त्यो सेवा अब यहाँ छैन।",
+    "MODULE_OFF": "यो शाखाले आँगनको यो भाग चलाउँदैन।"
   },
   "form": {
     "required": "यो भर्नुहोस्।",
@@ -2357,7 +2358,8 @@
       "out": "{count, plural, other {# सामान सकियो}}",
       "low": "{count, plural, other {# सामान पुनः अर्डर तहभन्दा कम}}",
       "unpaid": "{count, plural, other {# आपूर्तिकर्ता बिल नतिरिएको}}",
-      "unhappy": "{count, plural, other {# असन्तुष्ट पाहुनालाई सम्पर्क गर्न बाँकी}}"
+      "unhappy": "{count, plural, other {# असन्तुष्ट पाहुनालाई सम्पर्क गर्न बाँकी}}",
+      "requests": "{count, plural, other {# अनुरोध बसिरहेका पाहुनाबाट}}"
     },
     "hourly": {
       "title": "आज घण्टाअनुसार",
@@ -2372,6 +2374,17 @@
       "about": "पछिल्लो ७ दिन, बिक्रीअनुसार।",
       "none": "यो हप्ता अहिलेसम्म केही बिकेन।",
       "sold": "{count} बिक्री"
+    },
+    "hotel": {
+      "taken": "भरिएका कोठा",
+      "ofRooms": "{rooms} मध्ये {count}",
+      "percentFull": "{percent}% भरिएको",
+      "arriving": "आज आउने",
+      "arrivingDetail": "चेकइन हुन बाँकी",
+      "leaving": "आज जाने",
+      "leavingDetail": "चेकआउट हुन बाँकी",
+      "notReady": "तयार नभएका",
+      "notReadyDetail": "सफा वा मर्मत गर्नुपर्ने कोठा"
     }
   },
   "approvals": {

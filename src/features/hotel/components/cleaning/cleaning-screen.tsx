@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { StyleSheet } from 'react-native';
 import { useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
-import { Screen } from '@/components/layout/screen';
+import { Screen, type ScreenFrame } from '@/components/layout/screen';
 import { CardList } from '@/components/ui/card-list';
 import { EmptyState } from '@/components/ui/empty-state';
 import { Segmented } from '@/components/ui/segmented';
@@ -15,11 +15,11 @@ import type { CleaningRoom } from '../../types';
 import { RoomCard } from './room-card';
 
 /** The rooms to clean today, for whoever is on the floor with a phone. */
-export function CleaningScreen() {
+export function CleaningScreen({ frame }: { frame: ScreenFrame }) {
   const t = useTranslations('shell.nav');
   const query = useCleaning();
   return (
-    <Screen title={t('housekeeping')} backTo="/more">
+    <Screen title={t('housekeeping')} {...frame}>
       <QueryView query={query}>
         {(rooms) => <CleaningList rooms={rooms} refetch={query.refetch} />}
       </QueryView>

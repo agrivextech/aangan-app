@@ -24,6 +24,9 @@ export interface ScreenProps {
   children: ReactNode;
 }
 
+/** What stands around a screen that is a tab in one place and a page in another. */
+export type ScreenFrame = Pick<ScreenProps, 'backTo' | 'actions'>;
+
 /** Every screen: a title bar, the content, and actions kept above the keyboard. */
 export function Screen({ footer, children, ...bar }: ScreenProps) {
   const colors = useColors();

@@ -279,7 +279,8 @@
     "REQUESTS_WAITING": "Wait until the desk has answered the others.",
     "PHOTOS_FULL": "No more photos can be added.",
     "HOTEL_KEY_MISSING": "The server is missing its encryption key. Ask Aangan support.",
-    "SERVICE_NOT_FOUND": "That service is not here any more."
+    "SERVICE_NOT_FOUND": "That service is not here any more.",
+    "MODULE_OFF": "This branch doesn't use this part of Aangan."
   },
   "form": {
     "required": "Fill this in.",
@@ -2357,7 +2358,8 @@
       "out": "{count, plural, one {# item out of stock} other {# items out of stock}}",
       "low": "{count, plural, one {# item below its reorder level} other {# items below their reorder level}}",
       "unpaid": "{count, plural, one {# supplier bill not paid} other {# supplier bills not paid}}",
-      "unhappy": "{count, plural, one {# unhappy guest to follow up} other {# unhappy guests to follow up}}"
+      "unhappy": "{count, plural, one {# unhappy guest to follow up} other {# unhappy guests to follow up}}",
+      "requests": "{count, plural, one {# request from a staying guest} other {# requests from staying guests}}"
     },
     "hourly": {
       "title": "Today by hour",
@@ -2372,6 +2374,17 @@
       "about": "The last 7 days, by sales.",
       "none": "Nothing sold this week yet.",
       "sold": "{count} sold"
+    },
+    "hotel": {
+      "taken": "Rooms taken",
+      "ofRooms": "{count} of {rooms}",
+      "percentFull": "{percent}% full",
+      "arriving": "Arriving today",
+      "arrivingDetail": "Still to check in",
+      "leaving": "Leaving today",
+      "leavingDetail": "Still to check out",
+      "notReady": "Not ready",
+      "notReadyDetail": "Rooms to clean or repair"
     }
   },
   "approvals": {
