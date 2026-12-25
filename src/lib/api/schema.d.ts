@@ -372,6 +372,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/health/services": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HealthController_services"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/audit-logs": {
         parameters: {
             query?: never;
@@ -4180,6 +4196,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/online/sites/address": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SitesController_checkAddress"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/online/sites/{slug}": {
         parameters: {
             query?: never;
@@ -5086,6 +5118,22 @@ export interface paths {
         get: operations["BarController_list"];
         put?: never;
         post: operations["BarController_add"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/branches": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BranchReportsController_compare"];
+        put?: never;
+        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -6078,6 +6126,38 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["YearEndController_reopen"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/daily-summary": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DailySummaryController_get"];
+        put: operations["DailySummaryController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/daily-summary/send": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["DailySummaryController_send"];
         delete?: never;
         options?: never;
         head?: never;
@@ -11502,6 +11582,57 @@ export interface components {
             stockItemId: string;
             menuItemId: string;
         };
+        BranchPaymentDto: {
+            /** @enum {string} */
+            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
+            /** @description Paisa taken with tips, less refunds */
+            net: number;
+        };
+        BranchRowDto: {
+            bills: number;
+            guests: number;
+            /** @description Paisa before discounts, charges and VAT */
+            gross: number;
+            discount: number;
+            serviceCharge: number;
+            vat: number;
+            /** @description Paisa billed, as in the sales report */
+            net: number;
+            averageBill: number;
+            /** @description Paisa on credit notes */
+            returns: number;
+            returnCount: number;
+            cancelledBills: number;
+            payments: components["schemas"]["BranchPaymentDto"][];
+            branchId: string;
+            name: string;
+            /** @description Share of all sales, in basis points */
+            shareBp: number;
+        };
+        BranchFiguresDto: {
+            bills: number;
+            guests: number;
+            /** @description Paisa before discounts, charges and VAT */
+            gross: number;
+            discount: number;
+            serviceCharge: number;
+            vat: number;
+            /** @description Paisa billed, as in the sales report */
+            net: number;
+            averageBill: number;
+            /** @description Paisa on credit notes */
+            returns: number;
+            returnCount: number;
+            cancelledBills: number;
+            payments: components["schemas"]["BranchPaymentDto"][];
+        };
+        BranchComparisonDto: {
+            from: string;
+            to: string;
+            /** @description The branches the asker reaches, best sales first */
+            branches: components["schemas"]["BranchRowDto"][];
+            total: components["schemas"]["BranchFiguresDto"];
+        };
         SalesDayDto: {
             /** @example 2026-12-18 */
             date: string;
@@ -12570,6 +12701,22 @@ export interface components {
             fiscalYearId: string;
             reason: string;
         };
+        DailySummaryDto: {
+            isOn: boolean;
+            /** @description Minutes after midnight. Before noon it covers the day before, later the day itself */
+            sendsAtMinute: number;
+            /** @description By mail too, not only as an alert */
+            isMailed: boolean;
+            /** @description Has an address mail can go to */
+            canMail: boolean;
+        };
+        SaveDailySummaryDto: {
+            isOn: boolean;
+            /** @description Minutes after midnight. Before noon it covers the day before, later the day itself */
+            sendsAtMinute: number;
+            /** @description By mail too, not only as an alert */
+            isMailed: boolean;
+        };
         DeliveryPartnerDto: {
             id: string;
             name: string;
@@ -12829,6 +12976,19 @@ export interface components {
             /** @description Overdue, so someone should look */
             isLate: boolean;
         };
+        IncidentDto: {
+            id: string;
+            /** @enum {string} */
+            kind: "backups" | "disk" | "memory" | "mail" | "ird" | "crashes";
+            detail: string;
+            /** Format: date-time */
+            startedAt: string;
+            /**
+             * Format: date-time
+             * @description Null while it lasts
+             */
+            endedAt: string | null;
+        };
         PlatformStatsDto: {
             businesses: number;
             /** @description Signed up in the last 30 days */
@@ -12845,6 +13005,8 @@ export interface components {
             backups: components["schemas"]["BackupStatusDto"];
             /** @description Kinds of crash not marked as fixed */
             openProblems: number;
+            /** @description Trouble with the server: what lasts first, then the latest */
+            incidents: components["schemas"]["IncidentDto"][];
         };
         PlatformBusinessRowDto: {
             id: string;
@@ -13546,6 +13708,23 @@ export interface operations {
         };
     };
     HealthController_check: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    HealthController_services: {
         parameters: {
             query?: never;
             header?: never;
@@ -20584,6 +20763,25 @@ export interface operations {
             };
         };
     };
+    SitesController_checkAddress: {
+        parameters: {
+            query: {
+                domain: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
     SitesController_view: {
         parameters: {
             query?: {
@@ -22298,6 +22496,31 @@ export interface operations {
             };
         };
     };
+    BranchReportsController_compare: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchComparisonDto"];
+                };
+            };
+        };
+    };
     ReportsController_summary: {
         parameters: {
             query?: {
@@ -23958,6 +24181,65 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["YearEndDto"];
                 };
+            };
+        };
+    };
+    DailySummaryController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DailySummaryDto"];
+                };
+            };
+        };
+    };
+    DailySummaryController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveDailySummaryDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DailySummaryDto"];
+                };
+            };
+        };
+    };
+    DailySummaryController_send: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };
