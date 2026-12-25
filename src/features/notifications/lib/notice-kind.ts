@@ -20,6 +20,7 @@ export const NOTICE_KINDS = [
   'account.new_device',
   'approval.waiting',
   'attendance.new_phone',
+  'staff.document_ending',
   'report.daily',
   'support.reply',
   'account.closing',

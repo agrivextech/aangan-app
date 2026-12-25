@@ -1270,7 +1270,8 @@
       "report_daily": "दैनिक सारांश",
       "support_reply": "आँगनको जवाफ",
       "account_closing": "खाता बन्द",
-      "cheque_due": "चेकको मिति पुग्यो"
+      "cheque_due": "चेकको मिति पुग्यो",
+      "staff_document_ending": "कागजातको म्याद सकिँदै"
     },
     "hint": "पढिएको बनाउन सूचनामा थिच्नुहोस्। मिलाउन Aangan एडमिन खोल्नुहोस्।",
     "urgent": {
