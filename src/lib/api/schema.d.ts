@@ -2484,6 +2484,54 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/waiting-list": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["WaitingListController_list"];
+        put?: never;
+        post: operations["WaitingListController_add"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/waiting-list/{id}/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["WaitingListController_move"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/guest/waiting/{token}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GuestWaitingController_view"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/orders/pickup": {
         parameters: {
             query?: never;
@@ -2718,6 +2766,38 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["OrderItemsController_complimentary"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/order-board": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["OrderBoardController_link"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/guest/board/{token}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["OrderBoardController_view"];
+        put?: never;
+        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -9126,6 +9206,52 @@ export interface components {
         ApproveDto: {
             note?: string;
         };
+        WaitingPartyDto: {
+            id: string;
+            number: number;
+            guestName: string;
+            guestPhone?: string | null;
+            guests: number;
+            note?: string | null;
+            /** @enum {string} */
+            status: "WAITING" | "CALLED" | "SEATED" | "LEFT";
+            /** @description Opens the page that tells them their turn */
+            trackToken: string;
+            /** Format: date-time */
+            joinedAt: string;
+            /** Format: date-time */
+            calledAt?: string | null;
+            /** @description A guess from today’s seatings; none while too few were seated */
+            waitMinutes?: number | null;
+        };
+        AddWaitingDto: {
+            /** @description Made by the till, so a retry adds nobody twice */
+            clientId: string;
+            /** @example Sita Sharma */
+            guestName: string;
+            /** @example 9841000000 */
+            guestPhone?: string;
+            guests: number;
+            note?: string;
+        };
+        MoveWaitingDto: {
+            /** @enum {string} */
+            status: "WAITING" | "CALLED" | "SEATED" | "LEFT";
+            /** @description Where they sit, once seated */
+            tableId?: string;
+        };
+        WaitingViewDto: {
+            business: string;
+            branch: string;
+            phone?: string | null;
+            number: number;
+            guests: number;
+            /** @enum {string} */
+            status: "WAITING" | "CALLED" | "SEATED" | "LEFT";
+            /** @description Parties before them */
+            ahead: number;
+            waitMinutes?: number | null;
+        };
         OrderLineAddonDto: {
             addonId: string;
             name: string;
@@ -9312,6 +9438,20 @@ export interface components {
         ComplimentaryDto: {
             /** @example Birthday treat */
             reason: string;
+        };
+        OrderBoardLinkDto: {
+            /** @description Opens the screen; anyone holding it can look */
+            token: string;
+        };
+        OrderBoardDto: {
+            business: string;
+            branch: string;
+            /** @description Order numbers to collect */
+            ready: number[];
+            /** @description Order numbers being made */
+            preparing: number[];
+            /** @description Waiting-list numbers whose table is ready */
+            tables: number[];
         };
         KotLineDto: {
             id: string;
@@ -18022,6 +18162,94 @@ export interface operations {
             };
         };
     };
+    WaitingListController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["WaitingPartyDto"][];
+                };
+            };
+        };
+    };
+    WaitingListController_add: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddWaitingDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["WaitingPartyDto"];
+                };
+            };
+        };
+    };
+    WaitingListController_move: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["MoveWaitingDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["WaitingPartyDto"];
+                };
+            };
+        };
+    };
+    GuestWaitingController_view: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["WaitingViewDto"];
+                };
+            };
+        };
+    };
     PickupController_waiting: {
         parameters: {
             query?: {
@@ -18426,6 +18654,46 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrderBoardController_link: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderBoardLinkDto"];
+                };
+            };
+        };
+    };
+    OrderBoardController_view: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderBoardDto"];
                 };
             };
         };
