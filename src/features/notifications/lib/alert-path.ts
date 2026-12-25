@@ -10,6 +10,7 @@ const PATHS: Record<string, string> = {
   'approval.waiting': '/approvals',
   'attendance.new_phone': '/attendance',
   'qr_payment.review': '/qr-payments',
+  'report.daily': '/today',
 };
 
 /** Where tapping an alert outside the app should land. */

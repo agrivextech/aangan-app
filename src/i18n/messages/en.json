@@ -1260,7 +1260,8 @@
       "qr_payment_review": "QR payment",
       "approval_waiting": "Approval",
       "account_new_device": "New sign-in",
-      "attendance_new_phone": "New phone"
+      "attendance_new_phone": "New phone",
+      "report_daily": "Daily summary"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {
@@ -2344,5 +2345,19 @@
       "within": "Within {meters} m of the café",
       "saved": "Saved"
     }
+  },
+  "dailySummary": {
+    "title": "Daily summary",
+    "isOn": "Send me the day’s figures",
+    "time": "Send at",
+    "dayBefore": "Before noon it covers the day before.",
+    "sameDay": "It covers that day, up to the time it is sent.",
+    "isMailed": "Send it by email too",
+    "sendNow": "Send one now",
+    "hint": "Sales, payments, discounts, cancelled bills and drawers that did not match, for every branch you reach.",
+    "on": "Every day at {time}",
+    "off": "Off",
+    "saved": "Saved",
+    "sent": "Sent. Look in your alerts."
   }
 }

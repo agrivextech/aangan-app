@@ -6,6 +6,7 @@ import { ListRow } from '@/components/ui/list-row';
 import { Panel } from '@/components/ui/panel';
 import { ScrollBody } from '@/components/ui/scroll-body';
 import { AccountPanels, useMe } from '@/features/auth';
+import { DailySummaryPanel } from '@/features/daily-summary';
 import { AlertChoices } from '@/features/notifications';
 import { useColors } from '@/theme/use-colors';
 import { MORE_ITEMS } from './nav-items';
@@ -36,6 +37,7 @@ export function MoreScreen() {
           </Panel>
         ) : null}
         <AlertsPanel />
+        <DailySummaryPanel />
         <AccountPanels />
       </ScrollBody>
     </Screen>
