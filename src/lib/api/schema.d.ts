@@ -5876,6 +5876,54 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/kiosk/pair": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["KioskController_pair"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/kiosk": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["KioskController_view"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/kiosk/orders": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["KioskController_place"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/online-settings": {
         parameters: {
             query?: never;
@@ -8916,7 +8964,7 @@ export interface components {
             branchId: string;
             name: string;
             /** @enum {string} */
-            type: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE";
+            type: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE" | "KIOSK";
             /** @example C2 */
             code: string;
             /** @enum {string} */
@@ -8936,7 +8984,7 @@ export interface components {
              * @default POS
              * @enum {string}
              */
-            type: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE";
+            type: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE" | "KIOSK";
             /** @description Defaults to the current branch */
             branchId?: string;
             /** @example 0.1.0 */
@@ -9543,7 +9591,7 @@ export interface components {
             /** @enum {string|null} */
             orderType?: "DINE_IN" | "TAKEAWAY" | "DELIVERY" | null;
             /** @enum {string|null} */
-            channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | null;
+            channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK" | null;
             isActive: boolean;
             items: components["schemas"]["PriceListItemDto"][];
         };
@@ -9553,7 +9601,7 @@ export interface components {
             /** @enum {string} */
             orderType?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
             /** @enum {string} */
-            channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER";
+            channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
         };
         UpdatePriceListDto: {
             /** @example Foodmandu */
@@ -9561,7 +9609,7 @@ export interface components {
             /** @enum {string|null} */
             orderType?: "DINE_IN" | "TAKEAWAY" | "DELIVERY" | null;
             /** @enum {string|null} */
-            channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | null;
+            channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK" | null;
             isActive?: boolean;
         };
         PriceListItemsDto: {
@@ -10625,7 +10673,7 @@ export interface components {
             /** @enum {string} */
             type: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
             /** @enum {string} */
-            source: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER";
+            source: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
             /** @enum {string} */
             status: "PENDING_APPROVAL" | "OPEN" | "BILLED" | "CLOSED" | "CANCELLED";
             tableIds: string[];
@@ -10701,7 +10749,7 @@ export interface components {
             /** @enum {string} */
             type?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
             /** @enum {string} */
-            source?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER";
+            source?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
             /** @description Several = merged tables */
             tableIds?: string[];
             customerId?: string;
@@ -13760,6 +13808,42 @@ export interface components {
             kind: "WAITER" | "BILL";
             /** Format: date-time */
             createdAt: string;
+        };
+        PairKioskDto: {
+            /** @example K7QM-3XRD */
+            code: string;
+        };
+        KioskPairedDto: {
+            name: string;
+            /** @description Shown once. Send it as the x-kiosk-key header. */
+            key: string;
+        };
+        KioskPlaceDto: {
+            business: string;
+            branch: string;
+            logoUrl: string | null;
+        };
+        KioskDto: {
+            place: components["schemas"]["KioskPlaceDto"];
+            /** @description False once the business day is closed */
+            isTakingOrders: boolean;
+            /** @description VAT added on top of the prices, in basis points; 0 if none */
+            addedVatBp: number;
+            menu: components["schemas"]["PosMenuDto"];
+            images: components["schemas"]["GuestImageDto"][];
+        };
+        PlaceKioskOrderDto: {
+            /** @description Made on the phone; resending is safe */
+            clientId: string;
+            items: components["schemas"]["GuestLineDto"][];
+            /** @description Eating at the café, or taking it away */
+            isEatingHere: boolean;
+            /** @description To call out */
+            name?: string;
+        };
+        KioskOrderDto: {
+            /** @description What the guest says at the counter */
+            number: number;
         };
         OnlineSettingsDto: {
             /** @description False until saved for the first time */
@@ -17717,7 +17801,7 @@ export interface operations {
             query?: {
                 branchId?: string;
                 status?: "PENDING" | "ACTIVE" | "REVOKED";
-                type?: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE";
+                type?: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE" | "KIOSK";
             };
             header?: never;
             path?: never;
@@ -19010,7 +19094,7 @@ export interface operations {
         parameters: {
             query?: {
                 orderType?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
-                channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER";
+                channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
             };
             header?: never;
             path?: never;
@@ -26760,6 +26844,75 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    KioskController_pair: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PairKioskDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["KioskPairedDto"];
+                };
+            };
+        };
+    };
+    KioskController_view: {
+        parameters: {
+            query?: never;
+            header: {
+                "x-kiosk-key": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["KioskDto"];
+                };
+            };
+        };
+    };
+    KioskController_place: {
+        parameters: {
+            query?: never;
+            header: {
+                "x-kiosk-key": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlaceKioskOrderDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["KioskOrderDto"];
+                };
             };
         };
     };

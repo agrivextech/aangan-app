@@ -64,8 +64,8 @@ function OrderRow({ request, onOpenOrder }: { request: OrderRequest; onOpenOrder
   };
   return (
     <RowLayout
-      who={order.contactName ?? (table || t('noTable'))}
-      what={t(`kind.${kind}`, { count, type: order.type })}
+      who={order.contactName ?? (table || t('orderNumber', { number: order.number }))}
+      what={t(`kind.${kind}`, { count, type: order.type, number: order.number })}
       since={since}
     >
       <Button

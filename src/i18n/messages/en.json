@@ -1041,7 +1041,8 @@
       "added": "Added {count, plural, one {# item} other {# items}} to send",
       "WAITER": "Called a waiter",
       "BILL": "Asked for the bill",
-      "online": "{type, select, DELIVERY {Web delivery order} other {Web takeaway order}}, {count, plural, one {# item} other {# items}}"
+      "online": "{type, select, DELIVERY {Web delivery order} other {Web takeaway order}}, {count, plural, one {# item} other {# items}}",
+      "kiosk": "Kiosk order {number}, {count, plural, one {# item} other {# items}}. Coming to pay."
     },
     "flag": {
       "approve": "QR order",
@@ -1056,7 +1057,8 @@
       "accepted": "Order {number} sent to the kitchen",
       "hintOnline": "Ordered on your web page. Call them if you're unsure, then send it to the kitchen.",
       "wantedAt": "Wanted at {time}",
-      "asap": "As soon as possible"
+      "asap": "As soon as possible",
+      "hintKiosk": "Ordered on the kiosk. When the guest is at the counter, accept it to start cooking and take the payment."
     },
     "reject": {
       "title": "Reject order {number}",
@@ -1069,9 +1071,11 @@
         "duplicate": "Already ordered with a waiter",
         "tooBusy": "The kitchen is too busy right now",
         "tooFar": "We don't deliver that far",
-        "noAnswer": "We couldn't reach you by phone"
+        "noAnswer": "We couldn't reach you by phone",
+        "notPaid": "Nobody came to pay"
       },
-      "doneOnline": "Order rejected. The customer can see why."
+      "doneOnline": "Order rejected. The customer can see why.",
+      "doneKiosk": "Order rejected"
     },
     "reviewOnline": "Check and accept",
     "booking": {
@@ -1087,7 +1091,8 @@
         "bigGroup": "We can't seat a group that size",
         "noAnswer": "We couldn't reach you by phone"
       }
-    }
+    },
+    "orderNumber": "Order {number}"
   },
   "drawer": {
     "title": "Cash drawer",

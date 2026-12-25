@@ -13,6 +13,7 @@ export {
 export { usePickupOrders, useHandOver } from './api/use-pickup';
 export {
   canHandOver,
+  isKioskOrder,
   isOnlineOrder,
   itemCount,
   needsAnswer,

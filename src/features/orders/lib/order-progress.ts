@@ -38,5 +38,8 @@ export const itemCount = (order: Order) =>
 /** Placed on the café's own web page, by someone who is not here. */
 export const isOnlineOrder = (order: Order) => order.source === 'WEBSITE';
 
+/** From the self-order screen: the guest is on the way to the counter to pay. */
+export const isKioskOrder = (order: Order) => order.source === 'KIOSK';
+
 /** Nobody has accepted it yet, so there is nothing to cook, pay or hand over. */
 export const needsAnswer = (order: Order) => order.status === 'PENDING_APPROVAL';
