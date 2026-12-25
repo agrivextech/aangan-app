@@ -2306,7 +2306,8 @@
       "LEAVE": "On leave",
       "OFF": "Day off",
       "UNPLANNED": "No shift",
-      "outMissing": "No clock out"
+      "outMissing": "No clock out",
+      "HOLIDAY": "Public holiday"
     },
     "phones": {
       "title": "New phones to approve",

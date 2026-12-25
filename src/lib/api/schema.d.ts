@@ -3044,6 +3044,38 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/attendance/holidays": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["HolidaysController_year"];
+        put?: never;
+        post: operations["HolidaysController_save"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/attendance/holidays/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["HolidaysController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/attendance/machines": {
         parameters: {
             query?: never;
@@ -9386,10 +9418,12 @@ export interface components {
              * @description WORKING is in now; WAITING is due but not in yet; UNPLANNED has no shift
              * @enum {string}
              */
-            status: "WORKING" | "PRESENT" | "WAITING" | "ABSENT" | "LEAVE" | "OFF" | "UNPLANNED";
+            status: "WORKING" | "PRESENT" | "WAITING" | "ABSENT" | "LEAVE" | "OFF" | "HOLIDAY" | "UNPLANNED";
             /** @enum {string|null} */
             leave: "PAID" | "SICK" | "UNPAID" | null;
             shift: components["schemas"]["DayShiftDto"] | null;
+            /** @description The holiday the café gives that day, worked or not */
+            holiday: string | null;
             /** Format: date-time */
             firstIn: string | null;
             /** Format: date-time */
@@ -9405,6 +9439,7 @@ export interface components {
             presentDays: number;
             absentDays: number;
             offDays: number;
+            holidays: number;
             paidLeaveDays: number;
             sickLeaveDays: number;
             unpaidLeaveDays: number;
@@ -9567,6 +9602,38 @@ export interface components {
              * @example 7
              */
             number: number | null;
+        };
+        HolidayDto: {
+            /** @example 2026-10-20 */
+            date: string;
+            /** @example Vijaya Dashami */
+            name: string;
+            id: string;
+        };
+        SuggestedHolidayDto: {
+            /** @example 2026-10-20 */
+            date: string;
+            /** @example Vijaya Dashami */
+            name: string;
+            /** @enum {string} */
+            code: "CONSTITUTION" | "PRITHVI" | "MAGHE_SANKRANTI" | "MARTYRS" | "DEMOCRACY" | "NEW_YEAR" | "REPUBLIC" | "CHRISTMAS" | "LABOUR";
+        };
+        HolidayYearDto: {
+            /** @example 2083 */
+            year: number;
+            holidays: components["schemas"]["HolidayDto"][];
+            /** @description Fixed-date public holidays not in the calendar yet */
+            suggestions: components["schemas"]["SuggestedHolidayDto"][];
+        };
+        HolidayDayDto: {
+            /** @example 2026-10-20 */
+            date: string;
+            /** @example Vijaya Dashami */
+            name: string;
+        };
+        SaveHolidaysDto: {
+            /** @description A date already in the calendar gets the new name */
+            days: components["schemas"]["HolidayDayDto"][];
         };
         MachineDto: {
             id: string;
@@ -9732,6 +9799,8 @@ export interface components {
             absentDays: number;
             paidLeaveDays: number;
             unpaidLeaveDays: number;
+            /** @description Public holidays they had off, with pay */
+            holidays: number;
             workedMinutes: number;
             /** @description Only extra time that is paid */
             overtimeMinutes: number;
@@ -18859,6 +18928,68 @@ export interface operations {
                 "application/json": components["schemas"]["SetNumberDto"];
             };
         };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    HolidaysController_year: {
+        parameters: {
+            query?: {
+                /** @description Fiscal year by its first year; default this one */
+                year?: number;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HolidayYearDto"];
+                };
+            };
+        };
+    };
+    HolidaysController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveHolidaysDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    HolidaysController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
         responses: {
             204: {
                 headers: {
