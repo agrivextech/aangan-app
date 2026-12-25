@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { noticeKindKey } from './notice-kind';
+import en from '@/i18n/messages/en.json';
+import ne from '@/i18n/messages/ne.json';
+import { NOTICE_KINDS, noticeKindKey } from './notice-kind';
 
 describe('noticeKindKey', () => {
   it('names the kinds the API raises', () => {
@@ -9,5 +11,13 @@ describe('noticeKindKey', () => {
 
   it('falls back for kinds it does not know', () => {
     expect(noticeKindKey('order.new')).toBe('other');
+  });
+
+  it.each([
+    ['English', en],
+    ['Nepali', ne],
+  ])('has a name for every kind in %s', (_language, messages) => {
+    const names: Record<string, string> = messages.notifications.kinds;
+    expect(NOTICE_KINDS.filter((kind) => !names[noticeKindKey(kind)])).toEqual([]);
   });
 });

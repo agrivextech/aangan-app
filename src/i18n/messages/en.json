@@ -1259,6 +1259,7 @@
       "expense_due": "Payment due",
       "qr_payment_review": "QR payment",
       "approval_waiting": "Approval",
+      "account_new_device": "New sign-in",
       "attendance_new_phone": "New phone"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",

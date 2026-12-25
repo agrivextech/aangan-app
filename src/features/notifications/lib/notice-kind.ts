@@ -1,5 +1,5 @@
 /** The alert kinds the API raises; anything else shows as a plain alert. */
-const NOTICE_KINDS = [
+export const NOTICE_KINDS = [
   'stock.low',
   'stock.expiring',
   'stock.counted',
