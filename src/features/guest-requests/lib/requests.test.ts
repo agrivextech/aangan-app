@@ -51,6 +51,19 @@ describe('guestRequests', () => {
     expect(requests.map((r) => r.kind)).toEqual(['booking', 'online']);
   });
 
+  it('knows an order from the kiosk', () => {
+    const kiosk = {
+      ...order('a', 'PENDING_APPROVAL', [line(true)]),
+      source: 'KIOSK',
+      tableIds: [],
+    };
+    expect(guestRequests({ orders: [kiosk as unknown as Order], calls: [] })[0]?.kind).toBe(
+      'kiosk',
+    );
+  });
+});
+
+describe('tableFlags', () => {
   it('flags a table by its most urgent request', () => {
     const requests = guestRequests({
       orders,

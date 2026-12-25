@@ -1,4 +1,4 @@
-import { isOnlineOrder, type Order } from '@/features/orders';
+import { isKioskOrder, isOnlineOrder, type Order } from '@/features/orders';
 import type { components } from '@/lib/api/schema';
 import type { TableCall } from '../types';
 
@@ -11,8 +11,8 @@ interface Waiting<Kind extends string> {
   since: string;
 }
 
-/** `approve` came from a table's QR code, `online` from the café's web page. */
-export interface OrderRequest extends Waiting<'approve' | 'online' | 'added'> {
+/** `approve` came from a table's QR code, `online` from the café's web page, `kiosk` from its self-order screen. */
+export interface OrderRequest extends Waiting<'approve' | 'online' | 'kiosk' | 'added'> {
   order: Order;
   count: number;
 }
@@ -37,6 +37,7 @@ const guestLinesWaiting = (order: Order) =>
 
 function orderKind(order: Order): OrderRequest['kind'] {
   if (order.status !== 'PENDING_APPROVAL') return 'added';
+  if (isKioskOrder(order)) return 'kiosk';
   return isOnlineOrder(order) ? 'online' : 'approve';
 }
 
@@ -68,8 +69,8 @@ export function guestRequests({ orders, calls, bookings = [] }: RequestSources):
   );
 }
 
-/** Online orders and bookings have no table to flag. */
-export type TableFlag = Exclude<GuestRequest['kind'], 'online' | 'booking'>;
+/** Online and kiosk orders and bookings have no table to flag. */
+export type TableFlag = Exclude<GuestRequest['kind'], 'online' | 'kiosk' | 'booking'>;
 
 /** What a table tile flags, most urgent first. */
 export function tableFlags(requests: GuestRequest[], tableId: string): TableFlag[] {
