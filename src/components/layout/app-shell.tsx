@@ -5,7 +5,7 @@ import { useTranslations } from 'use-intl';
 import { Button } from '@/components/ui/button';
 import { EmptyState } from '@/components/ui/empty-state';
 import { SkeletonList } from '@/components/ui/skeleton';
-import { useMe } from '@/features/auth';
+import { useMe, useModules } from '@/features/auth';
 import { useLiveUpdates } from '@/features/live-updates';
 import { usePhoneAlerts, useUrgentAlerts } from '@/features/notifications';
 import { PlanBanner } from '@/features/plan';
@@ -20,10 +20,13 @@ export function AppShell() {
   const colors = useColors();
   const { bottom } = useSafeAreaInsets();
   const me = useMe();
+  const modules = useModules();
   useLiveUpdates(!!me.data, useUrgentAlerts());
   useOutboxSync();
   usePhoneAlerts(!!me.data);
-  if (!me.data) return <Opening me={me} />;
+  // Which tabs there are depends on it; without a connection it opens as a restaurant.
+  const isFinding = modules.isPending && modules.fetchStatus !== 'paused';
+  if (!me.data || isFinding) return <Opening me={me} />;
   return (
     <View style={styles.fill}>
       <View style={styles.fill}>

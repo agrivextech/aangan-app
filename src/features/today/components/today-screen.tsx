@@ -10,7 +10,7 @@ import { PanelColumns } from '@/components/ui/panel-columns';
 import { ScrollBody } from '@/components/ui/scroll-body';
 import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
-import { useMe } from '@/features/auth';
+import { useCan, useMe, useRuns } from '@/features/auth';
 import {
   DailySalesChart,
   HourlySalesChart,
@@ -21,6 +21,7 @@ import {
 import { usePullRefresh } from '@/hooks/use-pull-refresh';
 import { addDays, kathmanduToday } from '@/lib/format/kathmandu-time';
 import { AttentionList } from './attention-list';
+import { HotelStats } from './hotel-stats';
 import { TodayStats } from './today-stats';
 
 const TREND_DAYS = 14;
@@ -32,18 +33,22 @@ export function TodayScreen({ actions }: { actions?: ReactNode }) {
   const router = useRouter();
   const client = useQueryClient();
   const { data: me } = useMe();
+  const can = useCan();
+  const hasHotel = useRuns('hotel');
+  const hasMenu = useRuns('restaurant');
   const pull = usePullRefresh(() => client.invalidateQueries({ queryKey: reportKeys.all() }));
   const today = kathmanduToday();
   return (
     <Screen title={me?.branch.name ?? ''} actions={actions}>
       <ScrollBody isFull {...pull}>
+        {hasHotel && can('hotel.view') ? <HotelStats /> : null}
         <TodayStats />
         <PanelColumns>
           <AttentionList />
           <ChartPanel title={t('hourly.title')} about={t('hourly.about')}>
             <HourlySalesChart range={presetRange('today')} />
           </ChartPanel>
-          <TopDishes />
+          {hasMenu ? <TopDishes /> : null}
           <ChartPanel title={t('daily.title', { days: TREND_DAYS })} about={t('daily.about')}>
             <DailySalesChart range={{ from: addDays(today, 1 - TREND_DAYS), to: today }} />
           </ChartPanel>

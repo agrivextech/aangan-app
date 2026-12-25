@@ -6,6 +6,7 @@ import { ChipGroup } from '@/components/ui/chip-group';
 import { Controls } from '@/components/ui/controls';
 import { ScrollBody } from '@/components/ui/scroll-body';
 import { Stack } from '@/components/ui/stack';
+import { useRuns } from '@/features/auth';
 import { usePullRefresh } from '@/hooks/use-pull-refresh';
 import { space } from '@/theme/tokens';
 import { reportKeys } from '../api/keys';
@@ -28,6 +29,8 @@ const REPORTS = {
 type ReportName = keyof typeof REPORTS;
 const NAMES = Object.keys(REPORTS) as ReportName[];
 
+const FOOD_ONLY: ReportName[] = ['dishes', 'profit'];
+
 /** The dates stay when switching reports, so one week can be read from every side. */
 export function ReportsScreen() {
   const t = useTranslations('reports');
@@ -36,6 +39,8 @@ export function ReportsScreen() {
   const [name, setName] = useState<ReportName>('sales');
   const pull = usePullRefresh(() => client.invalidateQueries({ queryKey: reportKeys.all() }));
   const Report = REPORTS[name];
+  const hasMenu = useRuns('restaurant');
+  const names = NAMES.filter((id) => hasMenu || !FOOD_ONLY.includes(id));
   return (
     <Screen title={t('title')} backTo="/more">
       <Stack gap={3} style={{ paddingTop: space(3) }}>
@@ -44,7 +49,7 @@ export function ReportsScreen() {
         </Controls>
         <ChipGroup
           label={t('tabsLabel')}
-          chips={NAMES.map((id) => ({ id, label: t(`tabs.${id}`) }))}
+          chips={names.map((id) => ({ id, label: t(`tabs.${id}`) }))}
           value={name}
           onChange={setName}
         />

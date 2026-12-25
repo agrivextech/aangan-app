@@ -9572,6 +9572,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/subscription/modules": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SubscriptionsController_running"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/subscription/checkout": {
         parameters: {
             query?: never;
@@ -9992,6 +10008,11 @@ export interface paths {
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
+        /**
+         * @description What to try out; follows the business type if left out
+         * @enum {string}
+         */
+        PlanPackage: "RESTAURANT" | "HOTEL" | "HOTEL_RESTAURANT";
         SignupDto: {
             /** @example Himalayan Brew */
             businessName: string;
@@ -10000,6 +10021,8 @@ export interface components {
              * @enum {string}
              */
             businessType: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
+            /** @description What to try out; follows the business type if left out */
+            package?: components["schemas"]["PlanPackage"];
             /** @example 601234567 */
             panNumber?: string;
             /** @example Ram Sharma */
@@ -10160,6 +10183,10 @@ export interface components {
             hasTill: boolean;
             hasPrinter: boolean;
             hasBill: boolean;
+            hasRooms: boolean;
+            /** @description A room type has a price */
+            hasRates: boolean;
+            hasBooking: boolean;
         };
         FiscalYearDto: {
             id: string;
@@ -10892,6 +10919,8 @@ export interface components {
             qrOrdering?: "MENU_ONLY" | "APPROVAL" | "AUTO";
             /** @description Makes stock for the others, who may ask it for items */
             isCentralKitchen?: boolean;
+            /** @description Sells food: menu, tables, orders and kitchen */
+            hasRestaurant?: boolean;
             id: string;
             isActive: boolean;
             /** Format: date-time */
@@ -10943,6 +10972,8 @@ export interface components {
             qrOrdering?: "MENU_ONLY" | "APPROVAL" | "AUTO";
             /** @description Makes stock for the others, who may ask it for items */
             isCentralKitchen?: boolean;
+            /** @description Sells food: menu, tables, orders and kitchen */
+            hasRestaurant?: boolean;
         };
         UpdateBranchDto: {
             /** @example Patan */
@@ -10981,6 +11012,8 @@ export interface components {
             qrOrdering?: "MENU_ONLY" | "APPROVAL" | "AUTO";
             /** @description Makes stock for the others, who may ask it for items */
             isCentralKitchen?: boolean;
+            /** @description Sells food: menu, tables, orders and kitchen */
+            hasRestaurant?: boolean;
             isActive?: boolean;
             panNumber?: string | null;
             address?: string | null;
@@ -15732,6 +15765,8 @@ export interface components {
             isBookingOn: boolean;
             /** @description Hotel rooms can be booked */
             hasRooms: boolean;
+            /** @description False for a hotel that sells no food */
+            hasMenu: boolean;
             /**
              * @description Whether orders are taken now; bookings do not depend on it
              * @enum {string}
@@ -16209,6 +16244,8 @@ export interface components {
             isBookingOn: boolean;
             /** @description Rooms can be booked here too */
             hasRooms: boolean;
+            /** @description False for a hotel that sells no food */
+            hasMenu: boolean;
         };
         UploadFileDto: {
             /** Format: binary */
@@ -19514,12 +19551,17 @@ export interface components {
             maxBranches: number;
             maxDevices: number;
             maxUsers: number;
+            package: components["schemas"]["PlanPackage"];
+            /** @description Hotel rooms; 0 when no hotel is included */
+            maxRooms: number;
             isActive: boolean;
         };
         UsageDto: {
             branches: number;
             devices: number;
             users: number;
+            /** @description Hotel rooms in use */
+            rooms: number;
         };
         SubscriptionInvoiceDto: {
             id: string;
@@ -19579,6 +19621,11 @@ export interface components {
             usage: components["schemas"]["UsageDto"];
             invoices: components["schemas"]["SubscriptionInvoiceDto"][];
         };
+        ModulesDto: {
+            package: components["schemas"]["PlanPackage"];
+            restaurant: boolean;
+            hotel: boolean;
+        };
         CheckoutDto: {
             /** @example starter */
             planCode: string;
@@ -19613,6 +19660,10 @@ export interface components {
              * @example TXN 4471920
              */
             reference: string;
+        };
+        FreePlanDto: {
+            /** @description Which free plan; the one for what the business runs if none */
+            planCode?: string;
         };
         PlatformLoginDto: {
             email: string;
@@ -19689,6 +19740,7 @@ export interface components {
             /** Format: date-time */
             createdAt: string;
             planName: string | null;
+            package: components["schemas"]["PlanPackage"] | null;
             /** @enum {string|null} */
             status: "TRIALING" | "ACTIVE" | "PAST_DUE" | "CANCELLED" | "EXPIRED" | null;
             /** Format: date-time */
@@ -19706,6 +19758,8 @@ export interface components {
              * @enum {string}
              */
             businessType: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
+            /** @description What to try out; follows the business type if left out */
+            package?: components["schemas"]["PlanPackage"];
             /** @example 601234567 */
             panNumber?: string;
             /** @example Ram Sharma */
@@ -19820,6 +19874,9 @@ export interface components {
             maxBranches: number;
             maxDevices: number;
             maxUsers: number;
+            package: components["schemas"]["PlanPackage"];
+            /** @description Hotel rooms; 0 without a hotel */
+            maxRooms: number;
             isActive?: boolean;
         };
         UpdatePlanDto: {
@@ -19830,6 +19887,8 @@ export interface components {
             maxBranches?: number;
             maxDevices?: number;
             maxUsers?: number;
+            /** @description Hotel rooms; 0 without a hotel */
+            maxRooms?: number;
             isActive?: boolean;
         };
         ProblemDto: {
@@ -37123,6 +37182,25 @@ export interface operations {
             };
         };
     };
+    SubscriptionsController_running: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ModulesDto"];
+                };
+            };
+        };
+    };
     SubscriptionsController_checkout: {
         parameters: {
             query?: never;
@@ -37216,7 +37294,11 @@ export interface operations {
             path?: never;
             cookie?: never;
         };
-        requestBody?: never;
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["FreePlanDto"];
+            };
+        };
         responses: {
             200: {
                 headers: {

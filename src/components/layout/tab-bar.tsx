@@ -9,7 +9,6 @@ import { Txt } from '@/components/ui/txt';
 import { RAIL_WIDTH, useHasRail } from '@/hooks/use-content-width';
 import { space } from '@/theme/tokens';
 import { useColors } from '@/theme/use-colors';
-import { TAB_ITEMS } from './nav-items';
 import { useNavItems } from './use-nav-items';
 
 /**
@@ -22,7 +21,7 @@ export function TabBar({ state }: BottomTabBarProps) {
   const colors = useColors();
   const insets = useSafeAreaInsets();
   const isRail = useHasRail();
-  const items = useNavItems(TAB_ITEMS);
+  const items = useNavItems('tabs');
   const current = state.routes[state.index]?.name;
   const tabs = [...items, MORE];
   return (

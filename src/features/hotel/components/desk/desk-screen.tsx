@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { StyleSheet } from 'react-native';
 import { useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
-import { Screen } from '@/components/layout/screen';
+import { Screen, type ScreenFrame } from '@/components/layout/screen';
 import { CardList } from '@/components/ui/card-list';
 import { ChipGroup } from '@/components/ui/chip-group';
 import { EmptyState } from '@/components/ui/empty-state';
@@ -18,11 +18,11 @@ type DeskView = 'requests' | StayGroup;
 const GROUPS: StayGroup[] = ['arriving', 'leaving', 'staying'];
 
 /** Who is asking, coming, going and staying, for a manager away from the front desk. */
-export function DeskScreen() {
+export function DeskScreen({ frame }: { frame: ScreenFrame }) {
   const nav = useTranslations('shell.nav');
   const board = useBoard();
   return (
-    <Screen title={nav('front-desk')} backTo="/more">
+    <Screen title={nav('front-desk')} {...frame}>
       <QueryView query={board}>{(data) => <Desk board={data} refetch={board.refetch} />}</QueryView>
     </Screen>
   );

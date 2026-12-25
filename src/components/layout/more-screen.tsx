@@ -9,7 +9,6 @@ import { AccountPanels, useMe } from '@/features/auth';
 import { DailySummaryPanel } from '@/features/daily-summary';
 import { AlertChoices } from '@/features/notifications';
 import { useColors } from '@/theme/use-colors';
-import { MORE_ITEMS } from './nav-items';
 import { Screen } from './screen';
 import { useNavItems } from './use-nav-items';
 
@@ -19,7 +18,7 @@ export function MoreScreen() {
   const router = useRouter();
   const colors = useColors();
   const { data: me } = useMe();
-  const items = useNavItems(MORE_ITEMS);
+  const items = useNavItems('more');
   return (
     <Screen title={t('more')} detail={me?.branch.name}>
       <ScrollBody>
