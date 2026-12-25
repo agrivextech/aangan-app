@@ -50,3 +50,21 @@ describe('outbox', () => {
     expect(outboxStore.get().waiting).toHaveLength(1);
   });
 });
+
+describe('outbox while sending', () => {
+  beforeEach(() => store.clear());
+
+  it('keeps an order saved at the moment earlier ones finish sending', async () => {
+    await enqueue([{ kind: 'order.open', data: { clientId: 'c3' } }]);
+    post.mockResolvedValue(reply([{ index: 0, kind: 'order.open', status: 'failed' }]));
+    const flush = flushOutbox();
+    const saves: Promise<void>[] = [];
+    for (let turn = 0; turn < 12; turn++) {
+      saves.push(enqueue([{ kind: 'order.open', data: { clientId: `late-${turn}` } }]));
+      await Promise.resolve();
+    }
+    await Promise.all([flush, ...saves]);
+    expect(outboxStore.get().waiting).toHaveLength(12);
+    expect(outboxStore.get().failed).toHaveLength(1);
+  });
+});

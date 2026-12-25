@@ -27,20 +27,26 @@ async function load(): Promise<Box> {
   return snapshot;
 }
 
-async function save(box: Box): Promise<void> {
-  snapshot = box;
-  await kv.set(KEY, box);
-  listeners.forEach((notify) => notify());
+let lastChange: Promise<void> = Promise.resolve();
+
+/** One change at a time: an order saved while earlier ones finish sending must not be lost. */
+function change(edit: (box: Box) => Box): Promise<void> {
+  const next = lastChange.then(async () => {
+    snapshot = edit(await load());
+    await kv.set(KEY, snapshot);
+    listeners.forEach((notify) => notify());
+  });
+  lastChange = next.catch(() => undefined);
+  return next;
 }
 
 /** Steps go out in the order they were taken: an order before its items and its send. */
 export async function enqueue(items: SyncItem[]): Promise<void> {
-  const box = await load();
-  await save({ ...box, waiting: [...box.waiting, ...items] });
+  await change((box) => ({ ...box, waiting: [...box.waiting, ...items] }));
 }
 
 export async function dismissFailed(): Promise<void> {
-  await save({ ...(await load()), failed: [] });
+  await change((box) => ({ ...box, failed: [] }));
 }
 
 /**
@@ -65,11 +71,10 @@ async function send(): Promise<boolean> {
     const item = items[r.index];
     return r.status === 'failed' && item ? [{ ...item, message: r.message ?? r.code ?? '' }] : [];
   });
-  const latest = await load();
-  await save({
+  await change((latest) => ({
     waiting: latest.waiting.slice(items.length),
     failed: [...latest.failed, ...failed],
-  });
+  }));
   return true;
 }
 
@@ -84,4 +89,4 @@ export const outboxStore = {
 };
 
 /** Orders saved by one person must not go out under the next one's name. */
-export const emptyOutbox = () => save(EMPTY);
+export const emptyOutbox = () => change(() => EMPTY);
