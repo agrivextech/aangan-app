@@ -1269,7 +1269,8 @@
       "attendance_new_phone": "नयाँ फोन",
       "report_daily": "दैनिक सारांश",
       "support_reply": "आँगनको जवाफ",
-      "account_closing": "खाता बन्द"
+      "account_closing": "खाता बन्द",
+      "cheque_due": "चेकको मिति पुग्यो"
     },
     "hint": "पढिएको बनाउन सूचनामा थिच्नुहोस्। मिलाउन Aangan एडमिन खोल्नुहोस्।",
     "urgent": {

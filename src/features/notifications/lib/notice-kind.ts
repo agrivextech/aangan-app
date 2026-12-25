@@ -15,6 +15,7 @@ export const NOTICE_KINDS = [
   'order.online',
   'reservation.online',
   'expense.due',
+  'cheque.due',
   'qr_payment.review',
   'account.new_device',
   'approval.waiting',
