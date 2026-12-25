@@ -2772,6 +2772,246 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/complaints": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ComplaintsController_list"];
+        put?: never;
+        post: operations["ComplaintsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/complaints/summary": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ComplaintsController_summary"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/complaints/people": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ComplaintsController_people"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/complaints/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["ComplaintsController_update"];
+        trace?: never;
+    };
+    "/v1/complaints/{id}/steps": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ComplaintsController_addStep"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SupportController_list"];
+        put?: never;
+        post: operations["SupportController_open"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SupportController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support/{id}/messages": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["SupportController_reply"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support/{id}/resolve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["SupportController_resolve"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support/{id}/files/{fileId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SupportController_file"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/support": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SupportDeskController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/support/people": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SupportDeskController_people"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/support/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SupportDeskController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["SupportDeskController_update"];
+        trace?: never;
+    };
+    "/v1/platform/support/{id}/messages": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["SupportDeskController_reply"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/support/{id}/files/{fileId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SupportDeskController_file"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/order-board": {
         parameters: {
             query?: never;
@@ -7506,12 +7746,12 @@ export interface components {
             /** @example Head waiter */
             name: string;
             description?: string;
-            permissions: ("business.manage" | "subscription.manage" | "staff.manage" | "salary.manage" | "device.manage" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.manage" | "promotion.manage" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.manage" | "cash.manage" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
         };
         UpdateRoleDto: {
             /** @example Head waiter */
             name?: string;
-            permissions?: ("business.manage" | "subscription.manage" | "staff.manage" | "salary.manage" | "device.manage" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.manage" | "promotion.manage" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.manage" | "cash.manage" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions?: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
             description?: string | null;
         };
         StaffStatsDto: {
@@ -9438,6 +9678,263 @@ export interface components {
         ComplimentaryDto: {
             /** @example Birthday treat */
             reason: string;
+        };
+        ComplaintStepDto: {
+            id: string;
+            /** @enum {string|null} */
+            status?: "OPEN" | "WORKING" | "RESOLVED" | null;
+            note?: string | null;
+            by?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        ComplaintDto: {
+            id: string;
+            number: number;
+            /** @enum {string} */
+            category: "FOOD" | "SERVICE" | "WAITING" | "CLEANLINESS" | "BILL" | "DELIVERY" | "OTHER";
+            /** @enum {string} */
+            source: "IN_PERSON" | "PHONE" | "FEEDBACK" | "SOCIAL" | "DELIVERY_APP";
+            /** @enum {string} */
+            severity: "LOW" | "MEDIUM" | "HIGH";
+            /** @enum {string} */
+            status: "OPEN" | "WORKING" | "RESOLVED";
+            details: string;
+            guestName?: string | null;
+            guestPhone?: string | null;
+            feedbackId?: string | null;
+            assigneeId?: string | null;
+            assignee?: string | null;
+            followUpOn?: string | null;
+            resolution?: string | null;
+            /** Format: date-time */
+            resolvedAt?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            createdBy?: string | null;
+            steps: components["schemas"]["ComplaintStepDto"][];
+        };
+        ComplaintPageDto: {
+            data: components["schemas"]["ComplaintDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        ComplaintCountDto: {
+            /** @enum {string} */
+            category: "FOOD" | "SERVICE" | "WAITING" | "CLEANLINESS" | "BILL" | "DELIVERY" | "OTHER";
+            count: number;
+            /** @description In the same number of days before */
+            before: number;
+        };
+        ComplaintSummaryDto: {
+            count: number;
+            before: number;
+            /** @description Not resolved, whenever they came */
+            open: number;
+            /** @description Open and past their follow-up day */
+            late: number;
+            /** @description Average, of those resolved in the range */
+            hoursToResolve?: number | null;
+            categories: components["schemas"]["ComplaintCountDto"][];
+        };
+        ComplaintPersonDto: {
+            id: string;
+            name: string;
+        };
+        CreateComplaintDto: {
+            /** @description Made by the client, so a retry adds nothing */
+            clientId: string;
+            /** @enum {string} */
+            category: "FOOD" | "SERVICE" | "WAITING" | "CLEANLINESS" | "BILL" | "DELIVERY" | "OTHER";
+            /** @enum {string} */
+            source: "IN_PERSON" | "PHONE" | "FEEDBACK" | "SOCIAL" | "DELIVERY_APP";
+            /** @enum {string} */
+            severity: "LOW" | "MEDIUM" | "HIGH";
+            details: string;
+            guestName?: string | null;
+            guestPhone?: string | null;
+            /** @description The low rating it came from */
+            feedbackId?: string;
+            assigneeId?: string | null;
+            /**
+             * @description When to speak to the guest again
+             * @example 2026-12-31
+             */
+            followUpOn?: string | null;
+        };
+        UpdateComplaintDto: {
+            /** @enum {string} */
+            category?: "FOOD" | "SERVICE" | "WAITING" | "CLEANLINESS" | "BILL" | "DELIVERY" | "OTHER";
+            /** @enum {string} */
+            source?: "IN_PERSON" | "PHONE" | "FEEDBACK" | "SOCIAL" | "DELIVERY_APP";
+            /** @enum {string} */
+            severity?: "LOW" | "MEDIUM" | "HIGH";
+            details?: string;
+            guestName?: string | null;
+            guestPhone?: string | null;
+            assigneeId?: string | null;
+            /**
+             * @description When to speak to the guest again
+             * @example 2026-12-31
+             */
+            followUpOn?: string | null;
+        };
+        AddComplaintStepDto: {
+            /**
+             * @description Leave out to add a note only
+             * @enum {string}
+             */
+            status?: "OPEN" | "WORKING" | "RESOLVED";
+            /** @description Required to resolve: it says how it was settled */
+            note?: string;
+        };
+        TicketRowDto: {
+            id: string;
+            number: number;
+            subject: string;
+            /** @enum {string} */
+            category: "HOW_TO" | "PROBLEM" | "PRINTING" | "BILLS" | "PLAN" | "IDEA" | "OTHER";
+            /** @enum {string} */
+            priority: "LOW" | "NORMAL" | "HIGH" | "URGENT";
+            /** @enum {string} */
+            status: "OPEN" | "ANSWERED" | "RESOLVED";
+            /** Format: date-time */
+            resolvedAt?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            updatedAt: string;
+        };
+        TicketPageDto: {
+            data: components["schemas"]["TicketRowDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        OpenTicketDto: {
+            body: string;
+            /** @description Private uploads of the same business */
+            fileIds?: string[];
+            /** @description Made by the client, so a retry opens nothing */
+            clientId: string;
+            subject: string;
+            /** @enum {string} */
+            category: "HOW_TO" | "PROBLEM" | "PRINTING" | "BILLS" | "PLAN" | "IDEA" | "OTHER";
+            /** @enum {string} */
+            priority: "LOW" | "NORMAL" | "HIGH" | "URGENT";
+        };
+        SupportFileDto: {
+            id: string;
+            /** @example image/png */
+            mimeType: string;
+        };
+        SupportMessageDto: {
+            id: string;
+            body: string;
+            /** @description Written by Aangan, not the café */
+            isFromAangan: boolean;
+            isNote: boolean;
+            by?: string | null;
+            files: components["schemas"]["SupportFileDto"][];
+            /** Format: date-time */
+            createdAt: string;
+        };
+        TicketDto: {
+            id: string;
+            number: number;
+            subject: string;
+            /** @enum {string} */
+            category: "HOW_TO" | "PROBLEM" | "PRINTING" | "BILLS" | "PLAN" | "IDEA" | "OTHER";
+            /** @enum {string} */
+            priority: "LOW" | "NORMAL" | "HIGH" | "URGENT";
+            /** @enum {string} */
+            status: "OPEN" | "ANSWERED" | "RESOLVED";
+            /** Format: date-time */
+            resolvedAt?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            updatedAt: string;
+            messages: components["schemas"]["SupportMessageDto"][];
+        };
+        SupportReplyDto: {
+            body: string;
+            /** @description Private uploads of the same business */
+            fileIds?: string[];
+        };
+        DeskRowDto: {
+            id: string;
+            number: number;
+            subject: string;
+            /** @enum {string} */
+            category: "HOW_TO" | "PROBLEM" | "PRINTING" | "BILLS" | "PLAN" | "IDEA" | "OTHER";
+            /** @enum {string} */
+            priority: "LOW" | "NORMAL" | "HIGH" | "URGENT";
+            /** @enum {string} */
+            status: "OPEN" | "ANSWERED" | "RESOLVED";
+            /** Format: date-time */
+            resolvedAt?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            updatedAt: string;
+            businessId: string;
+            business: string;
+            assigneeId?: string | null;
+            assignee?: string | null;
+            /**
+             * Format: date-time
+             * @description When we aim to have answered; null when nothing waits on us
+             */
+            answerBy?: string | null;
+            /** Format: date-time */
+            firstReplyAt?: string | null;
+        };
+        DeskPageDto: {
+            data: components["schemas"]["DeskRowDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        DeskPersonDto: {
+            id: string;
+            name: string;
+        };
+        DeskTicketDto: {
+            id: string;
+            number: number;
+            subject: string;
+            /** @enum {string} */
+            category: "HOW_TO" | "PROBLEM" | "PRINTING" | "BILLS" | "PLAN" | "IDEA" | "OTHER";
+            /** @enum {string} */
+            priority: "LOW" | "NORMAL" | "HIGH" | "URGENT";
+            /** @enum {string} */
+            status: "OPEN" | "ANSWERED" | "RESOLVED";
+            /** Format: date-time */
+            resolvedAt?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            updatedAt: string;
+            businessId: string;
+            business: string;
+            assigneeId?: string | null;
+            assignee?: string | null;
+            /**
+             * Format: date-time
+             * @description When we aim to have answered; null when nothing waits on us
+             */
+            answerBy?: string | null;
+            /** Format: date-time */
+            firstReplyAt?: string | null;
+            messages: components["schemas"]["SupportMessageDto"][];
+        };
+        UpdateTicketDto: {
+            /** @enum {string} */
+            status?: "OPEN" | "ANSWERED" | "RESOLVED";
+            /** @enum {string} */
+            priority?: "LOW" | "NORMAL" | "HIGH" | "URGENT";
+            assigneeId?: string | null;
+        };
+        DeskReplyDto: {
+            body: string;
+            /** @description Kept inside the team */
+            isNote?: boolean;
         };
         OrderBoardLinkDto: {
             /** @description Opens the screen; anyone holding it can look */
@@ -13251,6 +13748,8 @@ export interface components {
             backups: components["schemas"]["BackupStatusDto"];
             /** @description Kinds of crash not marked as fixed */
             openProblems: number;
+            /** @description Requests for help waiting on an answer */
+            openTickets: number;
             /** @description Trouble with the server: what lasts first, then the latest */
             incidents: components["schemas"]["IncidentDto"][];
         };
@@ -18658,6 +19157,419 @@ export interface operations {
             };
         };
     };
+    ComplaintsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description Default: everything not resolved comes first */
+                status?: "OPEN" | "WORKING" | "RESOLVED";
+                category?: "FOOD" | "SERVICE" | "WAITING" | "CLEANLINESS" | "BILL" | "DELIVERY" | "OTHER";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ComplaintPageDto"];
+                };
+            };
+        };
+    };
+    ComplaintsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateComplaintDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ComplaintDto"];
+                };
+            };
+        };
+    };
+    ComplaintsController_summary: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ComplaintSummaryDto"];
+                };
+            };
+        };
+    };
+    ComplaintsController_people: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ComplaintPersonDto"][];
+                };
+            };
+        };
+    };
+    ComplaintsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateComplaintDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ComplaintDto"];
+                };
+            };
+        };
+    };
+    ComplaintsController_addStep: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddComplaintStepDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ComplaintDto"];
+                };
+            };
+        };
+    };
+    SupportController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                status?: "OPEN" | "ANSWERED" | "RESOLVED";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TicketPageDto"];
+                };
+            };
+        };
+    };
+    SupportController_open: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OpenTicketDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TicketDto"];
+                };
+            };
+        };
+    };
+    SupportController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TicketDto"];
+                };
+            };
+        };
+    };
+    SupportController_reply: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SupportReplyDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TicketDto"];
+                };
+            };
+        };
+    };
+    SupportController_resolve: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TicketDto"];
+                };
+            };
+        };
+    };
+    SupportController_file: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                fileId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    SupportDeskController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                status?: "OPEN" | "ANSWERED" | "RESOLVED";
+                /** @description Only those given to me */
+                mine?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskPageDto"];
+                };
+            };
+        };
+    };
+    SupportDeskController_people: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskPersonDto"][];
+                };
+            };
+        };
+    };
+    SupportDeskController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskTicketDto"];
+                };
+            };
+        };
+    };
+    SupportDeskController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateTicketDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskTicketDto"];
+                };
+            };
+        };
+    };
+    SupportDeskController_reply: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DeskReplyDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskTicketDto"];
+                };
+            };
+        };
+    };
+    SupportDeskController_file: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                fileId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
     OrderBoardController_link: {
         parameters: {
             query?: never;
@@ -21282,7 +22194,10 @@ export interface operations {
     };
     FilesController_upload: {
         parameters: {
-            query?: never;
+            query?: {
+                /** @description Its address never opens it; only the record it is attached to does */
+                isPrivate?: boolean;
+            };
             header?: never;
             path?: never;
             cookie?: never;
