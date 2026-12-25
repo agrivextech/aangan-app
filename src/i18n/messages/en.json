@@ -1270,7 +1270,8 @@
       "report_daily": "Daily summary",
       "support_reply": "Answer from Aangan",
       "account_closing": "Account closing",
-      "cheque_due": "Cheque due"
+      "cheque_due": "Cheque due",
+      "staff_document_ending": "Document ending"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {

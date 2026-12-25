@@ -932,6 +932,54 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/staff-documents": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StaffDocumentsController_list"];
+        put?: never;
+        post: operations["StaffDocumentsController_add"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/staff-documents/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["StaffDocumentsController_update"];
+        post?: never;
+        delete: operations["StaffDocumentsController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/staff-documents/{id}/files/{fileId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StaffDocumentsController_file"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/devices": {
         parameters: {
             query?: never;
@@ -3284,6 +3332,470 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/budgets": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BudgetsController_list"];
+        put?: never;
+        post: operations["BudgetsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/budgets/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BudgetsController_get"];
+        put?: never;
+        post?: never;
+        delete: operations["BudgetsController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/budgets/{id}/report": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BudgetsController_report"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/budgets/{id}/lines": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["BudgetsController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/departments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DepartmentsController_list"];
+        put?: never;
+        post: operations["DepartmentsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/departments/profit": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DepartmentsController_profit"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/departments/rules": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DepartmentsController_listRules"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/departments/rules/{accountId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["DepartmentsController_saveRule"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/departments/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["DepartmentsController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["DepartmentsController_update"];
+        trace?: never;
+    };
+    "/v1/reports/branches": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BranchReportsController_compare"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/sales": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_summary"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_items"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/categories": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_categories"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/hourly": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_hourly"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/payments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_payments"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/discounts": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_discounts"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/delivery-partners": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_partners"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/staff": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_staffReport"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/stock/valuation": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_valuation"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/stock/consumption": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_consumption"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/stock/variance": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_variance"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/stock/waste": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReportsController_waste"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/ird/sales-book": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["IrdBooksController_salesBook"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/ird/sales-returns-book": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["IrdBooksController_returnsBook"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/ird/purchase-book": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["IrdBooksController_purchaseBook"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/ird/vat-summary": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["IrdBooksController_vatSummary"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/ird/materialized-view": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["IrdBooksController_materializedView"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/profit": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ProfitReportsController_profitLoss"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reports/margins": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ProfitReportsController_margins"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/cheques": {
         parameters: {
             query?: never;
@@ -3828,6 +4340,134 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/price-requests": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PriceRequestsController_list"];
+        put?: never;
+        post: operations["PriceRequestsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/price-requests/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PriceRequestsController_get"];
+        put: operations["PriceRequestsController_update"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/price-requests/{id}/close": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PriceRequestsController_close"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/price-requests/{id}/choose": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PriceRequestsController_choose"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/price-requests/{id}/quotes/{supplierId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["PriceRequestsController_saveQuote"];
+        post?: never;
+        delete: operations["PriceRequestsController_removeQuote"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/goods-receipts": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GoodsReceiptsController_list"];
+        put?: never;
+        post: operations["GoodsReceiptsController_receive"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/goods-receipts/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GoodsReceiptsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/goods-receipts/{id}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GoodsReceiptsController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/inventory/transfers": {
         parameters: {
             query?: never;
@@ -3918,6 +4558,150 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["StockControlController_postCount"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/currencies": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CurrenciesController_list"];
+        put?: never;
+        post: operations["CurrenciesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/currencies/{id}/rate": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["CurrenciesController_setRate"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/currencies/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["CurrenciesController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/foreign-accounts": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ForeignAccountsController_list"];
+        put?: never;
+        post: operations["ForeignAccountsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/foreign-accounts/entries": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ForeignAccountsController_entries"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/foreign-accounts/entries/{id}/void": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ForeignAccountsController_void"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/foreign-accounts/{id}/receive": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ForeignAccountsController_receive"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/foreign-accounts/{id}/spend": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ForeignAccountsController_spend"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/foreign-accounts/{id}/revalue": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ForeignAccountsController_revalue"];
         delete?: never;
         options?: never;
         head?: never;
@@ -5956,326 +6740,6 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/v1/reports/branches": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["BranchReportsController_compare"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/sales": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_summary"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_items"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/categories": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_categories"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/hourly": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_hourly"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/payments": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_payments"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/discounts": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_discounts"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/delivery-partners": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_partners"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/staff": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_staffReport"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/stock/valuation": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_valuation"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/stock/consumption": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_consumption"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/stock/variance": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_variance"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/stock/waste": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReportsController_waste"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/ird/sales-book": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["IrdBooksController_salesBook"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/ird/sales-returns-book": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["IrdBooksController_returnsBook"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/ird/purchase-book": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["IrdBooksController_purchaseBook"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/ird/vat-summary": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["IrdBooksController_vatSummary"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/ird/materialized-view": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["IrdBooksController_materializedView"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/profit": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ProfitReportsController_profitLoss"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reports/margins": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ProfitReportsController_margins"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/v1/inventory/recipe-library": {
         parameters: {
             query?: never;
@@ -7939,6 +8403,7 @@ export interface components {
             payments: number;
             refunds: number;
             customerEntries: number;
+            goodsReceipts: number;
             purchases: number;
             purchaseReturns: number;
             supplierPayments: number;
@@ -8194,12 +8659,12 @@ export interface components {
             /** @example Head waiter */
             name: string;
             description?: string;
-            permissions: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "staff.documents" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
         };
         UpdateRoleDto: {
             /** @example Head waiter */
             name?: string;
-            permissions?: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
+            permissions?: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "staff.documents" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export")[];
             description?: string | null;
         };
         StaffStatsDto: {
@@ -8285,6 +8750,46 @@ export interface components {
         };
         SetPasswordDto: {
             password: string;
+        };
+        StaffDocumentDto: {
+            id: string;
+            staffId: string;
+            staff: string;
+            /** @enum {string} */
+            kind: "IDENTITY" | "CONTRACT" | "PAN" | "BANK" | "HEALTH" | "LICENCE" | "TRAINING" | "EDUCATION" | "OTHER";
+            title: string;
+            fileIds: string[];
+            expiresOn: string | null;
+            /** @enum {string} */
+            ending: "NONE" | "SOON" | "ENDED";
+            note: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        StaffDocumentPageDto: {
+            data: components["schemas"]["StaffDocumentDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        AddStaffDocumentDto: {
+            /** @enum {string} */
+            kind: "IDENTITY" | "CONTRACT" | "PAN" | "BANK" | "HEALTH" | "LICENCE" | "TRAINING" | "EDUCATION" | "OTHER";
+            title: string;
+            /** @description Private uploads of the same business, in page order */
+            fileIds: string[];
+            expiresOn?: string;
+            note?: string;
+            /** @description Made by the client, so a retry adds nothing */
+            clientId: string;
+            staffId: string;
+        };
+        SaveStaffDocumentDto: {
+            /** @enum {string} */
+            kind: "IDENTITY" | "CONTRACT" | "PAN" | "BANK" | "HEALTH" | "LICENCE" | "TRAINING" | "EDUCATION" | "OTHER";
+            title: string;
+            /** @description Private uploads of the same business, in page order */
+            fileIds: string[];
+            expiresOn?: string;
+            note?: string;
         };
         DeviceDto: {
             id: string;
@@ -10728,6 +11233,548 @@ export interface components {
             data: components["schemas"]["CampaignGuestDto"][];
             meta: components["schemas"]["PageMetaDto"];
         };
+        BudgetSummaryDto: {
+            id: string;
+            fiscalYearId: string;
+            year: string;
+            branchId: string | null;
+            branch: string | null;
+            departmentId: string | null;
+            department: string | null;
+            income: number;
+            costs: number;
+        };
+        CreateBudgetDto: {
+            fiscalYearId: string;
+            /** @description Left out: every branch */
+            branchId?: string;
+            /** @description Left out: every department */
+            departmentId?: string;
+            /** @description A budget to start from */
+            copyFromId?: string;
+            /** @description What to add to the copied amounts, in basis points */
+            changeBp?: number;
+        };
+        BudgetLineDto: {
+            accountId: string;
+            /** @description Paisa for each month of the fiscal year, Shrawan first */
+            amounts: number[];
+        };
+        BudgetDto: {
+            id: string;
+            fiscalYearId: string;
+            year: string;
+            branchId: string | null;
+            branch: string | null;
+            departmentId: string | null;
+            department: string | null;
+            income: number;
+            costs: number;
+            lines: components["schemas"]["BudgetLineDto"][];
+        };
+        BudgetReportLineDto: {
+            budget: number;
+            actual: number;
+            /** @description Actual less budget */
+            variance: number;
+            /** @description More income or less cost than planned */
+            isGood: boolean;
+            accountId: string;
+            code: string;
+            name: string;
+        };
+        BudgetReportPartDto: {
+            budget: number;
+            actual: number;
+            /** @description Actual less budget */
+            variance: number;
+            /** @description More income or less cost than planned */
+            isGood: boolean;
+            section: components["schemas"]["StatementSection"];
+            lines: components["schemas"]["BudgetReportLineDto"][];
+        };
+        BudgetFiguresDto: {
+            budget: number;
+            actual: number;
+            /** @description Actual less budget */
+            variance: number;
+            /** @description More income or less cost than planned */
+            isGood: boolean;
+        };
+        BudgetReportDto: {
+            from: string;
+            to: string;
+            parts: components["schemas"]["BudgetReportPartDto"][];
+            profit: components["schemas"]["BudgetFiguresDto"];
+        };
+        SaveBudgetDto: {
+            /** @description Replaces every line */
+            lines: components["schemas"]["BudgetLineDto"][];
+        };
+        DepartmentDto: {
+            id: string;
+            name: string;
+            categoryIds: string[];
+        };
+        SaveDepartmentDto: {
+            name: string;
+            /** @description Menu categories whose sales are its own; replaces the list */
+            categoryIds?: string[];
+        };
+        DepartmentColumnDto: {
+            /** @description Null for what is not divided */
+            id: string | null;
+            name: string | null;
+        };
+        /** @enum {string} */
+        SplitBasis: "SALES" | "COST" | "FIXED" | "SHARED";
+        DepartmentLineDto: {
+            accountId: string;
+            code: string;
+            name: string;
+            basis: components["schemas"]["SplitBasis"];
+            /** @description Paisa, one for each column in order */
+            amounts: number[];
+            total: number;
+        };
+        DepartmentPartDto: {
+            /** @description Paisa, one for each column in order */
+            amounts: number[];
+            total: number;
+            section: components["schemas"]["StatementSection"];
+            lines: components["schemas"]["DepartmentLineDto"][];
+        };
+        DepartmentTotalDto: {
+            /** @description Paisa, one for each column in order */
+            amounts: number[];
+            total: number;
+        };
+        DepartmentProfitDto: {
+            from: string;
+            to: string;
+            columns: components["schemas"]["DepartmentColumnDto"][];
+            revenue: components["schemas"]["DepartmentPartDto"];
+            costOfSales: components["schemas"]["DepartmentPartDto"];
+            grossProfit: components["schemas"]["DepartmentTotalDto"];
+            operatingExpenses: components["schemas"]["DepartmentPartDto"];
+            otherIncome: components["schemas"]["DepartmentPartDto"];
+            /** @description Its total is the net profit of the profit and loss */
+            netProfit: components["schemas"]["DepartmentTotalDto"];
+            /** @description Dishes sold whose category has no department, paisa */
+            salesWithoutDepartment: number;
+        };
+        DepartmentShareDto: {
+            departmentId: string;
+            /** @description Basis points; all together 10,000 */
+            shareBp: number;
+        };
+        DepartmentRuleDto: {
+            accountId: string;
+            code: string;
+            name: string;
+            section: components["schemas"]["StatementSection"];
+            basis: components["schemas"]["SplitBasis"];
+            /** @description No rule was set; this is how it divides */
+            isDefault: boolean;
+            shares: components["schemas"]["DepartmentShareDto"][];
+        };
+        SaveRuleDto: {
+            basis: components["schemas"]["SplitBasis"];
+            shares?: components["schemas"]["DepartmentShareDto"][];
+        };
+        BranchPaymentDto: {
+            /** @enum {string} */
+            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
+            /** @description Paisa taken with tips, less refunds */
+            net: number;
+        };
+        BranchRowDto: {
+            bills: number;
+            guests: number;
+            /** @description Paisa before discounts, charges and VAT */
+            gross: number;
+            discount: number;
+            serviceCharge: number;
+            vat: number;
+            /** @description Paisa billed, as in the sales report */
+            net: number;
+            averageBill: number;
+            /** @description Paisa on credit notes */
+            returns: number;
+            returnCount: number;
+            cancelledBills: number;
+            payments: components["schemas"]["BranchPaymentDto"][];
+            branchId: string;
+            name: string;
+            /** @description Share of all sales, in basis points */
+            shareBp: number;
+        };
+        BranchFiguresDto: {
+            bills: number;
+            guests: number;
+            /** @description Paisa before discounts, charges and VAT */
+            gross: number;
+            discount: number;
+            serviceCharge: number;
+            vat: number;
+            /** @description Paisa billed, as in the sales report */
+            net: number;
+            averageBill: number;
+            /** @description Paisa on credit notes */
+            returns: number;
+            returnCount: number;
+            cancelledBills: number;
+            payments: components["schemas"]["BranchPaymentDto"][];
+        };
+        BranchComparisonDto: {
+            from: string;
+            to: string;
+            /** @description The branches the asker reaches, best sales first */
+            branches: components["schemas"]["BranchRowDto"][];
+            total: components["schemas"]["BranchFiguresDto"];
+        };
+        SalesDayDto: {
+            /** @example 2026-12-18 */
+            date: string;
+            bills: number;
+            gross: number;
+            discount: number;
+            serviceCharge: number;
+            vat: number;
+            delivery: number;
+            net: number;
+            guests: number;
+        };
+        SalesSummaryDto: {
+            from: string;
+            to: string;
+            bills: number;
+            gross: number;
+            discount: number;
+            serviceCharge: number;
+            vat: number;
+            net: number;
+            guests: number;
+            averageBill: number;
+            /** @description Credit notes against these days */
+            returns: number;
+            returnCount: number;
+            /** @description Only days with sales */
+            days: components["schemas"]["SalesDayDto"][];
+        };
+        ItemSalesDto: {
+            menuItemId: string | null;
+            name: string;
+            category: string | null;
+            quantity: number;
+            gross: number;
+            discount: number;
+            /** @description After discounts, before charges and VAT */
+            amount: number;
+            complimentary: number;
+            /** @description Share of item sales, basis points */
+            shareBp: number;
+        };
+        CategorySalesDto: {
+            category: string;
+            quantity: number;
+            amount: number;
+        };
+        HourlySalesDto: {
+            /** @description 0 to 23, Kathmandu time */
+            hour: number;
+            bills: number;
+            net: number;
+        };
+        PaymentSalesDto: {
+            paymentMethodId: string;
+            name: string;
+            type: string;
+            amount: number;
+            tips: number;
+            count: number;
+            refunds: number;
+            net: number;
+        };
+        DiscountSalesDto: {
+            source: string;
+            reason: string;
+            givenBy: string;
+            count: number;
+            amount: number;
+        };
+        PartnerSalesDto: {
+            name: string;
+            bills: number;
+            net: number;
+            commission: number;
+        };
+        StaffSalesDto: {
+            userId: string;
+            name: string;
+            billsIssued: number;
+            /** @description Paisa */
+            billedAmount: number;
+            ordersServed: number;
+            /** @description Paisa */
+            servedAmount: number;
+            guestsServed: number;
+            /** @description Paisa, for the waiter or whoever took the payment */
+            tips: number;
+            discountsGiven: number;
+            /** @description Paisa */
+            discountAmount: number;
+            itemsVoided: number;
+            /** @description Paisa */
+            voidedAmount: number;
+        };
+        StockValueRowDto: {
+            stockItemId: string;
+            name: string;
+            category: string | null;
+            unit: string;
+            quantity: number;
+            /** @description Paisa per base unit */
+            avgCost: number;
+            value: number;
+            belowReorder: boolean;
+        };
+        StockValuationDto: {
+            total: number;
+            items: components["schemas"]["StockValueRowDto"][];
+        };
+        StockUseRowDto: {
+            stockItemId: string;
+            name: string;
+            unit: string;
+            /** @description Used by sales, less reversals */
+            used: number;
+            usedValue: number;
+            wasted: number;
+            wasteValue: number;
+            /** @description Bought, less returns to suppliers */
+            bought: number;
+            boughtValue: number;
+        };
+        StockConsumptionDto: {
+            from: string;
+            to: string;
+            /** @description Cost of stock used by sales */
+            saleCost: number;
+            wasteCost: number;
+            /** @description Item sales after discounts */
+            netSales: number;
+            /** @description Sale cost against net sales, basis points */
+            foodCostBp: number;
+            items: components["schemas"]["StockUseRowDto"][];
+        };
+        StockVarianceRowDto: {
+            stockItemId: string;
+            name: string;
+            unit: string;
+            /** @description What the recipes say sales and prep used */
+            expected: number;
+            expectedValue: number;
+            /** @description Written off as waste by staff */
+            wasted: number;
+            wasteValue: number;
+            /** @description Gone with no record, found by counting; below zero is extra */
+            missing: number;
+            missingValue: number;
+            /** @description Expected, wasted and missing together */
+            actual: number;
+            /** @description Counted at least once in these days */
+            isCounted: boolean;
+        };
+        StockVarianceDto: {
+            from: string;
+            to: string;
+            expectedValue: number;
+            wasteValue: number;
+            /** @description Cost of stock gone with no record */
+            missingValue: number;
+            /** @description Cost of stock counted above the records */
+            extraValue: number;
+            /** @description Used items nobody counted in these days */
+            uncounted: number;
+            items: components["schemas"]["StockVarianceRowDto"][];
+        };
+        WasteByReasonDto: {
+            /** @enum {string} */
+            reason: "SPOILED" | "EXPIRED" | "BURNT" | "SPILLED" | "CANCELLED_ORDER" | "STAFF_MEAL" | "COMPLIMENTARY" | "OTHER";
+            value: number;
+            /** @description Times waste was written down */
+            entries: number;
+        };
+        WasteByPersonDto: {
+            userId: string;
+            name: string;
+            value: number;
+            entries: number;
+        };
+        WasteItemDto: {
+            stockItemId: string;
+            name: string;
+            unit: string;
+            /** @enum {string} */
+            reason: "SPOILED" | "EXPIRED" | "BURNT" | "SPILLED" | "CANCELLED_ORDER" | "STAFF_MEAL" | "COMPLIMENTARY" | "OTHER";
+            quantity: number;
+            value: number;
+        };
+        StockWasteDto: {
+            from: string;
+            to: string;
+            value: number;
+            reasons: components["schemas"]["WasteByReasonDto"][];
+            people: components["schemas"]["WasteByPersonDto"][];
+            items: components["schemas"]["WasteItemDto"][];
+        };
+        SalesBookRowDto: {
+            branch: string;
+            date: string;
+            dateBs: string;
+            invoiceNo: string;
+            invoiceType: string;
+            buyerName: string;
+            buyerPan: string;
+            totalSales: number;
+            nonTaxable: number;
+            taxable: number;
+            vat: number;
+            status: string;
+        };
+        ReturnsBookRowDto: {
+            branch: string;
+            date: string;
+            dateBs: string;
+            creditNoteNo: string;
+            againstInvoice: string;
+            buyerName: string;
+            buyerPan: string;
+            total: number;
+            taxable: number;
+            vat: number;
+            reason: string;
+        };
+        /**
+         * @description Returns to a supplier carry negative amounts
+         * @enum {string}
+         */
+        PurchaseBookKind: "PURCHASE" | "EXPENSE" | "ASSET" | "RETURN";
+        PurchaseBookRowDto: {
+            /** @description Returns to a supplier carry negative amounts */
+            kind: components["schemas"]["PurchaseBookKind"];
+            branch: string;
+            date: string;
+            dateBs: string;
+            supplierInvoiceNo: string;
+            /** @description Pragyapan patra number, empty unless imported */
+            customsDeclarationNo: string;
+            /** @description Goes in the import columns of Annex 8 */
+            isImport: boolean;
+            supplierName: string;
+            supplierPan: string;
+            totalPurchase: number;
+            nonTaxable: number;
+            taxable: number;
+            vat: number;
+        };
+        VatSummaryDto: {
+            from: string;
+            to: string;
+            taxableSales: number;
+            exemptSales: number;
+            salesReturns: number;
+            outputVat: number;
+            taxablePurchases: number;
+            inputVat: number;
+            /** @description Negative when input VAT is larger */
+            vatPayable: number;
+        };
+        /** @enum {string} */
+        CbmsStatus: "NOT_REQUIRED" | "PENDING" | "SYNCED" | "FAILED";
+        MaterializedViewRowDto: {
+            branch: string;
+            /** @example 2083/84 */
+            fiscalYear: string;
+            billNo: string;
+            customerName: string;
+            customerPan: string;
+            billDate: string;
+            billDateBs: string;
+            /** @description Before discounts, service and delivery */
+            amount: number;
+            discount: number;
+            taxableAmount: number;
+            taxAmount: number;
+            totalAmount: number;
+            syncStatus: components["schemas"]["CbmsStatus"];
+            isSyncedWithIrd: boolean;
+            isBillPrinted: boolean;
+            /** @description False once a credit note cancels it */
+            isBillActive: boolean;
+            /** @description First print */
+            printedAt: string | null;
+            enteredBy: string;
+            /** @description Who printed it first; empty if never */
+            printedBy: string;
+            /** @description Copies come after the first print */
+            printCount: number;
+            /** @description False for a bill made on a till offline */
+            isRealtime: boolean;
+            /** @description Methods it was paid by, in order */
+            paymentMethod: string;
+            /** @description VAT given back by credit notes against it */
+            vatRefundAmount: number;
+            /** @description Wallet, card or bank references */
+            transactionId: string;
+        };
+        ExpenseLineDto: {
+            categoryId: string;
+            name: string;
+            amount: number;
+        };
+        ProfitLossDto: {
+            from: string;
+            to: string;
+            /** @description Bill subtotals less discounts */
+            foodSales: number;
+            serviceCharge: number;
+            deliveryCharge: number;
+            /** @description Credit notes issued in the range */
+            returns: number;
+            netSales: number;
+            /** @description Stock taken out by sales, at average cost */
+            stockUsed: number;
+            grossProfit: number;
+            grossMarginBp: number;
+            waste: number;
+            /** @description Stock missing at counts; negative if found */
+            countLoss: number;
+            partnerCommission: number;
+            expenses: components["schemas"]["ExpenseLineDto"][];
+            expenseTotal: number;
+            netProfit: number;
+            netMarginBp: number;
+            /** @description Sales of dishes with no recipe, whose cost is not counted */
+            uncostedSales: number;
+        };
+        DishMarginDto: {
+            menuItemId: string | null;
+            name: string;
+            categoryId: string | null;
+            category: string | null;
+            quantity: number;
+            /** @description Net of discounts, before charges and VAT */
+            sales: number;
+            /** @description Recipe cost at today average stock cost */
+            cost: number;
+            profit: number;
+            /** @description Cost as a share of sales */
+            foodCostBp: number;
+            /** @description False when some sold portions had no recipe */
+            isCosted: boolean;
+        };
         ChequeDto: {
             id: string;
             /** @enum {string} */
@@ -11254,6 +12301,8 @@ export interface components {
             /** @description Supplier name */
             supplier: string | null;
             purchaseOrderId: string | null;
+            /** @description Its goods received notes */
+            receiptNumbers: number[];
             storeId: string;
             supplierInvoiceNo: string | null;
             customsDeclarationNo: string | null;
@@ -11337,6 +12386,8 @@ export interface components {
             /** @description Leave out for a cash buy at the market */
             supplierId?: string;
             purchaseOrderId?: string;
+            /** @description Goods received notes this bill is for. They hold the stock. */
+            goodsReceiptIds?: string[];
             /** @description Defaults to the branch default store */
             storeId?: string;
             supplierInvoiceNo?: string;
@@ -11372,6 +12423,169 @@ export interface components {
             /** @example Spoiled on arrival */
             note: string;
             lines: components["schemas"]["ItemQuantityDto"][];
+        };
+        /** @enum {string} */
+        PriceRequestStatus: "OPEN" | "ORDERED" | "CLOSED";
+        PriceRequestRowDto: {
+            id: string;
+            number: number;
+            status: components["schemas"]["PriceRequestStatus"];
+            neededOn: string | null;
+            note: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            itemCount: number;
+            quoteCount: number;
+            lowest: number | null;
+        };
+        PriceRequestPageDto: {
+            data: components["schemas"]["PriceRequestRowDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        PriceRequestLineDto: {
+            stockItemId: string;
+            name: string;
+            /** @description Base unit symbol */
+            unit: string;
+            /** @description Thousandths of the base unit */
+            quantity: number;
+        };
+        QuotePriceDto: {
+            stockItemId: string;
+            /** @description Paisa per base unit, before VAT */
+            unitCost: number;
+        };
+        SupplierQuoteDto: {
+            supplierId: string;
+            supplier: string;
+            leadDays: number;
+            creditDays: number;
+            deliveryCharge: number;
+            validUntil: string | null;
+            note: string | null;
+            lines: components["schemas"]["QuotePriceDto"][];
+            /** @description Paisa for what they offer, with delivery */
+            total: number;
+            /** @description Items asked for that they do not offer */
+            missing: number;
+            isLowest: boolean;
+            isChosen: boolean;
+        };
+        PriceRequestDto: {
+            id: string;
+            number: number;
+            status: components["schemas"]["PriceRequestStatus"];
+            neededOn: string | null;
+            note: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            itemCount: number;
+            quoteCount: number;
+            lowest: number | null;
+            chosenReason: string | null;
+            purchaseOrderId: string | null;
+            lines: components["schemas"]["PriceRequestLineDto"][];
+            quotes: components["schemas"]["SupplierQuoteDto"][];
+        };
+        SavePriceRequestDto: {
+            neededOn?: string;
+            note?: string;
+            lines: components["schemas"]["ItemQuantityDto"][];
+        };
+        ChooseQuoteDto: {
+            supplierId: string;
+            /** @description Needed when another quote is lower */
+            reason?: string;
+        };
+        SaveQuoteDto: {
+            /** @description Days from the order to the goods */
+            leadDays: number;
+            /** @description Days they give to pay */
+            creditDays: number;
+            /** @description Paisa */
+            deliveryCharge?: number;
+            validUntil?: string;
+            note?: string;
+            /** @description Leave out what they do not offer */
+            lines: components["schemas"]["QuotePriceDto"][];
+        };
+        /** @enum {string} */
+        GoodsReceiptStatus: "WAITING" | "BILLED" | "CANCELLED";
+        /** @enum {string} */
+        GoodsRejectReason: "DAMAGED" | "SPOILED" | "POOR_QUALITY" | "WRONG_ITEM" | "NOT_ORDERED" | "OTHER";
+        GoodsReceiptLineDto: {
+            stockItemId: string;
+            name: string;
+            /** @description Base unit symbol */
+            unit: string;
+            /** @description Still due on the order */
+            expectedQuantity: number | null;
+            arrivedQuantity: number;
+            /** @description Taken into stock */
+            quantity: number;
+            rejectReason: components["schemas"]["GoodsRejectReason"] | null;
+            rejectNote: string | null;
+            unitCost: number;
+            batchNo: string | null;
+            expiresOn: string | null;
+        };
+        GoodsReceiptDto: {
+            id: string;
+            number: number;
+            status: components["schemas"]["GoodsReceiptStatus"];
+            supplierId: string;
+            supplier: string;
+            storeId: string;
+            store: string;
+            purchaseOrderId: string | null;
+            orderNumber: string | null;
+            purchaseId: string | null;
+            receivedOn: string;
+            deliveryNoteNo: string | null;
+            note: string | null;
+            cancelReason: string | null;
+            receivedBy: string;
+            /** @description Expected cost of what was taken, paisa */
+            value: number;
+            /** @description Something was short, extra or sent back */
+            hasDifferences: boolean;
+            lines: components["schemas"]["GoodsReceiptLineDto"][];
+        };
+        GoodsReceiptPageDto: {
+            data: components["schemas"]["GoodsReceiptDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        ArrivedLineDto: {
+            stockItemId: string;
+            /** @description What was delivered, thousandths */
+            arrivedQuantity: number;
+            /** @description What was taken into stock, thousandths */
+            quantity: number;
+            /** @description Needed when not all of it was taken */
+            rejectReason?: components["schemas"]["GoodsRejectReason"];
+            rejectNote?: string;
+            /** @description Paisa per base unit. Else the order's price, or the average */
+            unitCost?: number;
+            batchNo?: string;
+            expiresOn?: string;
+        };
+        ReceiveGoodsDto: {
+            /** @description Made by the device, so a retry counts once */
+            clientId: string;
+            /** @description Not needed with an order */
+            supplierId?: string;
+            purchaseOrderId?: string;
+            /** @description Defaults to the branch default store */
+            storeId?: string;
+            /** @description Today when left out */
+            receivedOn?: string;
+            /** @description On the supplier's delivery note */
+            deliveryNoteNo?: string;
+            note?: string;
+            lines: components["schemas"]["ArrivedLineDto"][];
+        };
+        CancelReceiptDto: {
+            reason: string;
         };
         TransferEndDto: {
             store: string;
@@ -11451,6 +12665,99 @@ export interface components {
             storeId?: string;
             note?: string;
             lines: components["schemas"]["CountLineInputDto"][];
+        };
+        CurrencyDto: {
+            id: string;
+            code: string;
+            unit: number;
+            /** @description Ten-thousandths of a rupee for the unit: 1335200 is Rs 133.52 */
+            rate: number;
+            /** @description The day that rate was set for */
+            rateOn: string;
+        };
+        CreateCurrencyDto: {
+            /** @example USD */
+            code: string;
+            /** @description How many the rate is for: 100 for INR */
+            unit: number;
+            /** @description Ten-thousandths of a rupee for the unit: 1335200 is Rs 133.52 */
+            rate: number;
+        };
+        SetRateDto: {
+            /** @description Ten-thousandths of a rupee for the unit: 1335200 is Rs 133.52 */
+            rate: number;
+            /** @description Today when left out */
+            on?: string;
+        };
+        HoldingDto: {
+            id: string;
+            accountId: string;
+            name: string;
+            currencyId: string;
+            code: string;
+            /** @description Hundredths of the currency */
+            amount: number;
+            /** @description Paisa carried in the books */
+            value: number;
+            /** @description Paisa at the latest rate */
+            worth: number;
+            lastDay: string | null;
+        };
+        CreateHoldingDto: {
+            currencyId: string;
+            /** @example Dollar notes in the safe */
+            name: string;
+        };
+        /** @enum {string} */
+        ForeignMoveKind: "RECEIVED" | "SPENT" | "REVALUED";
+        ForeignMoveDto: {
+            id: string;
+            holdingId: string;
+            holding: string;
+            code: string;
+            kind: components["schemas"]["ForeignMoveKind"];
+            day: string;
+            /** @description Hundredths, below zero when it left */
+            amount: number;
+            /** @description Paisa it changed the carried value by */
+            value: number;
+            /** @description Paisa earned, below zero when lost */
+            gain: number;
+            rate: number | null;
+            counterAccount: string | null;
+            note: string | null;
+            voidReason: string | null;
+            /** @description The last entry, so it can be undone */
+            isLast: boolean;
+        };
+        ForeignMovePageDto: {
+            data: components["schemas"]["ForeignMoveDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        VoidMoveDto: {
+            reason: string;
+        };
+        MoveMoneyDto: {
+            /** @description Made by the device, so a retry counts once */
+            clientId: string;
+            /** @description Today when left out */
+            on?: string;
+            note?: string;
+            /** @description Hundredths of the currency */
+            amount: number;
+            /** @description Rupees given or received for it, in paisa */
+            worth: number;
+            /** @description Where the rupee side goes: cash, bank, a cost */
+            counterAccountId: string;
+        };
+        RevalueDto: {
+            /** @description Made by the device, so a retry counts once */
+            clientId: string;
+            /** @description Today when left out */
+            on?: string;
+            note?: string;
+            /** @description Ten-thousandths of a rupee for the unit: 1335200 is Rs 133.52 */
+            rate: number;
         };
         DataExportDto: {
             /** @description The password of the owner asking */
@@ -13236,398 +14543,6 @@ export interface components {
         AddedBottleDto: {
             stockItemId: string;
             menuItemId: string;
-        };
-        BranchPaymentDto: {
-            /** @enum {string} */
-            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "DEPOSIT" | "OTHER";
-            /** @description Paisa taken with tips, less refunds */
-            net: number;
-        };
-        BranchRowDto: {
-            bills: number;
-            guests: number;
-            /** @description Paisa before discounts, charges and VAT */
-            gross: number;
-            discount: number;
-            serviceCharge: number;
-            vat: number;
-            /** @description Paisa billed, as in the sales report */
-            net: number;
-            averageBill: number;
-            /** @description Paisa on credit notes */
-            returns: number;
-            returnCount: number;
-            cancelledBills: number;
-            payments: components["schemas"]["BranchPaymentDto"][];
-            branchId: string;
-            name: string;
-            /** @description Share of all sales, in basis points */
-            shareBp: number;
-        };
-        BranchFiguresDto: {
-            bills: number;
-            guests: number;
-            /** @description Paisa before discounts, charges and VAT */
-            gross: number;
-            discount: number;
-            serviceCharge: number;
-            vat: number;
-            /** @description Paisa billed, as in the sales report */
-            net: number;
-            averageBill: number;
-            /** @description Paisa on credit notes */
-            returns: number;
-            returnCount: number;
-            cancelledBills: number;
-            payments: components["schemas"]["BranchPaymentDto"][];
-        };
-        BranchComparisonDto: {
-            from: string;
-            to: string;
-            /** @description The branches the asker reaches, best sales first */
-            branches: components["schemas"]["BranchRowDto"][];
-            total: components["schemas"]["BranchFiguresDto"];
-        };
-        SalesDayDto: {
-            /** @example 2026-12-18 */
-            date: string;
-            bills: number;
-            gross: number;
-            discount: number;
-            serviceCharge: number;
-            vat: number;
-            delivery: number;
-            net: number;
-            guests: number;
-        };
-        SalesSummaryDto: {
-            from: string;
-            to: string;
-            bills: number;
-            gross: number;
-            discount: number;
-            serviceCharge: number;
-            vat: number;
-            net: number;
-            guests: number;
-            averageBill: number;
-            /** @description Credit notes against these days */
-            returns: number;
-            returnCount: number;
-            /** @description Only days with sales */
-            days: components["schemas"]["SalesDayDto"][];
-        };
-        ItemSalesDto: {
-            menuItemId: string | null;
-            name: string;
-            category: string | null;
-            quantity: number;
-            gross: number;
-            discount: number;
-            /** @description After discounts, before charges and VAT */
-            amount: number;
-            complimentary: number;
-            /** @description Share of item sales, basis points */
-            shareBp: number;
-        };
-        CategorySalesDto: {
-            category: string;
-            quantity: number;
-            amount: number;
-        };
-        HourlySalesDto: {
-            /** @description 0 to 23, Kathmandu time */
-            hour: number;
-            bills: number;
-            net: number;
-        };
-        PaymentSalesDto: {
-            paymentMethodId: string;
-            name: string;
-            type: string;
-            amount: number;
-            tips: number;
-            count: number;
-            refunds: number;
-            net: number;
-        };
-        DiscountSalesDto: {
-            source: string;
-            reason: string;
-            givenBy: string;
-            count: number;
-            amount: number;
-        };
-        PartnerSalesDto: {
-            name: string;
-            bills: number;
-            net: number;
-            commission: number;
-        };
-        StaffSalesDto: {
-            userId: string;
-            name: string;
-            billsIssued: number;
-            /** @description Paisa */
-            billedAmount: number;
-            ordersServed: number;
-            /** @description Paisa */
-            servedAmount: number;
-            guestsServed: number;
-            /** @description Paisa, for the waiter or whoever took the payment */
-            tips: number;
-            discountsGiven: number;
-            /** @description Paisa */
-            discountAmount: number;
-            itemsVoided: number;
-            /** @description Paisa */
-            voidedAmount: number;
-        };
-        StockValueRowDto: {
-            stockItemId: string;
-            name: string;
-            category: string | null;
-            unit: string;
-            quantity: number;
-            /** @description Paisa per base unit */
-            avgCost: number;
-            value: number;
-            belowReorder: boolean;
-        };
-        StockValuationDto: {
-            total: number;
-            items: components["schemas"]["StockValueRowDto"][];
-        };
-        StockUseRowDto: {
-            stockItemId: string;
-            name: string;
-            unit: string;
-            /** @description Used by sales, less reversals */
-            used: number;
-            usedValue: number;
-            wasted: number;
-            wasteValue: number;
-            /** @description Bought, less returns to suppliers */
-            bought: number;
-            boughtValue: number;
-        };
-        StockConsumptionDto: {
-            from: string;
-            to: string;
-            /** @description Cost of stock used by sales */
-            saleCost: number;
-            wasteCost: number;
-            /** @description Item sales after discounts */
-            netSales: number;
-            /** @description Sale cost against net sales, basis points */
-            foodCostBp: number;
-            items: components["schemas"]["StockUseRowDto"][];
-        };
-        StockVarianceRowDto: {
-            stockItemId: string;
-            name: string;
-            unit: string;
-            /** @description What the recipes say sales and prep used */
-            expected: number;
-            expectedValue: number;
-            /** @description Written off as waste by staff */
-            wasted: number;
-            wasteValue: number;
-            /** @description Gone with no record, found by counting; below zero is extra */
-            missing: number;
-            missingValue: number;
-            /** @description Expected, wasted and missing together */
-            actual: number;
-            /** @description Counted at least once in these days */
-            isCounted: boolean;
-        };
-        StockVarianceDto: {
-            from: string;
-            to: string;
-            expectedValue: number;
-            wasteValue: number;
-            /** @description Cost of stock gone with no record */
-            missingValue: number;
-            /** @description Cost of stock counted above the records */
-            extraValue: number;
-            /** @description Used items nobody counted in these days */
-            uncounted: number;
-            items: components["schemas"]["StockVarianceRowDto"][];
-        };
-        WasteByReasonDto: {
-            /** @enum {string} */
-            reason: "SPOILED" | "EXPIRED" | "BURNT" | "SPILLED" | "CANCELLED_ORDER" | "STAFF_MEAL" | "COMPLIMENTARY" | "OTHER";
-            value: number;
-            /** @description Times waste was written down */
-            entries: number;
-        };
-        WasteByPersonDto: {
-            userId: string;
-            name: string;
-            value: number;
-            entries: number;
-        };
-        WasteItemDto: {
-            stockItemId: string;
-            name: string;
-            unit: string;
-            /** @enum {string} */
-            reason: "SPOILED" | "EXPIRED" | "BURNT" | "SPILLED" | "CANCELLED_ORDER" | "STAFF_MEAL" | "COMPLIMENTARY" | "OTHER";
-            quantity: number;
-            value: number;
-        };
-        StockWasteDto: {
-            from: string;
-            to: string;
-            value: number;
-            reasons: components["schemas"]["WasteByReasonDto"][];
-            people: components["schemas"]["WasteByPersonDto"][];
-            items: components["schemas"]["WasteItemDto"][];
-        };
-        SalesBookRowDto: {
-            branch: string;
-            date: string;
-            dateBs: string;
-            invoiceNo: string;
-            invoiceType: string;
-            buyerName: string;
-            buyerPan: string;
-            totalSales: number;
-            nonTaxable: number;
-            taxable: number;
-            vat: number;
-            status: string;
-        };
-        ReturnsBookRowDto: {
-            branch: string;
-            date: string;
-            dateBs: string;
-            creditNoteNo: string;
-            againstInvoice: string;
-            buyerName: string;
-            buyerPan: string;
-            total: number;
-            taxable: number;
-            vat: number;
-            reason: string;
-        };
-        /**
-         * @description Returns to a supplier carry negative amounts
-         * @enum {string}
-         */
-        PurchaseBookKind: "PURCHASE" | "EXPENSE" | "ASSET" | "RETURN";
-        PurchaseBookRowDto: {
-            /** @description Returns to a supplier carry negative amounts */
-            kind: components["schemas"]["PurchaseBookKind"];
-            branch: string;
-            date: string;
-            dateBs: string;
-            supplierInvoiceNo: string;
-            /** @description Pragyapan patra number, empty unless imported */
-            customsDeclarationNo: string;
-            /** @description Goes in the import columns of Annex 8 */
-            isImport: boolean;
-            supplierName: string;
-            supplierPan: string;
-            totalPurchase: number;
-            nonTaxable: number;
-            taxable: number;
-            vat: number;
-        };
-        VatSummaryDto: {
-            from: string;
-            to: string;
-            taxableSales: number;
-            exemptSales: number;
-            salesReturns: number;
-            outputVat: number;
-            taxablePurchases: number;
-            inputVat: number;
-            /** @description Negative when input VAT is larger */
-            vatPayable: number;
-        };
-        /** @enum {string} */
-        CbmsStatus: "NOT_REQUIRED" | "PENDING" | "SYNCED" | "FAILED";
-        MaterializedViewRowDto: {
-            branch: string;
-            /** @example 2083/84 */
-            fiscalYear: string;
-            billNo: string;
-            customerName: string;
-            customerPan: string;
-            billDate: string;
-            billDateBs: string;
-            /** @description Before discounts, service and delivery */
-            amount: number;
-            discount: number;
-            taxableAmount: number;
-            taxAmount: number;
-            totalAmount: number;
-            syncStatus: components["schemas"]["CbmsStatus"];
-            isSyncedWithIrd: boolean;
-            isBillPrinted: boolean;
-            /** @description False once a credit note cancels it */
-            isBillActive: boolean;
-            /** @description First print */
-            printedAt: string | null;
-            enteredBy: string;
-            /** @description Who printed it first; empty if never */
-            printedBy: string;
-            /** @description Copies come after the first print */
-            printCount: number;
-            /** @description False for a bill made on a till offline */
-            isRealtime: boolean;
-            /** @description Methods it was paid by, in order */
-            paymentMethod: string;
-            /** @description VAT given back by credit notes against it */
-            vatRefundAmount: number;
-            /** @description Wallet, card or bank references */
-            transactionId: string;
-        };
-        ExpenseLineDto: {
-            categoryId: string;
-            name: string;
-            amount: number;
-        };
-        ProfitLossDto: {
-            from: string;
-            to: string;
-            /** @description Bill subtotals less discounts */
-            foodSales: number;
-            serviceCharge: number;
-            deliveryCharge: number;
-            /** @description Credit notes issued in the range */
-            returns: number;
-            netSales: number;
-            /** @description Stock taken out by sales, at average cost */
-            stockUsed: number;
-            grossProfit: number;
-            grossMarginBp: number;
-            waste: number;
-            /** @description Stock missing at counts; negative if found */
-            countLoss: number;
-            partnerCommission: number;
-            expenses: components["schemas"]["ExpenseLineDto"][];
-            expenseTotal: number;
-            netProfit: number;
-            netMarginBp: number;
-            /** @description Sales of dishes with no recipe, whose cost is not counted */
-            uncostedSales: number;
-        };
-        DishMarginDto: {
-            menuItemId: string | null;
-            name: string;
-            category: string | null;
-            quantity: number;
-            /** @description Net of discounts, before charges and VAT */
-            sales: number;
-            /** @description Recipe cost at today average stock cost */
-            cost: number;
-            profit: number;
-            /** @description Cost as a share of sales */
-            foodCostBp: number;
-            /** @description False when some sold portions had no recipe */
-            isCosted: boolean;
         };
         LibraryIngredientDto: {
             name: string;
@@ -16447,6 +17362,119 @@ export interface operations {
         requestBody?: never;
         responses: {
             204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    StaffDocumentsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                staffId?: string;
+                /** @description Only what has ended or ends within 30 days */
+                isEnding?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StaffDocumentPageDto"];
+                };
+            };
+        };
+    };
+    StaffDocumentsController_add: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddStaffDocumentDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StaffDocumentDto"];
+                };
+            };
+        };
+    };
+    StaffDocumentsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveStaffDocumentDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StaffDocumentDto"];
+                };
+            };
+        };
+    };
+    StaffDocumentsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    StaffDocumentsController_file: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                fileId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -20974,6 +22002,836 @@ export interface operations {
             };
         };
     };
+    BudgetsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BudgetSummaryDto"][];
+                };
+            };
+        };
+    };
+    BudgetsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateBudgetDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BudgetDto"];
+                };
+            };
+        };
+    };
+    BudgetsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BudgetDto"];
+                };
+            };
+        };
+    };
+    BudgetsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    BudgetsController_report: {
+        parameters: {
+            query?: {
+                /** @description Month of the fiscal year, 1 first */
+                fromMonth?: number;
+                /** @description The last month, 12 when left out */
+                toMonth?: number;
+            };
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BudgetReportDto"];
+                };
+            };
+        };
+    };
+    BudgetsController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveBudgetDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BudgetDto"];
+                };
+            };
+        };
+    };
+    DepartmentsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DepartmentDto"][];
+                };
+            };
+        };
+    };
+    DepartmentsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveDepartmentDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DepartmentDto"];
+                };
+            };
+        };
+    };
+    DepartmentsController_profit: {
+        parameters: {
+            query?: {
+                /** @description Defaults the range to this year */
+                fiscalYearId?: string;
+                /** @description Defaults to the fiscal year start */
+                from?: string;
+                /** @description Defaults to today */
+                to?: string;
+                branchId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DepartmentProfitDto"];
+                };
+            };
+        };
+    };
+    DepartmentsController_listRules: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DepartmentRuleDto"][];
+                };
+            };
+        };
+    };
+    DepartmentsController_saveRule: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                accountId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveRuleDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DepartmentRuleDto"];
+                };
+            };
+        };
+    };
+    DepartmentsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    DepartmentsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveDepartmentDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DepartmentDto"];
+                };
+            };
+        };
+    };
+    BranchReportsController_compare: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchComparisonDto"];
+                };
+            };
+        };
+    };
+    ReportsController_summary: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SalesSummaryDto"];
+                    "text/csv": components["schemas"]["SalesSummaryDto"];
+                };
+            };
+        };
+    };
+    ReportsController_items: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ItemSalesDto"][];
+                    "text/csv": components["schemas"]["ItemSalesDto"][];
+                };
+            };
+        };
+    };
+    ReportsController_categories: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CategorySalesDto"][];
+                    "text/csv": components["schemas"]["CategorySalesDto"][];
+                };
+            };
+        };
+    };
+    ReportsController_hourly: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HourlySalesDto"][];
+                    "text/csv": components["schemas"]["HourlySalesDto"][];
+                };
+            };
+        };
+    };
+    ReportsController_payments: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PaymentSalesDto"][];
+                    "text/csv": components["schemas"]["PaymentSalesDto"][];
+                };
+            };
+        };
+    };
+    ReportsController_discounts: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscountSalesDto"][];
+                    "text/csv": components["schemas"]["DiscountSalesDto"][];
+                };
+            };
+        };
+    };
+    ReportsController_partners: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PartnerSalesDto"][];
+                    "text/csv": components["schemas"]["PartnerSalesDto"][];
+                };
+            };
+        };
+    };
+    ReportsController_staffReport: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StaffSalesDto"][];
+                    "text/csv": components["schemas"]["StaffSalesDto"][];
+                };
+            };
+        };
+    };
+    ReportsController_valuation: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+                storeId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockValuationDto"];
+                    "text/csv": components["schemas"]["StockValuationDto"];
+                };
+            };
+        };
+    };
+    ReportsController_consumption: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockConsumptionDto"];
+                    "text/csv": components["schemas"]["StockConsumptionDto"];
+                };
+            };
+        };
+    };
+    ReportsController_variance: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockVarianceDto"];
+                    "text/csv": components["schemas"]["StockVarianceDto"];
+                };
+            };
+        };
+    };
+    ReportsController_waste: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockWasteDto"];
+                    "text/csv": components["schemas"]["StockWasteDto"];
+                };
+            };
+        };
+    };
+    IrdBooksController_salesBook: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+                /** @description Defaults to the signed-in branch */
+                branchId?: string;
+                /** @description Every branch, for someone who reaches them all */
+                isWholeBusiness?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SalesBookRowDto"][];
+                    "text/csv": components["schemas"]["SalesBookRowDto"][];
+                };
+            };
+        };
+    };
+    IrdBooksController_returnsBook: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+                /** @description Defaults to the signed-in branch */
+                branchId?: string;
+                /** @description Every branch, for someone who reaches them all */
+                isWholeBusiness?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReturnsBookRowDto"][];
+                    "text/csv": components["schemas"]["ReturnsBookRowDto"][];
+                };
+            };
+        };
+    };
+    IrdBooksController_purchaseBook: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+                /** @description Defaults to the signed-in branch */
+                branchId?: string;
+                /** @description Every branch, for someone who reaches them all */
+                isWholeBusiness?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PurchaseBookRowDto"][];
+                    "text/csv": components["schemas"]["PurchaseBookRowDto"][];
+                };
+            };
+        };
+    };
+    IrdBooksController_vatSummary: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+                /** @description Defaults to the signed-in branch */
+                branchId?: string;
+                /** @description Every branch, for someone who reaches them all */
+                isWholeBusiness?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["VatSummaryDto"];
+                    "text/csv": components["schemas"]["VatSummaryDto"];
+                };
+            };
+        };
+    };
+    IrdBooksController_materializedView: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+                /** @description Defaults to the signed-in branch */
+                branchId?: string;
+                /** @description Every branch, for someone who reaches them all */
+                isWholeBusiness?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MaterializedViewRowDto"][];
+                    "text/csv": components["schemas"]["MaterializedViewRowDto"][];
+                };
+            };
+        };
+    };
+    ProfitReportsController_profitLoss: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProfitLossDto"];
+                    "text/csv": components["schemas"]["ProfitLossDto"];
+                };
+            };
+        };
+    };
+    ProfitReportsController_margins: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DishMarginDto"][];
+                    "text/csv": components["schemas"]["DishMarginDto"][];
+                };
+            };
+        };
+    };
     ChequesController_list: {
         parameters: {
             query?: {
@@ -22079,6 +23937,287 @@ export interface operations {
             };
         };
     };
+    PriceRequestsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                status?: components["schemas"]["PriceRequestStatus"];
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceRequestPageDto"];
+                };
+            };
+        };
+    };
+    PriceRequestsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SavePriceRequestDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceRequestDto"];
+                };
+            };
+        };
+    };
+    PriceRequestsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceRequestDto"];
+                };
+            };
+        };
+    };
+    PriceRequestsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SavePriceRequestDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceRequestDto"];
+                };
+            };
+        };
+    };
+    PriceRequestsController_close: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceRequestDto"];
+                };
+            };
+        };
+    };
+    PriceRequestsController_choose: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ChooseQuoteDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceRequestDto"];
+                };
+            };
+        };
+    };
+    PriceRequestsController_saveQuote: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                supplierId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveQuoteDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceRequestDto"];
+                };
+            };
+        };
+    };
+    PriceRequestsController_removeQuote: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+                supplierId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceRequestDto"];
+                };
+            };
+        };
+    };
+    GoodsReceiptsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                status?: components["schemas"]["GoodsReceiptStatus"];
+                supplierId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GoodsReceiptPageDto"];
+                };
+            };
+        };
+    };
+    GoodsReceiptsController_receive: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReceiveGoodsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GoodsReceiptDto"];
+                };
+            };
+        };
+    };
+    GoodsReceiptsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GoodsReceiptDto"];
+                };
+            };
+        };
+    };
+    GoodsReceiptsController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelReceiptDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GoodsReceiptDto"];
+                };
+            };
+        };
+    };
     StockControlController_listTransfers: {
         parameters: {
             query?: never;
@@ -22291,6 +24430,258 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["StockCountDto"];
+                };
+            };
+        };
+    };
+    CurrenciesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CurrencyDto"][];
+                };
+            };
+        };
+    };
+    CurrenciesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateCurrencyDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CurrencyDto"];
+                };
+            };
+        };
+    };
+    CurrenciesController_setRate: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetRateDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CurrencyDto"];
+                };
+            };
+        };
+    };
+    CurrenciesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ForeignAccountsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HoldingDto"][];
+                };
+            };
+        };
+    };
+    ForeignAccountsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateHoldingDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HoldingDto"];
+                };
+            };
+        };
+    };
+    ForeignAccountsController_entries: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                holdingId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForeignMovePageDto"];
+                };
+            };
+        };
+    };
+    ForeignAccountsController_void: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["VoidMoveDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForeignMoveDto"];
+                };
+            };
+        };
+    };
+    ForeignAccountsController_receive: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["MoveMoneyDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForeignMoveDto"];
+                };
+            };
+        };
+    };
+    ForeignAccountsController_spend: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["MoveMoneyDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForeignMoveDto"];
+                };
+            };
+        };
+    };
+    ForeignAccountsController_revalue: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RevalueDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForeignMoveDto"];
                 };
             };
         };
@@ -25587,546 +27978,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["AddedBottleDto"];
-                };
-            };
-        };
-    };
-    BranchReportsController_compare: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BranchComparisonDto"];
-                };
-            };
-        };
-    };
-    ReportsController_summary: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SalesSummaryDto"];
-                    "text/csv": components["schemas"]["SalesSummaryDto"];
-                };
-            };
-        };
-    };
-    ReportsController_items: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ItemSalesDto"][];
-                    "text/csv": components["schemas"]["ItemSalesDto"][];
-                };
-            };
-        };
-    };
-    ReportsController_categories: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CategorySalesDto"][];
-                    "text/csv": components["schemas"]["CategorySalesDto"][];
-                };
-            };
-        };
-    };
-    ReportsController_hourly: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["HourlySalesDto"][];
-                    "text/csv": components["schemas"]["HourlySalesDto"][];
-                };
-            };
-        };
-    };
-    ReportsController_payments: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PaymentSalesDto"][];
-                    "text/csv": components["schemas"]["PaymentSalesDto"][];
-                };
-            };
-        };
-    };
-    ReportsController_discounts: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DiscountSalesDto"][];
-                    "text/csv": components["schemas"]["DiscountSalesDto"][];
-                };
-            };
-        };
-    };
-    ReportsController_partners: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PartnerSalesDto"][];
-                    "text/csv": components["schemas"]["PartnerSalesDto"][];
-                };
-            };
-        };
-    };
-    ReportsController_staffReport: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StaffSalesDto"][];
-                    "text/csv": components["schemas"]["StaffSalesDto"][];
-                };
-            };
-        };
-    };
-    ReportsController_valuation: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-                storeId?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockValuationDto"];
-                    "text/csv": components["schemas"]["StockValuationDto"];
-                };
-            };
-        };
-    };
-    ReportsController_consumption: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockConsumptionDto"];
-                    "text/csv": components["schemas"]["StockConsumptionDto"];
-                };
-            };
-        };
-    };
-    ReportsController_variance: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockVarianceDto"];
-                    "text/csv": components["schemas"]["StockVarianceDto"];
-                };
-            };
-        };
-    };
-    ReportsController_waste: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockWasteDto"];
-                    "text/csv": components["schemas"]["StockWasteDto"];
-                };
-            };
-        };
-    };
-    IrdBooksController_salesBook: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-                /** @description Defaults to the signed-in branch */
-                branchId?: string;
-                /** @description Every branch, for someone who reaches them all */
-                isWholeBusiness?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SalesBookRowDto"][];
-                    "text/csv": components["schemas"]["SalesBookRowDto"][];
-                };
-            };
-        };
-    };
-    IrdBooksController_returnsBook: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-                /** @description Defaults to the signed-in branch */
-                branchId?: string;
-                /** @description Every branch, for someone who reaches them all */
-                isWholeBusiness?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReturnsBookRowDto"][];
-                    "text/csv": components["schemas"]["ReturnsBookRowDto"][];
-                };
-            };
-        };
-    };
-    IrdBooksController_purchaseBook: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-                /** @description Defaults to the signed-in branch */
-                branchId?: string;
-                /** @description Every branch, for someone who reaches them all */
-                isWholeBusiness?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PurchaseBookRowDto"][];
-                    "text/csv": components["schemas"]["PurchaseBookRowDto"][];
-                };
-            };
-        };
-    };
-    IrdBooksController_vatSummary: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-                /** @description Defaults to the signed-in branch */
-                branchId?: string;
-                /** @description Every branch, for someone who reaches them all */
-                isWholeBusiness?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["VatSummaryDto"];
-                    "text/csv": components["schemas"]["VatSummaryDto"];
-                };
-            };
-        };
-    };
-    IrdBooksController_materializedView: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-                /** @description Defaults to the signed-in branch */
-                branchId?: string;
-                /** @description Every branch, for someone who reaches them all */
-                isWholeBusiness?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MaterializedViewRowDto"][];
-                    "text/csv": components["schemas"]["MaterializedViewRowDto"][];
-                };
-            };
-        };
-    };
-    ProfitReportsController_profitLoss: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ProfitLossDto"];
-                    "text/csv": components["schemas"]["ProfitLossDto"];
-                };
-            };
-        };
-    };
-    ProfitReportsController_margins: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DishMarginDto"][];
-                    "text/csv": components["schemas"]["DishMarginDto"][];
                 };
             };
         };
