@@ -53,8 +53,8 @@ describe('booking form', () => {
   });
 
   it('starts a new booking on the chosen day with no deposit', () => {
-    const values = toBookingValues(null, '2026-12-25');
-    expect(values).toMatchObject({ date: '2026-12-25', time: '19:00', deposit: '' });
+    const values = toBookingValues(null, '2030-12-25');
+    expect(values).toMatchObject({ date: '2030-12-25', time: '19:00', deposit: '' });
     expect(
       toBookingInput(
         bookingSchema.parse({ ...values, guestName: 'Ram', guestPhone: '+9779800000000' }),
