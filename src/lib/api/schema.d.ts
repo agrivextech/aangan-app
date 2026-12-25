@@ -3012,6 +3012,86 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/data-export": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["DataExportController_send"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/account-closure": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["AccountClosureController_get"];
+        put?: never;
+        post: operations["AccountClosureController_request"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/account-closure/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["AccountClosureController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/closure": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ClosureDeskController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/closure/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ClosureDeskController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/order-board": {
         parameters: {
             query?: never;
@@ -9936,6 +10016,45 @@ export interface components {
             /** @description Kept inside the team */
             isNote?: boolean;
         };
+        DataExportDto: {
+            /** @description The password of the owner asking */
+            password: string;
+            sections: ("setup" | "menu" | "sales" | "customers" | "stock" | "money" | "accounting" | "staff" | "activity" | "files")[];
+        };
+        ClosureDto: {
+            reason: string;
+            requestedBy: string;
+            /** Format: date-time */
+            requestedAt: string;
+            /** Format: date-time */
+            closesAt: string;
+            /**
+             * Format: date-time
+             * @description Records are kept at least until then
+             */
+            keepUntil: string;
+        };
+        ClosureStateDto: {
+            current: components["schemas"]["ClosureDto"] | null;
+            /** @description Days between asking and closing */
+            noticeDays: number;
+            /** @description Years the records stay after closing */
+            keepYears: number;
+            /** @description Orders not yet paid or cancelled */
+            openOrders: number;
+            /** @description Bills and credit notes IRD does not have yet */
+            waitingForIrd: number;
+            /** @description Aangan invoices still to pay */
+            unpaidInvoices: number;
+        };
+        RequestClosureDto: {
+            reason: string;
+            /** @description The password of the owner asking */
+            password: string;
+        };
+        CancelClosureDto: {
+            reason: string;
+        };
         OrderBoardLinkDto: {
             /** @description Opens the screen; anyone holding it can look */
             token: string;
@@ -13649,6 +13768,11 @@ export interface components {
             currentPeriodEnd: string;
             /** Format: date-time */
             cancelledAt: string | null;
+            /**
+             * Format: date-time
+             * @description When the account closes, if the owner asked for that
+             */
+            closesAt: string | null;
             usage: components["schemas"]["UsageDto"];
             invoices: components["schemas"]["SubscriptionInvoiceDto"][];
         };
@@ -19567,6 +19691,140 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    DataExportController_send: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DataExportDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/zip": string;
+                };
+            };
+        };
+    };
+    AccountClosureController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ClosureStateDto"];
+                };
+            };
+        };
+    };
+    AccountClosureController_request: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RequestClosureDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ClosureStateDto"];
+                };
+            };
+        };
+    };
+    AccountClosureController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelClosureDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ClosureStateDto"];
+                };
+            };
+        };
+    };
+    ClosureDeskController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ClosureStateDto"];
+                };
+            };
+        };
+    };
+    ClosureDeskController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelClosureDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ClosureStateDto"];
+                };
             };
         };
     };

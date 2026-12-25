@@ -217,7 +217,9 @@
     "PUNCH_PLACE_FAKE": "An app on this phone is making up its location. Turn that off and try again.",
     "LOCATION_DENIED": "Allow location for Aangan in this phone's settings, so it can tell that you are at the café.",
     "WIFI_NOT_FOUND": "This phone is not on Wi-Fi, or its location is off. Turn both on and try again.",
-    "PHONE_LOCK_NEEDED": "Add a fingerprint, face or PIN in this phone's settings first."
+    "PHONE_LOCK_NEEDED": "Add a fingerprint, face or PIN in this phone's settings first.",
+    "ACCOUNT_CLOSED": "This café has closed its Aangan account. Only its owner can sign in, to get the records.",
+    "OWNER_ONLY": "Only an owner can do this."
   },
   "form": {
     "required": "Fill this in.",
@@ -1262,7 +1264,8 @@
       "account_new_device": "New sign-in",
       "attendance_new_phone": "New phone",
       "report_daily": "Daily summary",
-      "support_reply": "Answer from Aangan"
+      "support_reply": "Answer from Aangan",
+      "account_closing": "Account closing"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {
