@@ -47,6 +47,10 @@ Alerts reach a closed app through Firebase. Without it everything else works and
 
 Each phone picks its alerts under More. Kitchen tickets start off for people who also take orders, and everything else starts on. With the app open, guests waiting, food ready, new kitchen tickets, web orders and web bookings chime and show a message instead.
 
+## Hotels
+
+Once a branch turns its hotel on, More shows what the person may use: the front desk (who comes and goes today, check-in, guest requests), rooms to clean, and repairs with photos. A bill can be charged to a guest's room. Check-in works here when the booking is confirmed, a room is given and ready, and the ID is known; anything else is done in the back office, and the app says so.
+
 ## Receipt printers
 
 The app prints to an ESC/POS receipt printer over Wi-Fi, cable or Bluetooth. Each phone keeps its own printer under More, Receipt printer. The code that talks to the printer is Kotlin, in `modules/receipt-printer`.
