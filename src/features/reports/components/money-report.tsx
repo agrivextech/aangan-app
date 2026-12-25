@@ -41,7 +41,7 @@ function PaymentRows({ range }: { range: ReportRange }) {
   );
 }
 
-const SOURCES = ['MANUAL', 'PROMOTION', 'COUPON', 'LOYALTY'] as const;
+const SOURCES = ['MANUAL', 'PROMOTION', 'COUPON', 'LOYALTY', 'MEMBERSHIP'] as const;
 
 function DiscountRows({ range }: { range: ReportRange }) {
   const t = useTranslations('reports.sales.discounts');

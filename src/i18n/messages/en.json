@@ -219,7 +219,10 @@
     "WIFI_NOT_FOUND": "This phone is not on Wi-Fi, or its location is off. Turn both on and try again.",
     "PHONE_LOCK_NEEDED": "Add a fingerprint, face or PIN in this phone's settings first.",
     "ACCOUNT_CLOSED": "This café has closed its Aangan account. Only its owner can sign in, to get the records.",
-    "OWNER_ONLY": "Only an owner can do this."
+    "OWNER_ONLY": "Only an owner can do this.",
+    "MEMBERSHIP_NEEDS_CUSTOMER": "Choose the customer first; a membership belongs to someone.",
+    "MEMBERSHIP_USED_TODAY": "This membership was just used up for today. Try again to bill without it.",
+    "COUPON_NOT_INVITED": "This coupon is only for the customers it was sent to."
   },
   "form": {
     "required": "Fill this in.",
@@ -545,7 +548,8 @@
         "MANUAL": "Discount",
         "PROMOTION": "Offer",
         "COUPON": "Coupon",
-        "LOYALTY": "Points"
+        "LOYALTY": "Points",
+        "MEMBERSHIP": "Membership"
       },
       "issuedHint": "The bill is issued, so it can't be changed here. Corrections go through a credit note in the back office."
     },
@@ -1990,7 +1994,8 @@
           "MANUAL": "Given at the till",
           "PROMOTION": "Promotion",
           "COUPON": "Coupon",
-          "LOYALTY": "Loyalty points"
+          "LOYALTY": "Loyalty points",
+          "MEMBERSHIP": "Membership"
         }
       },
       "partners": {
