@@ -18,21 +18,27 @@ interface SummarySheetProps {
 
 const NOON = 12 * 60;
 
-/** Each choice is saved as it is made. */
-export function SummarySheet({ saved, isOpen, onClose }: SummarySheetProps) {
+function useChange(choice: DailySummary) {
   const t = useTranslations('dailySummary');
   const { run } = useMutationFeedback();
   const save = useSaveDailySummary();
-  const { canMail, ...choice } = saved;
   const change = (next: Partial<DailySummary>) =>
     void run(save.mutateAsync({ ...choice, ...next }), t('saved'));
+  return { change, isSaving: save.isPending };
+}
+
+/** Each choice is saved as it is made. */
+export function SummarySheet({ saved, isOpen, onClose }: SummarySheetProps) {
+  const t = useTranslations('dailySummary');
+  const { canMail, ...choice } = saved;
+  const { change, isSaving } = useChange(choice);
   return (
     <Sheet title={t('title')} description={t('hint')} isOpen={isOpen} onClose={onClose}>
       <Stack gap={3}>
         <CheckRow
           label={t('isOn')}
           isChecked={choice.isOn}
-          isDisabled={save.isPending}
+          isDisabled={isSaving}
           onChange={(next) => change({ isOn: next })}
         />
         {choice.isOn ? (
@@ -49,7 +55,7 @@ export function SummarySheet({ saved, isOpen, onClose }: SummarySheetProps) {
               <CheckRow
                 label={t('isMailed')}
                 isChecked={choice.isMailed}
-                isDisabled={save.isPending}
+                isDisabled={isSaving}
                 onChange={(next) => change({ isMailed: next })}
               />
             ) : null}
