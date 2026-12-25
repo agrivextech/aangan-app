@@ -1269,7 +1269,8 @@
       "attendance_new_phone": "New phone",
       "report_daily": "Daily summary",
       "support_reply": "Answer from Aangan",
-      "account_closing": "Account closing"
+      "account_closing": "Account closing",
+      "cheque_due": "Cheque due"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {
