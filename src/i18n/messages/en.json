@@ -362,7 +362,8 @@
       "allSubMenus": "Whole menu",
       "scanUnknown": "No item has the barcode {code}.",
       "scanSoldOut": "{name} is sold out.",
-      "left": "{count} left"
+      "left": "{count} left",
+      "perKilo": "per kg"
     },
     "item": {
       "size": "Size",
@@ -375,7 +376,8 @@
       "less": "One fewer",
       "more": "One more",
       "add": "Add for {amount}",
-      "soldOut": "Sold out"
+      "soldOut": "Sold out",
+      "weight": "Weight (kg)"
     },
     "ticket": {
       "title": "Order",

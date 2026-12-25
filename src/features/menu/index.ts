@@ -9,6 +9,7 @@ export {
   sellingCategories,
   sellingSubMenus,
 } from './lib/menu-filter';
+export { findByScaleLabel, parseKilos, priceOfWeight, toKilos } from './lib/weight';
 export type {
   Addon,
   AddonGroup,

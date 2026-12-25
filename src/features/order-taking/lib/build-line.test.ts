@@ -35,4 +35,11 @@ describe('buildLine', () => {
     const line = buildLine({ item: { ...latte, variants: [] }, addons: [], quantity: 1 });
     expect(line).toMatchObject({ name: 'Cafe Latte', unitPrice: 24000, variantId: undefined });
   });
+
+  it('works out the price of a weight and names it', () => {
+    const item = { ...latte, isByWeight: true };
+    expect(
+      buildLine({ item, variant: latte.variants[0], addons: [], quantity: 1, grams: 250 }),
+    ).toMatchObject({ name: 'Cafe Latte (Large) 0.250 kg', unitPrice: 7250, grams: 250 });
+  });
 });

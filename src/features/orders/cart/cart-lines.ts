@@ -26,6 +26,8 @@ export interface CartLine {
   /** Only on combos. */
   parts?: CartPart[];
   quantity: number;
+  /** Weight of one, for a dish sold by weight; the price and name have it already. */
+  grams?: number;
   note?: string;
   /** Missing means the first course, which cooks at once. Later ones are held. */
   course?: number;
@@ -65,6 +67,7 @@ function sameAs(a: CartLine, b: CartLine): boolean {
   return (
     a.menuItemId === b.menuItemId &&
     a.variantId === b.variantId &&
+    a.grams === b.grams &&
     (a.note ?? '') === (b.note ?? '') &&
     courseOf(a) === courseOf(b) &&
     addons(a) === addons(b)
@@ -104,6 +107,7 @@ export function toLineInput(line: CartLine): LineInput {
     menuItemId: line.menuItemId,
     variantId: line.variantId,
     quantity: line.quantity,
+    grams: line.grams,
     note: line.note,
     course: courseOf(line),
     hold: isHeld(line),
