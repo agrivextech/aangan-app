@@ -436,6 +436,86 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/platform/logs": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PlatformLogController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/settings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DeskSettingsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/settings/{key}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["DeskSettingsController_save"];
+        post?: never;
+        delete: operations["DeskSettingsController_clear"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/settings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["OwnSettingsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/settings/{key}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["OwnSettingsController_save"];
+        post?: never;
+        delete: operations["OwnSettingsController_clear"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/accounting/accounts": {
         parameters: {
             query?: never;
@@ -1122,6 +1202,86 @@ export interface paths {
         options?: never;
         head?: never;
         patch: operations["BusinessController_update"];
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PlatformController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["BusinessControlController_edit"];
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/suspend": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BusinessControlController_suspend"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/reactivate": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BusinessControlController_reactivate"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/limits": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["BusinessControlController_saveLimits"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/sign-out": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BusinessControlController_signOut"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
         trace?: never;
     };
     "/v1/branches": {
@@ -4797,7 +4957,7 @@ export interface paths {
         };
         get: operations["ClosureDeskController_get"];
         put?: never;
-        post?: never;
+        post: operations["ClosureDeskController_close"];
         delete?: never;
         options?: never;
         head?: never;
@@ -9748,22 +9908,6 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/v1/platform/businesses/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["PlatformController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/v1/platform/businesses/{id}/subscription": {
         parameters: {
             query?: never;
@@ -9874,6 +10018,22 @@ export interface paths {
         options?: never;
         head?: never;
         patch: operations["PlatformController_updatePlan"];
+        trace?: never;
+    };
+    "/v1/platform/auth/password": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PlatformCodeController_changePassword"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
         trace?: never;
     };
     "/v1/platform/auth/code": {
@@ -9998,6 +10158,166 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["ProblemsController_report"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/team": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["TeamController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/team/invites": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["TeamController_invite"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/team/invites/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["TeamController_cancel"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/team/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["TeamController_update"];
+        trace?: never;
+    };
+    "/v1/platform/team/{id}/link": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["TeamController_link"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/team/{id}/code-off": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["TeamController_codeOff"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/team/{id}/sign-out": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["TeamController_signOut"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/roles": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DeskRolesController_list"];
+        put?: never;
+        post: operations["DeskRolesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/roles/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["DeskRolesController_update"];
+        post?: never;
+        delete: operations["DeskRolesController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/join": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["JoinController_join"];
         delete?: never;
         options?: never;
         head?: never;
@@ -10217,6 +10537,8 @@ export interface components {
             userName?: string | null;
             branchName?: string | null;
             deviceName?: string | null;
+            /** @description Who from Aangan's team did it, instead of a user */
+            aanganName?: string | null;
             before?: {
                 [key: string]: unknown;
             };
@@ -10234,6 +10556,75 @@ export interface components {
         AuditLogPageDto: {
             data: components["schemas"]["AuditLogDto"][];
             meta: components["schemas"]["PageMetaDto"];
+        };
+        PlatformLogDto: {
+            id: string;
+            action: string;
+            entity: string;
+            entityId: string;
+            adminId: string;
+            adminName: string;
+            businessId?: string | null;
+            businessName?: string | null;
+            reason?: string | null;
+            before?: {
+                [key: string]: unknown;
+            };
+            after?: {
+                [key: string]: unknown;
+            };
+            ipAddress?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        PlatformLogPageDto: {
+            data: components["schemas"]["PlatformLogDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        /** @enum {string} */
+        SettingLevel: "PLATFORM" | "PLAN" | "BUSINESS" | "BRANCH";
+        DeskSettingDto: {
+            /** @enum {string} */
+            key: "plan.trialDays" | "plan.invoiceDueDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders";
+            /** @enum {string} */
+            unit: "days" | "minutes" | "count";
+            builtIn: number;
+            min: number;
+            max: number;
+            /** @description The value in use here */
+            value: number;
+            /** @description Where the value comes from; null for the built-in one */
+            source?: components["schemas"]["SettingLevel"] | null;
+            lockedAt?: components["schemas"]["SettingLevel"] | null;
+            /** @description Places below that set their own value */
+            changedBelow: number;
+        };
+        SaveDeskSettingDto: {
+            level: components["schemas"]["SettingLevel"];
+            id?: string;
+            value: number;
+            /** @description Nobody below may choose another value */
+            isLocked: boolean;
+            reason?: string;
+        };
+        SettingDto: {
+            /** @enum {string} */
+            key: "plan.trialDays" | "plan.invoiceDueDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders";
+            /** @enum {string} */
+            unit: "days" | "minutes" | "count";
+            builtIn: number;
+            min: number;
+            max: number;
+            /** @description The value in use here */
+            value: number;
+            /** @description Where the value comes from; null for the built-in one */
+            source?: components["schemas"]["SettingLevel"] | null;
+            lockedAt?: components["schemas"]["SettingLevel"] | null;
+        };
+        SaveOwnSettingDto: {
+            /** @enum {string} */
+            level: "BUSINESS" | "BRANCH";
+            value: number;
         };
         /** @enum {string} */
         AccountType: "ASSET" | "LIABILITY" | "EQUITY" | "INCOME" | "EXPENSE";
@@ -10872,6 +11263,54 @@ export interface components {
             creditDays?: number;
             /** @description Refuse credit once a due is this many days late; null never */
             creditHoldDays?: number | null;
+        };
+        EditBusinessDto: {
+            name?: string;
+            legalName?: string | null;
+            /** @enum {string} */
+            type?: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
+            /** @example 601234567 */
+            panNumber?: string | null;
+            isVatRegistered?: boolean;
+            email?: string | null;
+            phone?: string | null;
+            /** @enum {string} */
+            defaultLanguage?: "en" | "ne";
+            /** @description Shown to the business in its activity log */
+            reason: string;
+        };
+        DeskReasonDto: {
+            /** @description Shown to the business in its activity log */
+            reason: string;
+        };
+        SaveLimitsDto: {
+            /** @description Shown to the business in its activity log */
+            reason: string;
+            /** @description Null for the plan's own */
+            maxBranches: number | null;
+            /** @description Null for the plan's own */
+            maxDevices: number | null;
+            /** @description Null for the plan's own */
+            maxUsers: number | null;
+            /** @description Null for the plan's own */
+            maxRooms: number | null;
+            /** @description Null for the plan's own */
+            maxStorageMb: number | null;
+            /**
+             * Format: date-time
+             * @description Then the plan's own limits come back; null for as long as it takes
+             */
+            until: string | null;
+        };
+        SignOutEveryoneDto: {
+            /** @description Shown to the business in its activity log */
+            reason: string;
+            /** @description Tills and print bridges too: each has to be registered again */
+            forgetTills?: boolean;
+        };
+        SignedOutDto: {
+            sessions: number;
+            tills: number;
         };
         BranchDto: {
             /** @example Patan */
@@ -19559,6 +19998,8 @@ export interface components {
             /** @example growth */
             code: string;
             name: string;
+            /** @description In Nepali */
+            nameNe: string | null;
             /** @description Paisa, before VAT */
             priceMonthly: number;
             /** @description Paisa, before VAT */
@@ -19569,7 +20010,15 @@ export interface components {
             package: components["schemas"]["PlanPackage"];
             /** @description Hotel rooms; 0 when no hotel is included */
             maxRooms: number;
+            /** @description Photos and papers, in MB; null for no limit */
+            maxStorageMb: number | null;
             isActive: boolean;
+        };
+        SuspensionDto: {
+            /** Format: date-time */
+            at: string;
+            /** @description Shown to the business */
+            reason: string;
         };
         UsageDto: {
             branches: number;
@@ -19577,6 +20026,17 @@ export interface components {
             users: number;
             /** @description Hotel rooms in use */
             rooms: number;
+            /** @description Photos and papers, in MB */
+            storageMb: number;
+        };
+        OwnLimitsDto: {
+            maxBranches: number | null;
+            maxDevices: number | null;
+            maxUsers: number | null;
+            maxRooms: number | null;
+            maxStorageMb: number | null;
+            /** Format: date-time */
+            until: string | null;
         };
         SubscriptionInvoiceDto: {
             id: string;
@@ -19633,7 +20093,10 @@ export interface components {
              * @description When the account closes, if the owner asked for that
              */
             closesAt: string | null;
+            /** @description Set while Aangan has stopped the account */
+            suspension: components["schemas"]["SuspensionDto"] | null;
             usage: components["schemas"]["UsageDto"];
+            ownLimits: components["schemas"]["OwnLimitsDto"] | null;
             invoices: components["schemas"]["SubscriptionInvoiceDto"][];
         };
         ModulesDto: {
@@ -19685,14 +20148,20 @@ export interface components {
             password: string;
             code?: string;
         };
+        PlatformLoginResultDto: {
+            accessToken: string;
+        };
         PlatformAdminDto: {
             id: string;
             name: string;
             email: string;
-        };
-        PlatformLoginResultDto: {
-            accessToken: string;
-            admin: components["schemas"]["PlatformAdminDto"];
+            roleName: string;
+            /** @description Set for the ready-made roles, whose name is translated */
+            roleCode: string | null;
+            isSuperadmin: boolean;
+            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
+            /** @description False until they set one up; nothing else opens before */
+            hasSignInCode: boolean;
         };
         StatusCountsDto: {
             TRIALING: number;
@@ -19700,6 +20169,16 @@ export interface components {
             PAST_DUE: number;
             CANCELLED: number;
             EXPIRED: number;
+        };
+        PlatformMoneyDto: {
+            /** @description Monthly recurring revenue, paisa before VAT */
+            mrr: number;
+            mrrWithVat: number;
+            dueInvoices: number;
+            /** @description Paisa, with VAT */
+            dueTotal: number;
+            /** @description Due invoices the business says it has paid */
+            claimedInvoices: number;
         };
         BackupStatusDto: {
             /** Format: date-time */
@@ -19727,17 +20206,12 @@ export interface components {
         };
         PlatformStatsDto: {
             businesses: number;
+            suspended: number;
             /** @description Signed up in the last 30 days */
             newBusinesses: number;
             byStatus: components["schemas"]["StatusCountsDto"];
-            /** @description Monthly recurring revenue, paisa before VAT */
-            mrr: number;
-            mrrWithVat: number;
-            dueInvoices: number;
-            /** @description Paisa, with VAT */
-            dueTotal: number;
-            /** @description Due invoices the business says it has paid */
-            claimedInvoices: number;
+            /** @description Only for those who may see invoices */
+            money: components["schemas"]["PlatformMoneyDto"] | null;
             backups: components["schemas"]["BackupStatusDto"];
             /** @description Kinds of crash not marked as fixed */
             openProblems: number;
@@ -19760,6 +20234,7 @@ export interface components {
             status: "TRIALING" | "ACTIVE" | "PAST_DUE" | "CANCELLED" | "EXPIRED" | null;
             /** Format: date-time */
             endsAt: string | null;
+            isSuspended: boolean;
         };
         PlatformBusinessPageDto: {
             data: components["schemas"]["PlatformBusinessRowDto"][];
@@ -19814,6 +20289,10 @@ export interface components {
         PlatformBusinessDto: {
             id: string;
             name: string;
+            legalName: string | null;
+            email: string | null;
+            phone: string | null;
+            defaultLanguage: string;
             /** @enum {string} */
             type: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
             panNumber: string | null;
@@ -19892,6 +20371,8 @@ export interface components {
             package: components["schemas"]["PlanPackage"];
             /** @description Hotel rooms; 0 without a hotel */
             maxRooms: number;
+            maxStorageMb?: number | null;
+            nameNe?: string | null;
             isActive?: boolean;
         };
         UpdatePlanDto: {
@@ -19904,7 +20385,13 @@ export interface components {
             maxUsers?: number;
             /** @description Hotel rooms; 0 without a hotel */
             maxRooms?: number;
+            maxStorageMb?: number | null;
+            nameNe?: string | null;
             isActive?: boolean;
+        };
+        ChangeDeskPasswordDto: {
+            currentPassword: string;
+            password: string;
         };
         ProblemDto: {
             id: string;
@@ -19937,6 +20424,64 @@ export interface components {
             /** @description The page it happened on */
             page?: string;
             version?: string;
+        };
+        TeamMemberDto: {
+            id: string;
+            name: string;
+            email: string;
+            roleId: string;
+            isActive: boolean;
+            hasSignInCode: boolean;
+            /** Format: date-time */
+            lastLoginAt: string | null;
+        };
+        TeamInviteDto: {
+            id: string;
+            email: string;
+            roleId: string;
+            /** Format: date-time */
+            expiresAt: string;
+        };
+        TeamDto: {
+            members: components["schemas"]["TeamMemberDto"][];
+            invites: components["schemas"]["TeamInviteDto"][];
+        };
+        InviteMemberDto: {
+            email: string;
+            roleId: string;
+        };
+        TeamLinkDto: {
+            email: string;
+            /** @description Shown once, to pass on if no email arrived */
+            link: string;
+            /** Format: date-time */
+            expiresAt: string;
+            isEmailed: boolean;
+        };
+        UpdateMemberDto: {
+            roleId?: string;
+            isActive?: boolean;
+        };
+        DeskRoleDto: {
+            id: string;
+            code: string | null;
+            name: string;
+            isSuperadmin: boolean;
+            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
+            people: number;
+        };
+        SaveDeskRoleDto: {
+            name: string;
+            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
+        };
+        JoinTeamDto: {
+            token: string;
+            name: string;
+            password: string;
+        };
+        JoinedDto: {
+            /** @description What they sign in with */
+            email: string;
         };
     };
     responses: never;
@@ -20555,6 +21100,176 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["AuditLogPageDto"];
+                };
+            };
+        };
+    };
+    PlatformLogController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                adminId?: string;
+                businessId?: string;
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "support_ticket" | "problem" | "platform_admin" | "platform_role";
+                /** @description First day */
+                from?: string;
+                /** @description Last day */
+                to?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PlatformLogPageDto"];
+                };
+            };
+        };
+    };
+    DeskSettingsController_list: {
+        parameters: {
+            query: {
+                level: components["schemas"]["SettingLevel"];
+                id?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskSettingDto"][];
+                };
+            };
+        };
+    };
+    DeskSettingsController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                key: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveDeskSettingDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskSettingDto"][];
+                };
+            };
+        };
+    };
+    DeskSettingsController_clear: {
+        parameters: {
+            query: {
+                level: components["schemas"]["SettingLevel"];
+                id?: string;
+            };
+            header?: never;
+            path: {
+                key: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskSettingDto"][];
+                };
+            };
+        };
+    };
+    OwnSettingsController_list: {
+        parameters: {
+            query: {
+                level: "BUSINESS" | "BRANCH";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SettingDto"][];
+                };
+            };
+        };
+    };
+    OwnSettingsController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                key: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveOwnSettingDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SettingDto"][];
+                };
+            };
+        };
+    };
+    OwnSettingsController_clear: {
+        parameters: {
+            query: {
+                level: "BUSINESS" | "BRANCH";
+            };
+            header?: never;
+            path: {
+                key: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SettingDto"][];
                 };
             };
         };
@@ -21913,6 +22628,144 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["BusinessDto"];
+                };
+            };
+        };
+    };
+    PlatformController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PlatformBusinessDto"];
+                };
+            };
+        };
+    };
+    BusinessControlController_edit: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["EditBusinessDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    BusinessControlController_suspend: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DeskReasonDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    BusinessControlController_reactivate: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DeskReasonDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    BusinessControlController_saveLimits: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveLimitsDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    BusinessControlController_signOut: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SignOutEveryoneDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SignedOutDto"];
                 };
             };
         };
@@ -28995,6 +29848,31 @@ export interface operations {
             cookie?: never;
         };
         requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ClosureStateDto"];
+                };
+            };
+        };
+    };
+    ClosureDeskController_close: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelClosureDto"];
+            };
+        };
         responses: {
             200: {
                 headers: {
@@ -37393,6 +38271,8 @@ export interface operations {
                 limit?: number;
                 search?: string;
                 status?: "TRIALING" | "ACTIVE" | "PAST_DUE" | "CANCELLED" | "EXPIRED";
+                /** @description Only those Aangan has suspended */
+                suspended?: boolean;
             };
             header?: never;
             path?: never;
@@ -37450,27 +38330,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["OwnerLinkDto"];
-                };
-            };
-        };
-    };
-    PlatformController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PlatformBusinessDto"];
                 };
             };
         };
@@ -37664,6 +38523,27 @@ export interface operations {
             };
         };
     };
+    PlatformCodeController_changePassword: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ChangeDeskPasswordDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
     PlatformCodeController_status: {
         parameters: {
             query?: never;
@@ -37837,6 +38717,264 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    TeamController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TeamDto"];
+                };
+            };
+        };
+    };
+    TeamController_invite: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["InviteMemberDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TeamLinkDto"];
+                };
+            };
+        };
+    };
+    TeamController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TeamController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMemberDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TeamDto"];
+                };
+            };
+        };
+    };
+    TeamController_link: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TeamLinkDto"];
+                };
+            };
+        };
+    };
+    TeamController_codeOff: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TeamDto"];
+                };
+            };
+        };
+    };
+    TeamController_signOut: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    DeskRolesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskRoleDto"][];
+                };
+            };
+        };
+    };
+    DeskRolesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveDeskRoleDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskRoleDto"][];
+                };
+            };
+        };
+    };
+    DeskRolesController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveDeskRoleDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskRoleDto"][];
+                };
+            };
+        };
+    };
+    DeskRolesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskRoleDto"][];
+                };
+            };
+        };
+    };
+    JoinController_join: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["JoinTeamDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["JoinedDto"];
+                };
             };
         };
     };

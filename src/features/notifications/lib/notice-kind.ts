@@ -24,6 +24,7 @@ export const NOTICE_KINDS = [
   'report.daily',
   'support.reply',
   'account.closing',
+  'account.status',
   'hotel.cleaning',
   'hotel.room_ready',
   'hotel.repair',

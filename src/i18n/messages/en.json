@@ -280,7 +280,9 @@
     "PHOTOS_FULL": "No more photos can be added.",
     "HOTEL_KEY_MISSING": "The server is missing its encryption key. Ask Aangan support.",
     "SERVICE_NOT_FOUND": "That service is not here any more.",
-    "MODULE_OFF": "This branch doesn't use this part of Aangan."
+    "MODULE_OFF": "This branch doesn't use this part of Aangan.",
+    "BUSINESS_SUSPENDED": "Aangan has suspended this account, so nothing can be saved. The owner can ask Aangan for help.",
+    "STORAGE_FULL": "There is no room left for files on this plan. The owner can ask Aangan for more."
   },
   "form": {
     "required": "Fill this in.",
@@ -1284,7 +1286,8 @@
   },
   "plan": {
     "pastDue": "The Aangan plan has run out. Unless it's paid in Aangan admin by {date}, orders stop saving.",
-    "readOnly": "The Aangan plan has ended. Orders can't be saved until it's paid in Aangan admin."
+    "readOnly": "The Aangan plan has ended. Orders can't be saved until it's paid in Aangan admin.",
+    "suspended": "Aangan has suspended this account: {reason} You can look, but new orders can't be saved."
   },
   "printing": {
     "title": "Receipt printer",
@@ -1365,7 +1368,8 @@
       "hotel_channel_problem": "Channel problem",
       "hotel_web_booking": "Room booked online",
       "hotel_request": "Guest request",
-      "hotel_connector_failed": "Connection failed"
+      "hotel_connector_failed": "Connection failed",
+      "account_status": "Aangan account"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {
