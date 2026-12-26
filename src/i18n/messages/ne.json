@@ -603,7 +603,7 @@
       "complimentary": "निःशुल्क",
       "subtotal": "जम्मा",
       "serviceCharge": "सेवा शुल्क",
-      "vat": "भ्याट १३%",
+      "vat": "भ्याट {rate}%",
       "delivery": "डेलिभरी",
       "rounding": "मिलान",
       "total": "कुल",
@@ -2256,7 +2256,7 @@
         "serviceCharge": "सेवा शुल्क",
         "taxableAmount": "करयोग्य रकम",
         "exemptAmount": "कर छुट रकम",
-        "vatAmount": "भ्याट १३%",
+        "vatAmount": "भ्याट {rate}%",
         "deliveryCharge": "डेलिभरी",
         "roundingAdjustment": "मिलान",
         "total": "जम्मा"

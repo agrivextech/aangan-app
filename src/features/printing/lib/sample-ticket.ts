@@ -27,6 +27,7 @@ export const sampleTicket = (): Ticket => ({
     taxable: 0,
     exempt: 0,
     vat: 0,
+    vatRateBp: 0,
     delivery: 0,
     rounding: 0,
     total: 37_000,

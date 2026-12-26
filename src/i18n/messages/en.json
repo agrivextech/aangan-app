@@ -603,7 +603,7 @@
       "complimentary": "On the house",
       "subtotal": "Subtotal",
       "serviceCharge": "Service charge",
-      "vat": "VAT 13%",
+      "vat": "VAT {rate}%",
       "delivery": "Delivery",
       "rounding": "Rounding",
       "total": "Total",
@@ -2256,7 +2256,7 @@
         "serviceCharge": "Service charge",
         "taxableAmount": "Taxable amount",
         "exemptAmount": "Exempt amount",
-        "vatAmount": "VAT 13%",
+        "vatAmount": "VAT {rate}%",
         "deliveryCharge": "Delivery",
         "roundingAdjustment": "Rounding",
         "total": "Total"

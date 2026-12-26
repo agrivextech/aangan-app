@@ -15916,6 +15916,11 @@ export interface components {
             taxableAmount: number;
             exemptAmount: number;
             vatAmount: number;
+            /**
+             * @description Basis points used on this bill
+             * @example 1300
+             */
+            vatRateBp: number;
             deliveryCharge: number;
             roundingAdjustment: number;
             total: number;
@@ -15975,6 +15980,11 @@ export interface components {
             taxableAmount: number;
             exemptAmount: number;
             vatAmount: number;
+            /**
+             * @description Basis points used on this bill
+             * @example 1300
+             */
+            vatRateBp: number;
             deliveryCharge: number;
             roundingAdjustment: number;
             total: number;
@@ -16106,6 +16116,11 @@ export interface components {
             taxable: number;
             exempt: number;
             vat: number;
+            /**
+             * @description Basis points, for the label
+             * @example 1300
+             */
+            vatRateBp: number;
             delivery: number;
             rounding: number;
             total: number;
