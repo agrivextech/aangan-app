@@ -10,7 +10,7 @@ export const useProduct = create<Product>()(() => BUILT_IN);
 
 export async function loadProduct(): Promise<void> {
   const saved = await kv.get<Product>(KEY).catch(() => undefined);
-  if (saved) useProduct.setState(saved);
+  if (saved) useProduct.setState({ ...BUILT_IN, ...saved });
 }
 
 export function keepProduct(product: Product): void {
