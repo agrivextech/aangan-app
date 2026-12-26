@@ -1,6 +1,8 @@
 import { ApiError, type ApiErrorBody } from '@/lib/api/api-error';
 import { API_URL } from '@/lib/api/config';
+import { PHONE_HEADER } from '@/lib/api/phone-header';
 import type { components } from '@/lib/api/schema';
+import { unlessAway } from '@/lib/api/unless-away';
 import { secret } from '@/lib/storage/secret';
 
 export type AuthTokens = components['schemas']['AuthTokensDto'];
@@ -71,11 +73,13 @@ export async function resumeSession(refreshToken: string): Promise<boolean> {
 async function requestRefresh({ keep }: { keep?: boolean } = {}): Promise<string | null> {
   const refreshToken = await readRefreshToken();
   if (!refreshToken) return null;
-  const response = await fetch(`${API_URL}/v1/auth/refresh`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ refreshToken, keep }),
-  });
+  const response = await unlessAway(
+    fetch(`${API_URL}/v1/auth/refresh`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...PHONE_HEADER },
+      body: JSON.stringify({ refreshToken, keep }),
+    }),
+  );
   const body: unknown = await response.json().catch(() => undefined);
   if (response.status === UNAUTHORIZED) {
     await endSession();

@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Note } from '@/components/ui/note';
 import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
+import { MaintenanceBanner, UpdateBanner } from '@/features/service';
 import { useHasRail } from '@/hooks/use-content-width';
 import { space } from '@/theme/tokens';
 import { useColors } from '@/theme/use-colors';
@@ -46,6 +47,10 @@ function FormSide({ isBeside }: { isBeside: boolean }) {
       gap={6}
       style={[styles.form, isBeside && styles.formBeside, { paddingBottom: bottom + space(4) }]}
     >
+      <Stack>
+        <UpdateBanner />
+        <MaintenanceBanner isSignedIn={false} />
+      </Stack>
       {kept && !isTyping ? (
         <WelcomeBack person={kept} onPassword={() => setIsTyping(true)} />
       ) : (

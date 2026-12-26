@@ -5,15 +5,18 @@ import { useTranslations } from 'use-intl';
 import { Button } from '@/components/ui/button';
 import { EmptyState } from '@/components/ui/empty-state';
 import { SkeletonList } from '@/components/ui/skeleton';
-import { useMe, useModules } from '@/features/auth';
+import { AnnouncementBanner } from '@/features/announcements';
+import { useCan, useMe, useModules } from '@/features/auth';
 import { useLiveUpdates } from '@/features/live-updates';
+import { useMenusSaved } from '@/features/menu';
 import { usePhoneAlerts, useUrgentAlerts } from '@/features/notifications';
 import { PlanBanner } from '@/features/plan';
 import { PrintTroubleBanner } from '@/features/printing';
+import { MaintenanceBanner, UpdateBanner } from '@/features/service';
 import { useErrorMessage } from '@/i18n/use-error-message';
 import { useOutboxSync } from '@/lib/offline/use-outbox';
 import { useColors } from '@/theme/use-colors';
-import { OfflineBanner } from './banners';
+import { OfflineBanner } from './offline-banner';
 
 /** Everything behind sign-in: live updates, saved orders going out, and the shared banners. */
 export function AppShell() {
@@ -23,6 +26,7 @@ export function AppShell() {
   const modules = useModules();
   useLiveUpdates(!!me.data, useUrgentAlerts());
   useOutboxSync();
+  useMenusSaved(useCan()('order.take'));
   usePhoneAlerts(!!me.data);
   // Which tabs there are depends on it; without a connection it opens as a restaurant.
   const isFinding = modules.isPending && modules.fetchStatus !== 'paused';
@@ -35,7 +39,10 @@ export function AppShell() {
         />
       </View>
       <View style={{ marginBottom: 0, paddingBottom: 0, maxHeight: bottom + 160 }}>
+        <UpdateBanner />
+        <MaintenanceBanner />
         <PlanBanner />
+        <AnnouncementBanner />
         <PrintTroubleBanner />
         <OfflineBanner />
       </View>

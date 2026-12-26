@@ -282,7 +282,9 @@
     "SERVICE_NOT_FOUND": "That service is not here any more.",
     "MODULE_OFF": "This branch doesn't use this part of Aangan.",
     "BUSINESS_SUSPENDED": "Aangan has suspended this account, so nothing can be saved. The owner can ask Aangan for help.",
-    "STORAGE_FULL": "There is no room left for files on this plan. The owner can ask Aangan for more."
+    "STORAGE_FULL": "There is no room left for files on this plan. The owner can ask Aangan for more.",
+    "MAINTENANCE": "Aangan is being worked on. Try again in a few minutes.",
+    "APP_TOO_OLD": "This Aangan app is too old. Update it to sign in."
   },
   "form": {
     "required": "Fill this in.",
@@ -2033,6 +2035,10 @@
       "title": "Something went wrong",
       "description": "What you saved is safe. We have been told about it. Try again to carry on.",
       "retry": "Try again"
+    },
+    "update": {
+      "title": "Update the Aangan app. Version {version} or newer is needed.",
+      "action": "Update"
     }
   },
   "reports": {
@@ -2635,5 +2641,18 @@
         "dirty": "The room is not clean yet."
       }
     }
+  },
+  "service": {
+    "maintenance": {
+      "hint": "Keep taking orders, and stay signed in. Everything is saved here and sent afterwards.",
+      "until": "Expected back by {time}."
+    }
+  },
+  "announcements": {
+    "read": "Read",
+    "more": "{count} more",
+    "from": "From Aangan",
+    "later": "Close, and read it later",
+    "done": "Got it"
   }
 }
