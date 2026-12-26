@@ -1,3 +1,4 @@
+import { useCan } from '@/features/auth';
 import { Ellipsis } from 'lucide-react-native';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
@@ -28,7 +29,7 @@ export function BookingActions({ booking, tables, onEdit }: BookingActionsProps)
   const [open, setOpen] = useState<OpenSheet | 'menu' | null>(null);
   const actions = useBookingMenu({ booking, onEdit, onOpen: setOpen });
   const close = () => setOpen(null);
-  const isExpected = viewOf(booking) === 'expected';
+  const isExpected = useCan()('reservation.edit') && viewOf(booking) === 'expected';
   const isSeated = viewOf(booking) === 'seated' && !!booking.tableId;
   if (!isExpected && !isSeated && !actions.length) return null;
   return (

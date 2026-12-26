@@ -59,6 +59,12 @@ describe('wasAwayLong', () => {
     expect(wasAwayLong(1_000, 61_000)).toBe(true);
   });
 
+  it('waits as long as the business says', () => {
+    expect(wasAwayLong(0, 4 * 60_000, 5)).toBe(false);
+    expect(wasAwayLong(0, 5 * 60_000, 5)).toBe(true);
+    expect(wasAwayLong(1_000, 1_000, 0)).toBe(true);
+  });
+
   it('does not trust a clock that went back', () => {
     expect(wasAwayLong(5_000, 4_000)).toBe(true);
   });

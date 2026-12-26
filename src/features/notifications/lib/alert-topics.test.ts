@@ -4,9 +4,9 @@ const holding =
   (...permissions: string[]) =>
   (permission: string) =>
     permissions.includes(permission);
-const waiter = holding('order.take', 'reservation.manage');
+const waiter = holding('order.view', 'order.add', 'order.edit');
 const cook = holding('kitchen.view', 'stock.shelf');
-const cashier = holding('order.take', 'kitchen.view');
+const cashier = holding('order.add', 'kitchen.view');
 
 describe('alert topics', () => {
   it('offers only what the role hears about', () => {

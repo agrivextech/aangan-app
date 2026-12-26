@@ -38,10 +38,10 @@ export function OrderWorkspace({ target, order, barAction }: OrderWorkspaceProps
   const ticket = useOrderTicket(target, order);
   const menu = usePosMenu(ticket.type, ticket.channel);
   const { width } = useWindowDimensions();
-  const [isTicketOpen, setIsTicketOpen] = useState(!!order && order.status !== 'OPEN');
+  const [isTicketOpen, setIsTicketOpen] = useState(!!order && !ticket.canAdd);
   const isWide = width >= SIDE_BY_SIDE;
   const showsMenu = isWide || !isTicketOpen;
-  useBackHandler(!isWide && isTicketOpen && ticket.isEditable, () => setIsTicketOpen(false));
+  useBackHandler(!isWide && isTicketOpen && ticket.canAdd, () => setIsTicketOpen(false));
   return (
     <OrderFrame ticket={ticket} target={target} action={barAction}>
       <QueryView query={menu}>

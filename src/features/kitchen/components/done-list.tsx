@@ -1,3 +1,4 @@
+import { IfCan } from '@/features/auth';
 import type { UseQueryResult } from '@tanstack/react-query';
 import { RotateCcw } from 'lucide-react-native';
 import { StyleSheet } from 'react-native';
@@ -56,13 +57,17 @@ function DoneCard({ kot }: { kot: Kot }) {
         <DoneTimes kot={kot} />
         <Txt>{format.list(dishes)}</Txt>
       </Stack>
-      <Button
-        variant="secondary"
-        icon={RotateCcw}
-        label={t('recall')}
-        isLoading={recall.isPending}
-        onPress={() => void run(recall.mutateAsync(kot.id), t('recalled', { number: kot.number }))}
-      />
+      <IfCan right="kitchen.edit">
+        <Button
+          variant="secondary"
+          icon={RotateCcw}
+          label={t('recall')}
+          isLoading={recall.isPending}
+          onPress={() =>
+            void run(recall.mutateAsync(kot.id), t('recalled', { number: kot.number }))
+          }
+        />
+      </IfCan>
     </Row>
   );
 }

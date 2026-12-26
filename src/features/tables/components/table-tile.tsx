@@ -1,3 +1,4 @@
+import { useCan } from '@/features/auth';
 import { useRouter } from 'expo-router';
 import { Users } from 'lucide-react-native';
 import type { ReactNode } from 'react';
@@ -25,14 +26,18 @@ export function TableTile({ table, orders, flag, onClean }: TableTileProps) {
   const router = useRouter();
   const [order] = orders;
   const look = TABLE_LOOKS[table.status];
+  const can = useCan();
+  const isCleaning = table.status === 'CLEANING';
+  const canOpen = isCleaning ? can('order.edit') : !!order || can('order.add');
   const open = () =>
-    table.status === 'CLEANING'
+    isCleaning
       ? onClean(table)
       : router.push(order ? orderPath(order.id) : newTableOrderPath(table.id));
   return (
     <Pressable
       accessibilityRole="button"
       onPress={open}
+      disabled={!canOpen}
       style={({ pressed }) => [
         styles.tile,
         {

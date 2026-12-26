@@ -2,7 +2,7 @@ import { PackageSearch, RotateCcw, Sparkles, Wrench } from 'lucide-react-native'
 import { useState } from 'react';
 import { useTranslations } from 'use-intl';
 import { MenuSheet, type MenuAction } from '@/components/ui/menu-sheet';
-import { useHasPart } from '@/features/auth';
+import { useCan, useHasPart } from '@/features/auth';
 import { useMutationFeedback } from '@/hooks/use-mutation-feedback';
 import { useSetCondition } from '../../api/use-house';
 import type { CleaningRoom, RoomCondition } from '../../types';
@@ -21,15 +21,16 @@ export function RoomMenu({ room, isOpen, onClose }: RoomMenuProps) {
   const [form, setForm] = useState<'repair' | 'found' | null>(null);
   const marks = useMarks(room);
   const hasPart = useHasPart();
-  const actions: MenuAction[] = [...marks];
-  if (hasPart('REPAIRS'))
+  const can = useCan();
+  const actions: MenuAction[] = can('housekeeping.edit') ? [...marks] : [];
+  if (hasPart('REPAIRS') && can('repair.add'))
     actions.push({
       key: 'repair',
       label: t('repairs.add'),
       icon: Wrench,
       onPress: () => setForm('repair'),
     });
-  if (hasPart('LOST_PROPERTY'))
+  if (hasPart('LOST_PROPERTY') && can('lost_item.add'))
     actions.push({
       key: 'found',
       label: t('lost.add'),

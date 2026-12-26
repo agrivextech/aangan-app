@@ -21,7 +21,7 @@ import { WaitingPhones } from './waiting-phones';
 export function AttendanceScreen() {
   const t = useTranslations('attendance');
   const client = useQueryClient();
-  const isManager = useCan()('staff.manage');
+  const can = useCan();
   const clock = useClock();
   const pull = usePullRefresh(() => client.invalidateQueries({ queryKey: attendanceKeys.all() }));
   return (
@@ -30,11 +30,11 @@ export function AttendanceScreen() {
         {(data) => (
           <ScrollBody gap={5} {...pull}>
             <ClockCard clock={data} />
-            {isManager ? <WaitingPhones /> : null}
-            {isManager ? <TeamToday /> : null}
+            {can('attendance.approve') ? <WaitingPhones /> : null}
+            {can('attendance.view') ? <TeamToday /> : null}
             <MyTargets />
             <MyDays />
-            {isManager ? <SetupRow isOn={data.usesPhone} /> : null}
+            {can('attendance.edit') ? <SetupRow isOn={data.usesPhone} /> : null}
           </ScrollBody>
         )}
       </QueryView>

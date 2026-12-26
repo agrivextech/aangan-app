@@ -19,6 +19,9 @@ function createClient(): QueryClient {
   const onError = (error: unknown) => {
     if (isApiError(error) && error.code === 'MODULE_OFF')
       void client.invalidateQueries({ queryKey: ['modules'] });
+    // The business now asks for a sign-in code: the shell shows how to set it up.
+    if (isApiError(error) && error.code === 'CODE_SETUP_REQUIRED')
+      void client.invalidateQueries({ queryKey: ['auth', 'me'] });
   };
   const client: QueryClient = new QueryClient({
     queryCache: new QueryCache({ onError }),

@@ -6,20 +6,20 @@ const both: Modules = { package: 'HOTEL_RESTAURANT', restaurant: true, hotel: tr
 
 describe('isRightUsed', () => {
   it('drops the rights of a side the branch does not run', () => {
-    expect(isRightUsed(hotel, 'order.take')).toBe(false);
-    expect(isRightUsed(hotel, 'hotel.book')).toBe(true);
+    expect(isRightUsed(hotel, 'order.add')).toBe(false);
+    expect(isRightUsed(hotel, 'booking.edit')).toBe(true);
     expect(isRightUsed(hotel, 'cash.manage')).toBe(true);
-    expect(isRightUsed(both, 'order.take')).toBe(true);
+    expect(isRightUsed(both, 'order.add')).toBe(true);
   });
 
   it('drops the rights of a part that is off', () => {
     const modules: Modules = { ...both, off: ['ORDERS'] };
-    expect(isRightUsed(modules, 'order.take')).toBe(false);
+    expect(isRightUsed(modules, 'order.add')).toBe(false);
     expect(isRightUsed(modules, 'bill.create')).toBe(true);
   });
 
   it('works as a restaurant until it is told', () => {
-    expect(isRightUsed(undefined, 'order.take')).toBe(true);
+    expect(isRightUsed(undefined, 'order.add')).toBe(true);
     expect(isRightUsed(undefined, 'hotel.view')).toBe(false);
   });
 });

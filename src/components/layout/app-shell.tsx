@@ -13,6 +13,7 @@ import { usePhoneAlerts, useUrgentAlerts } from '@/features/notifications';
 import { PlanBanner } from '@/features/plan';
 import { PrintTroubleBanner } from '@/features/printing';
 import { MaintenanceBanner, UpdateBanner } from '@/features/service';
+import { CodeNeededScreen } from '@/features/sign-in-code';
 import { useErrorMessage } from '@/i18n/use-error-message';
 import { useOutboxSync } from '@/lib/offline/use-outbox';
 import { useColors } from '@/theme/use-colors';
@@ -27,11 +28,12 @@ export function AppShell() {
   const modules = useModules();
   useLiveUpdates(!!me.data, useUrgentAlerts());
   useOutboxSync();
-  useMenusSaved(useCan()('order.take'));
+  useMenusSaved(useCan()('order.add'));
   usePhoneAlerts(!!me.data);
   useLeaveHidden();
   // Which tabs there are depends on it; without a connection it opens as a restaurant.
   const isFinding = modules.isPending && modules.fetchStatus !== 'paused';
+  if (me.data?.lacksCode) return <CodeNeededScreen businessName={me.data.business.name} />;
   if (!me.data || isFinding) return <Opening me={me} />;
   return (
     <View style={styles.fill}>

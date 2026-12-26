@@ -33,7 +33,8 @@ export function useBookingMenu({ booking, onEdit, onOpen }: BookingMenu): MenuAc
   const can = useCan();
   const { move } = useMove(booking);
   const actions: MenuAction[] = [];
-  if (isEditable(booking.status)) {
+  const mayEdit = can('reservation.edit');
+  if (mayEdit && isEditable(booking.status)) {
     actions.push({ key: 'edit', label: t('edit'), icon: Pencil, onPress: onEdit });
   }
   for (const deposit of depositMoves(booking, can)) {
@@ -44,7 +45,7 @@ export function useBookingMenu({ booking, onEdit, onOpen }: BookingMenu): MenuAc
       onPress: () => onOpen(deposit),
     });
   }
-  const isOther = (status: BookingMove) => status !== 'SEATED';
+  const isOther = (status: BookingMove) => mayEdit && status !== 'SEATED';
   for (const status of NEXT_STATUSES[booking.status].filter(isOther)) {
     actions.push({
       key: status,

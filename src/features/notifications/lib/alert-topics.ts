@@ -15,13 +15,28 @@ type Can = (permission: string) => boolean;
 
 /** Who hears about each topic: anyone holding one of these. */
 const HEARD_WITH: Record<AlertTopic, readonly string[]> = {
-  tables: ['order.take'],
-  food: ['order.take'],
+  tables: ['order.edit'],
+  food: ['order.view'],
   kitchen: ['kitchen.view'],
-  online: ['order.take', 'reservation.manage'],
-  hotel: ['hotel.view', 'hotel.housekeeping', 'hotel.manage'],
-  money: ['cash.manage', 'expense.manage', 'payment.refund', 'bill.cancel', 'business.manage'],
-  stock: ['stock.adjust', 'stock.manage', 'stock.shelf', 'purchase.manage'],
+  online: ['order.edit', 'reservation.edit'],
+  hotel: ['booking.edit', 'housekeeping.view', 'repair.edit', 'connection.edit', 'night_audit.run'],
+  money: [
+    'spend.approve',
+    'cash.manage',
+    'expense.add',
+    'payment.refund',
+    'bill.cancel',
+    'cheque.edit',
+    'tax_setup.edit',
+  ],
+  stock: [
+    'stock.edit',
+    'stock.shelf',
+    'stock_count.approve',
+    'transfer.edit',
+    'waste.add',
+    'purchase.edit',
+  ],
   other: ['report.view', 'bill.create'],
 };
 
@@ -33,7 +48,7 @@ export const topicsFor = (can: Can): AlertTopic[] =>
  * orders: a cashier or owner would hear every order in the house.
  */
 export function isTopicOn(topic: AlertTopic, choices: AlertChoices, can: Can): boolean {
-  return choices[topic] ?? (topic !== 'kitchen' || !can('order.take'));
+  return choices[topic] ?? (topic !== 'kitchen' || !can('order.add'));
 }
 
 /** Alerts someone is waiting on right now, so an open app says them out loud. */

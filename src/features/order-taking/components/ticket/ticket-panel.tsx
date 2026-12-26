@@ -33,7 +33,7 @@ export function TicketPanel({ ticket, presets, onAddMore }: TicketPanelProps) {
       <ScrollView contentContainerStyle={{ padding: space(4), gap: space(4) }}>
         <NewLines ticket={ticket} onEditNote={setNoteLine} />
         <SavedLines ticket={ticket} />
-        {onAddMore && ticket.isEditable ? (
+        {onAddMore && ticket.canAdd ? (
           <Button variant="secondary" icon={Plus} label={ta('addMore')} onPress={onAddMore} />
         ) : null}
       </ScrollView>
@@ -78,7 +78,7 @@ function NewLines({ ticket, onEditNote }: NewLinesProps) {
 
 function SavedLines({ ticket }: { ticket: OrderTicket }) {
   const t = useTranslations('order.ticket');
-  const kindsOf = useLineKinds(ticket.isEditable);
+  const kindsOf = useLineKinds(ticket.canChange);
   const [asking, setAsking] = useState<PickedLine['line'] | null>(null);
   const [picked, setPicked] = useState<PickedLine | null>(null);
   const { order } = ticket;

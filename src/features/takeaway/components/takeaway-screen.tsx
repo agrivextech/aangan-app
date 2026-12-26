@@ -58,7 +58,7 @@ function NewOrderFooter() {
   const t = useTranslations('takeaway');
   const can = useCan();
   const router = useRouter();
-  if (!can('order.take')) return null;
+  if (!can('order.add')) return null;
   return (
     <ScreenFooter>
       <Button

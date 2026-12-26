@@ -1,3 +1,4 @@
+import { useCan } from '@/features/auth';
 import { useKeepAwake } from 'expo-keep-awake';
 import { Volume2, VolumeX } from 'lucide-react-native';
 import { useState, type ReactNode } from 'react';
@@ -40,16 +41,7 @@ export function KitchenScreen({ actions }: { actions?: ReactNode }) {
     >
       <Stack gap={3} style={{ paddingVertical: space(3) }}>
         <Controls>
-          <Segmented<View>
-            label={t('title')}
-            value={view}
-            options={[
-              { value: 'line', label: lineLabel },
-              { value: 'done', label: t('tabs.done') },
-              { value: 'supply', label: t('tabs.supply') },
-            ]}
-            onChange={setView}
-          />
+          <Views value={view} lineLabel={lineLabel} onChange={setView} />
         </Controls>
         <StationFilter value={stationId} onChange={setStationId} />
       </Stack>
@@ -87,4 +79,27 @@ function StationFilter({ value, onChange }: StationFilterProps) {
     ...stations.map(({ id, name }) => ({ id, label: name })),
   ];
   return <ChipGroup label={t('stations')} chips={chips} value={value} onChange={onChange} />;
+}
+
+interface ViewsProps {
+  value: View;
+  lineLabel: string;
+  onChange: (view: View) => void;
+}
+
+function Views({ value, lineLabel, onChange }: ViewsProps) {
+  const t = useTranslations('kitchen');
+  const canEdit = useCan()('kitchen.edit');
+  return (
+    <Segmented<View>
+      label={t('title')}
+      value={value}
+      options={[
+        { value: 'line', label: lineLabel },
+        { value: 'done', label: t('tabs.done') },
+        ...(canEdit ? [{ value: 'supply' as const, label: t('tabs.supply') }] : []),
+      ]}
+      onChange={onChange}
+    />
+  );
 }

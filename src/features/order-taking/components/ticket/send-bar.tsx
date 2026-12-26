@@ -6,7 +6,7 @@ import { Amount } from '@/components/ui/amount';
 import { Button } from '@/components/ui/button';
 import { Row } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
-import { useCan } from '@/features/auth';
+import { IfCan, useCan } from '@/features/auth';
 import { ApprovalBar } from '@/features/guest-requests';
 import { billPath } from '@/features/orders';
 import { useColors } from '@/theme/use-colors';
@@ -15,14 +15,14 @@ import { HeldCourses } from './held-courses';
 
 export function SendBar({ ticket }: { ticket: OrderTicket }) {
   const t = useTranslations('order.ticket');
-  const { order, isEditable, lines, type } = ticket;
+  const { order, isEditable, canChange, lines, type } = ticket;
   return (
     <ScreenFooter>
       <Row justify="space-between">
         <Txt tone="inkMuted">{t('subtotal')}</Txt>
         <Amount paisa={ticket.total} size="xl" weight="semibold" />
       </Row>
-      {order && isEditable ? <HeldCourses order={order} /> : null}
+      {order && canChange ? <HeldCourses order={order} /> : null}
       <TicketActions ticket={ticket} />
       {type === 'DINE_IN' && isEditable && lines.length > 0 && order ? (
         <Txt size="sm" tone="inkMuted">
@@ -37,8 +37,13 @@ function TicketActions({ ticket }: { ticket: OrderTicket }) {
   const can = useCan();
   const { order } = ticket;
   if (order?.status === 'CLOSED') return <PaidNote />;
-  if (order?.status === 'PENDING_APPROVAL') return <ApprovalBar order={order} />;
-  if (!ticket.isEditable) {
+  if (order?.status === 'PENDING_APPROVAL')
+    return (
+      <IfCan right="order.edit">
+        <ApprovalBar order={order} />
+      </IfCan>
+    );
+  if (!ticket.canAdd) {
     return (
       <Row>
         <BillButton ticket={ticket} isMain />

@@ -13,7 +13,7 @@ export function useStockAttention() {
   const part = usePart('STOCK');
   return part.only(
     useQuery({
-      enabled: part.isOn && can('stock.adjust'),
+      enabled: part.isOn && can('stock.view'),
       queryKey: [KEY, 'stock'],
       queryFn: async () => unwrap(await api.GET('/v1/stats/stock')),
     }),
@@ -26,7 +26,7 @@ export function useSupplierAttention() {
   const part = usePart('PURCHASES');
   return part.only(
     useQuery({
-      enabled: part.isOn && can('purchase.manage'),
+      enabled: part.isOn && can('purchase.view'),
       queryKey: [KEY, 'suppliers'],
       queryFn: async () => unwrap(await api.GET('/v1/stats/purchases')),
     }),

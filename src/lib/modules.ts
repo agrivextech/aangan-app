@@ -14,10 +14,20 @@ const RIGHTS: Record<AppModule, readonly string[]> = {
     'menu.',
     'table.',
     'reservation.',
+    'waiting_list.',
     'quotation.',
     'promotion.',
   ],
-  hotel: ['hotel.'],
+  hotel: [
+    'hotel.',
+    'booking.',
+    'guest.',
+    'folio.',
+    'housekeeping.',
+    'repair.',
+    'lost_item.',
+    'stay_request.',
+  ],
 };
 
 /** Rights that mean nothing once their part is switched off. */

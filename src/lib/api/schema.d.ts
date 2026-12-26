@@ -932,6 +932,118 @@ export interface paths {
         patch: operations["RolesController_update"];
         trace?: never;
     };
+    "/v1/platform/permission-areas": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["LimitsDeskController_areas"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/permission-limits": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["LimitsDeskController_view"];
+        put: operations["LimitsDeskController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/permission-limits/check": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["LimitsDeskController_check"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/role-templates": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RoleTemplatesController_list"];
+        put?: never;
+        post: operations["RoleTemplatesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/role-templates/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["RoleTemplatesController_update"];
+        trace?: never;
+    };
+    "/v1/platform/role-templates/{id}/businesses": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RoleTemplatesController_check"];
+        put?: never;
+        post: operations["RoleTemplatesController_apply"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/roles": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RoleTemplatesController_rolesOf"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/stats/staff": {
         parameters: {
             query?: never;
@@ -10812,6 +10924,11 @@ export interface components {
         RefreshTokenDto: {
             refreshToken: string;
         };
+        PasswordRuleDto: {
+            length: number;
+            /** @description Letters and numbers */
+            needsMix: boolean;
+        };
         IdNameDto: {
             id: string;
             name: string;
@@ -10836,6 +10953,11 @@ export interface components {
             permissions: string[];
             /** @description Largest manual bill discount, in basis points */
             maxDiscountBp: number;
+            /** @description Their business asks for a sign-in code they have not set up */
+            lacksCode?: boolean;
+            passwordRule?: components["schemas"]["PasswordRuleDto"];
+            /** @description How long the phone app may be left before it locks */
+            phoneLockMinutes?: number;
             business: components["schemas"]["IdNameDto"];
             branch: components["schemas"]["IdNameDto"];
             branches: components["schemas"]["IdNameDto"][];
@@ -10996,9 +11118,9 @@ export interface components {
         SettingLevel: "PLATFORM" | "PLAN" | "BUSINESS" | "BRANCH";
         DeskSettingDto: {
             /** @enum {string} */
-            key: "plan.trialDays" | "plan.invoiceDueDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders";
+            key: "plan.trialDays" | "plan.invoiceDueDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
             /** @enum {string} */
-            unit: "days" | "minutes" | "count";
+            unit: "days" | "hours" | "minutes" | "count" | "percent" | "money" | "choice";
             builtIn: number;
             min: number;
             max: number;
@@ -11020,9 +11142,9 @@ export interface components {
         };
         SettingDto: {
             /** @enum {string} */
-            key: "plan.trialDays" | "plan.invoiceDueDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders";
+            key: "plan.trialDays" | "plan.invoiceDueDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
             /** @enum {string} */
-            unit: "days" | "minutes" | "count";
+            unit: "days" | "hours" | "minutes" | "count" | "percent" | "money" | "choice";
             builtIn: number;
             min: number;
             max: number;
@@ -11428,33 +11550,144 @@ export interface components {
             /** @description Defaults to today */
             to?: string;
         };
-        PermissionItemDto: {
-            code: string;
+        /** @enum {string} */
+        PermissionArea: "business" | "branch" | "tax_setup" | "payment_setup" | "selling_setup" | "website" | "support" | "subscription" | "device" | "printer" | "audit" | "menu" | "table" | "order" | "kitchen" | "delivery" | "reservation" | "waiting_list" | "quotation" | "bill" | "payment" | "gift_voucher" | "customer" | "promotion" | "loyalty" | "membership" | "membership_plan" | "campaign" | "complaint" | "feedback" | "stock" | "recipe" | "stock_count" | "waste" | "production" | "transfer" | "purchase" | "supplier" | "cash" | "day" | "expense" | "spend" | "report" | "tax_book" | "accounting" | "journal" | "books_setup" | "statement" | "bank" | "cheque" | "tax" | "asset" | "budget" | "department" | "currency" | "staff" | "role" | "attendance" | "staff_document" | "salary" | "incentive" | "hotel" | "booking" | "guest" | "folio" | "stay_request" | "room" | "rate" | "hall_event" | "hall" | "housekeeping" | "repair" | "lost_item" | "night_audit" | "travel_account" | "connection";
+        /** @enum {string} */
+        PermissionSection: "BUSINESS" | "MENU" | "SALES" | "GUESTS" | "STOCK" | "MONEY" | "BOOKS" | "STAFF" | "HOTEL";
+        /** @enum {string} */
+        ModuleCode: "MENU" | "PRICE_LISTS" | "ORDERS" | "TABLES" | "KITCHEN" | "TAKEAWAY" | "DELIVERY" | "RESERVATIONS" | "WAITING_LIST" | "ORDER_BOARD" | "GUEST_DISPLAY" | "KIOSK" | "QR_ORDERING" | "ONLINE_ORDERING" | "QUOTATIONS" | "CUSTOMERS" | "PROMOTIONS" | "COUPONS" | "VOUCHERS" | "LOYALTY" | "MEMBERSHIPS" | "CAMPAIGNS" | "COMPLAINTS" | "FEEDBACK" | "WEBSITE" | "STOCK" | "RECIPES" | "BAR_STOCK" | "PURCHASES" | "SUPPLIER_QUOTES" | "GOODS_RECEIVED" | "CENTRAL_KITCHEN" | "IMPORTS" | "CASH_DRAWER" | "QR_PAYMENTS" | "EXPENSES" | "APPROVALS" | "REPORTS" | "DAILY_SUMMARY" | "MULTI_BRANCH" | "ACCOUNTING" | "BANKING" | "CHEQUES" | "BUDGETS" | "DEPARTMENT_PROFIT" | "FOREIGN_CURRENCY" | "FIXED_ASSETS" | "YEAR_END" | "STAFF" | "ATTENDANCE" | "SALARY" | "STAFF_DOCUMENTS" | "STAFF_TARGETS" | "ROOMS" | "GUEST_BILLS" | "NIGHT_AUDIT" | "FRONT_DESK" | "HOUSEKEEPING" | "REPAIRS" | "LOST_PROPERTY" | "EVENTS" | "TRAVEL_ACCOUNTS" | "BOOKING_CHANNELS" | "ROOM_BOOKING" | "FOREIGN_GUESTS" | "DOOR_LOCK" | "TELEPHONE" | "WIFI" | "SUPPORT" | "GUIDES";
+        PermissionAreaDto: {
+            area: components["schemas"]["PermissionArea"];
+            section: components["schemas"]["PermissionSection"];
             label: string;
+            module: components["schemas"]["ModuleCode"] | null;
+            actions: string[];
         };
-        PermissionGroupDto: {
-            module: string;
-            permissions: components["schemas"]["PermissionItemDto"][];
-        };
+        /** @enum {string} */
+        RolePermission: "business.view" | "business.edit" | "branch.add" | "branch.edit" | "branch.delete" | "tax_setup.view" | "tax_setup.edit" | "payment_setup.view" | "payment_setup.add" | "payment_setup.edit" | "selling_setup.add" | "selling_setup.edit" | "website.view" | "website.edit" | "website.approve" | "support.view" | "support.edit" | "subscription.view" | "subscription.edit" | "subscription.close" | "device.view" | "device.add" | "device.edit" | "device.approve" | "printer.add" | "printer.edit" | "audit.view" | "menu.view" | "menu.add" | "menu.edit" | "menu.delete" | "menu.export" | "table.add" | "table.edit" | "table.delete" | "order.view" | "order.add" | "order.edit" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "kitchen.edit" | "delivery.ride" | "reservation.view" | "reservation.add" | "reservation.edit" | "waiting_list.view" | "waiting_list.add" | "waiting_list.edit" | "quotation.view" | "quotation.add" | "quotation.edit" | "bill.view" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.view" | "payment.take" | "payment.refund" | "gift_voucher.view" | "gift_voucher.add" | "gift_voucher.edit" | "customer.view" | "customer.add" | "customer.edit" | "customer.delete" | "promotion.view" | "promotion.add" | "promotion.edit" | "loyalty.add" | "loyalty.edit" | "loyalty.delete" | "membership.view" | "membership.edit" | "membership_plan.view" | "membership_plan.add" | "membership_plan.edit" | "campaign.view" | "campaign.add" | "campaign.edit" | "complaint.view" | "complaint.add" | "complaint.edit" | "feedback.view" | "feedback.edit" | "stock.view" | "stock.add" | "stock.edit" | "stock.delete" | "stock.shelf" | "recipe.view" | "recipe.edit" | "recipe.delete" | "stock_count.add" | "stock_count.edit" | "stock_count.delete" | "stock_count.approve" | "waste.add" | "production.add" | "transfer.add" | "transfer.edit" | "purchase.view" | "purchase.add" | "purchase.edit" | "purchase.delete" | "purchase.export" | "supplier.view" | "supplier.add" | "supplier.edit" | "supplier.delete" | "supplier.pay" | "cash.view" | "cash.manage" | "day.view" | "day.close" | "expense.view" | "expense.add" | "expense.edit" | "expense.delete" | "spend.view" | "spend.approve" | "report.view" | "report.export" | "tax_book.view" | "tax_book.export" | "accounting.view" | "accounting.approve" | "accounting.export" | "accounting.period" | "journal.add" | "journal.edit" | "journal.delete" | "books_setup.add" | "books_setup.edit" | "books_setup.delete" | "statement.export" | "bank.view" | "bank.add" | "bank.edit" | "bank.delete" | "bank.approve" | "cheque.view" | "cheque.add" | "cheque.edit" | "tax.view" | "tax.add" | "tax.approve" | "tax.export" | "asset.view" | "asset.add" | "asset.edit" | "asset.approve" | "budget.view" | "budget.add" | "budget.edit" | "budget.delete" | "department.view" | "department.add" | "department.edit" | "department.delete" | "currency.view" | "currency.add" | "currency.edit" | "currency.delete" | "staff.view" | "staff.add" | "staff.edit" | "staff.delete" | "role.view" | "role.add" | "role.edit" | "role.delete" | "attendance.view" | "attendance.add" | "attendance.edit" | "attendance.delete" | "attendance.approve" | "staff_document.view" | "staff_document.add" | "staff_document.edit" | "staff_document.delete" | "salary.view" | "salary.add" | "salary.edit" | "salary.delete" | "salary.approve" | "incentive.view" | "incentive.add" | "incentive.edit" | "incentive.delete" | "incentive.approve" | "hotel.view" | "hotel.edit" | "booking.view" | "booking.add" | "booking.edit" | "guest.view" | "guest.add" | "guest.edit" | "guest.delete" | "folio.view" | "folio.add" | "folio.edit" | "folio.refund" | "stay_request.edit" | "room.add" | "room.edit" | "room.delete" | "rate.add" | "rate.edit" | "rate.delete" | "hall_event.add" | "hall_event.edit" | "hall.add" | "hall.edit" | "hall.delete" | "housekeeping.view" | "housekeeping.edit" | "repair.view" | "repair.add" | "repair.edit" | "lost_item.view" | "lost_item.add" | "lost_item.edit" | "night_audit.view" | "night_audit.run" | "travel_account.view" | "travel_account.add" | "travel_account.edit" | "travel_account.pay" | "connection.view" | "connection.add" | "connection.edit" | "connection.delete";
         RoleDto: {
             id: string;
             name: string;
+            nameNe: string | null;
             description?: string | null;
             isSystem: boolean;
-            permissions: string[];
+            permissions: components["schemas"]["RolePermission"][];
             staffCount: number;
         };
         CreateRoleDto: {
             /** @example Head waiter */
             name: string;
             description?: string;
-            permissions: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "staff.documents" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export" | "hotel.view" | "hotel.book" | "hotel.charge" | "hotel.housekeeping" | "hotel.audit" | "hotel.manage")[];
+            permissions: components["schemas"]["RolePermission"][];
         };
         UpdateRoleDto: {
             /** @example Head waiter */
             name?: string;
-            permissions?: ("record.delete" | "business.manage" | "subscription.manage" | "staff.view" | "staff.manage" | "staff.documents" | "salary.manage" | "device.manage" | "menu.view" | "menu.manage" | "table.manage" | "reservation.manage" | "order.take" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "delivery.ride" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.take" | "payment.refund" | "customer.view" | "customer.manage" | "complaint.manage" | "quotation.manage" | "promotion.manage" | "stock.view" | "stock.manage" | "stock.adjust" | "stock.shelf" | "purchase.view" | "purchase.manage" | "cash.manage" | "expense.view" | "expense.manage" | "spend.approve" | "day.close" | "report.view" | "audit.view" | "accounting.view" | "accounting.journal" | "accounting.approve" | "accounting.manage" | "accounting.period" | "accounting.export" | "hotel.view" | "hotel.book" | "hotel.charge" | "hotel.housekeeping" | "hotel.audit" | "hotel.manage")[];
+            permissions?: components["schemas"]["RolePermission"][];
             description?: string | null;
+        };
+        DeskPermissionAreaDto: {
+            area: components["schemas"]["PermissionArea"];
+            section: components["schemas"]["PermissionSection"];
+            label: string;
+            module: components["schemas"]["ModuleCode"] | null;
+            actions: string[];
+            /** @description Actions no plan or business can be kept from */
+            fixed: string[];
+        };
+        /** @enum {string} */
+        LimitLevel: "PLAN" | "BUSINESS";
+        PermissionLimitsDto: {
+            name: string;
+            blocked: components["schemas"]["RolePermission"][];
+            /** @description For a business: what its plan leaves out */
+            planBlocked: components["schemas"]["RolePermission"][];
+        };
+        CheckLimitsDto: {
+            level: components["schemas"]["LimitLevel"];
+            scopeId: string;
+            /** @description Everything that may not be used, not only what is new */
+            blocked: components["schemas"]["RolePermission"][];
+        };
+        LimitEffectDto: {
+            /** @description Whose people lose something */
+            businesses: number;
+            roles: number;
+            staff: number;
+        };
+        SavePermissionLimitsDto: {
+            level: components["schemas"]["LimitLevel"];
+            scopeId: string;
+            /** @description Everything that may not be used, not only what is new */
+            blocked: components["schemas"]["RolePermission"][];
+            reason: string;
+        };
+        /** @enum {string} */
+        RoleTemplateFor: "EVERY" | "RESTAURANT" | "HOTEL";
+        RoleTemplateDto: {
+            id: string;
+            name: string;
+            nameNe: string | null;
+            /** @description Its name is fixed */
+            isBuiltIn: boolean;
+            side: components["schemas"]["RoleTemplateFor"];
+            permissions: components["schemas"]["RolePermission"][];
+            version: number;
+            /** @description New businesses get it */
+            isActive: boolean;
+            /** @description Businesses with this role */
+            roles: number;
+            /** @description Of those, made from an older version */
+            behind: number;
+        };
+        CreateRoleTemplateDto: {
+            name: string;
+            nameNe: string;
+            side: components["schemas"]["RoleTemplateFor"];
+            permissions: components["schemas"]["RolePermission"][];
+            reason: string;
+        };
+        UpdateRoleTemplateDto: {
+            name?: string;
+            nameNe?: string;
+            side?: components["schemas"]["RoleTemplateFor"];
+            permissions?: components["schemas"]["RolePermission"][];
+            isActive?: boolean;
+            reason: string;
+        };
+        TemplateEffectDto: {
+            businessId: string;
+            businessName: string;
+            /** @description It has no such role yet and would get one */
+            isNew: boolean;
+            /** @description The business chose its permissions itself */
+            isCustomized: boolean;
+            /** @description People with this role */
+            staff: number;
+            gains: components["schemas"]["RolePermission"][];
+            loses: components["schemas"]["RolePermission"][];
+        };
+        TemplateCheckDto: {
+            /** @description Send it back with what to apply */
+            version: number;
+            businesses: components["schemas"]["TemplateEffectDto"][];
+        };
+        ApplyTemplateDto: {
+            version: number;
+            businessIds: string[];
+            reason: string;
+        };
+        BusinessRoleDto: {
+            id: string;
+            name: string;
+            nameNe: string | null;
+            description?: string | null;
+            isSystem: boolean;
+            permissions: components["schemas"]["RolePermission"][];
+            staffCount: number;
+            isCustomized: boolean;
+            /** @description Its template has changed since */
+            isBehind: boolean;
         };
         StaffStatsDto: {
             total: number;
@@ -13243,6 +13476,16 @@ export interface components {
         ApprovalPageDto: {
             data: components["schemas"]["ApprovalDto"][];
             meta: components["schemas"]["PageMetaDto"];
+        };
+        ApprovalLimitsViewDto: {
+            /** @description Paisa; purchase orders above it wait for a manager. Null for no limit. */
+            order: number | null;
+            /** @description Paisa; expenses above it wait for a manager. Null for no limit. */
+            expense: number | null;
+            /** @description Paisa; drawers short or over by above it wait for a manager. Null for no limit. */
+            drawer: number | null;
+            /** @description Fixed by Aangan */
+            locked: ("order" | "expense" | "drawer")[];
         };
         ApprovalLimitsDto: {
             /** @description Paisa; purchase orders above it wait for a manager. Null for no limit. */
@@ -20510,8 +20753,6 @@ export interface components {
             ownLimits: components["schemas"]["OwnLimitsDto"] | null;
             invoices: components["schemas"]["SubscriptionInvoiceDto"][];
         };
-        /** @enum {string} */
-        ModuleCode: "MENU" | "PRICE_LISTS" | "ORDERS" | "TABLES" | "KITCHEN" | "TAKEAWAY" | "DELIVERY" | "RESERVATIONS" | "WAITING_LIST" | "ORDER_BOARD" | "GUEST_DISPLAY" | "KIOSK" | "QR_ORDERING" | "ONLINE_ORDERING" | "QUOTATIONS" | "CUSTOMERS" | "PROMOTIONS" | "COUPONS" | "VOUCHERS" | "LOYALTY" | "MEMBERSHIPS" | "CAMPAIGNS" | "COMPLAINTS" | "FEEDBACK" | "WEBSITE" | "STOCK" | "RECIPES" | "BAR_STOCK" | "PURCHASES" | "SUPPLIER_QUOTES" | "GOODS_RECEIVED" | "CENTRAL_KITCHEN" | "IMPORTS" | "CASH_DRAWER" | "QR_PAYMENTS" | "EXPENSES" | "APPROVALS" | "REPORTS" | "DAILY_SUMMARY" | "MULTI_BRANCH" | "ACCOUNTING" | "BANKING" | "CHEQUES" | "BUDGETS" | "DEPARTMENT_PROFIT" | "FOREIGN_CURRENCY" | "FIXED_ASSETS" | "YEAR_END" | "STAFF" | "ATTENDANCE" | "SALARY" | "STAFF_DOCUMENTS" | "STAFF_TARGETS" | "ROOMS" | "GUEST_BILLS" | "NIGHT_AUDIT" | "FRONT_DESK" | "HOUSEKEEPING" | "REPAIRS" | "LOST_PROPERTY" | "EVENTS" | "TRAVEL_ACCOUNTS" | "BOOKING_CHANNELS" | "ROOM_BOOKING" | "FOREIGN_GUESTS" | "DOOR_LOCK" | "TELEPHONE" | "WIFI" | "SUPPORT" | "GUIDES";
         ModulesDto: {
             package: components["schemas"]["PlanPackage"];
             restaurant: boolean;
@@ -20573,7 +20814,7 @@ export interface components {
             /** @description Set for the ready-made roles, whose name is translated */
             roleCode: string | null;
             isSuperadmin: boolean;
-            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "module.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
+            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "module.manage" | "role.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
             /** @description False until they set one up; nothing else opens before */
             hasSignInCode: boolean;
         };
@@ -20908,12 +21149,12 @@ export interface components {
             code: string | null;
             name: string;
             isSuperadmin: boolean;
-            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "module.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
+            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "module.manage" | "role.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
             people: number;
         };
         SaveDeskRoleDto: {
             name: string;
-            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "module.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
+            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "module.manage" | "role.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
         };
         JoinTeamDto: {
             token: string;
@@ -21788,7 +22029,7 @@ export interface operations {
                 search?: string;
                 adminId?: string;
                 businessId?: string;
-                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "module" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
                 /** @description First day */
                 from?: string;
                 /** @description Last day */
@@ -22642,7 +22883,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["PermissionGroupDto"][];
+                    "application/json": components["schemas"]["PermissionAreaDto"][];
                 };
             };
         };
@@ -22750,6 +22991,221 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["RoleDto"];
+                };
+            };
+        };
+    };
+    LimitsDeskController_areas: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskPermissionAreaDto"][];
+                };
+            };
+        };
+    };
+    LimitsDeskController_view: {
+        parameters: {
+            query: {
+                level: components["schemas"]["LimitLevel"];
+                scopeId: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PermissionLimitsDto"];
+                };
+            };
+        };
+    };
+    LimitsDeskController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SavePermissionLimitsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PermissionLimitsDto"];
+                };
+            };
+        };
+    };
+    LimitsDeskController_check: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CheckLimitsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LimitEffectDto"];
+                };
+            };
+        };
+    };
+    RoleTemplatesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoleTemplateDto"][];
+                };
+            };
+        };
+    };
+    RoleTemplatesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateRoleTemplateDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RoleTemplatesController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateRoleTemplateDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RoleTemplatesController_check: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TemplateCheckDto"];
+                };
+            };
+        };
+    };
+    RoleTemplatesController_apply: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ApplyTemplateDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RoleTemplatesController_rolesOf: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BusinessRoleDto"][];
                 };
             };
         };
@@ -26276,7 +26732,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["ApprovalLimitsDto"];
+                    "application/json": components["schemas"]["ApprovalLimitsViewDto"];
                 };
             };
         };
@@ -26299,7 +26755,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["ApprovalLimitsDto"];
+                    "application/json": components["schemas"]["ApprovalLimitsViewDto"];
                 };
             };
         };

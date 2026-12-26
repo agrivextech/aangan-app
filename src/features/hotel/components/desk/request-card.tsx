@@ -45,7 +45,7 @@ export function RequestCard({ request }: { request: StayRequest }) {
           ) : null}
         </Row>
         {request.note ? <Txt>{request.note}</Txt> : null}
-        {can('hotel.book') ? <RequestActions request={request} what={what} /> : null}
+        {can('stay_request.edit') ? <RequestActions request={request} what={what} /> : null}
       </Stack>
     </Panel>
   );

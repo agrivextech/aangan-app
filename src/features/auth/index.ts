@@ -1,6 +1,8 @@
 export { useMe, ME_QUERY_KEY } from './api/use-me';
+export { IfCan } from './components/if-can';
 export { useCan } from './hooks/use-can';
 export { useRoleName } from './lib/use-role-name';
+export { SignOut } from './components/sign-out';
 export { SignInScreen } from './components/sign-in-screen';
 export { AccountPanels } from './components/account-panels';
 export { AppLock } from './components/app-lock';

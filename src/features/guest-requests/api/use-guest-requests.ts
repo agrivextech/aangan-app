@@ -7,12 +7,12 @@ import { useTableCalls } from './use-table-calls';
 /** What guests are waiting on, as far as this person may answer; empty for everyone else. */
 export function useGuestRequests() {
   const can = useCan();
-  const canTake = can('order.take');
-  const orders = useOpenOrders(canTake);
-  const calls = useTableCalls(canTake);
-  const bookings = useBookingRequests(can('reservation.manage'));
+  const canAnswer = can('order.edit');
+  const orders = useOpenOrders(canAnswer);
+  const calls = useTableCalls(canAnswer);
+  const bookings = useBookingRequests(can('reservation.edit'));
   return guestRequests({
-    orders: canTake ? (orders.data ?? []) : [],
+    orders: canAnswer ? (orders.data ?? []) : [],
     calls: calls.data ?? [],
     bookings: bookings.data,
   });

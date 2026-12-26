@@ -69,7 +69,7 @@ const HOTEL_ITEMS: NavItem[] = [
     label: 'housekeeping',
     icon: Brush,
     part: 'HOUSEKEEPING',
-    permission: 'hotel.housekeeping',
+    permission: 'housekeeping.view',
     isHotelTab: true,
   },
 ];
@@ -77,13 +77,13 @@ const HOTEL_ITEMS: NavItem[] = [
 /** Sections with a tab of their own; "More" always comes last. */
 export const TAB_ITEMS: NavItem[] = [
   { href: '/today', label: 'today', icon: ChartColumn, part: 'REPORTS', permission: 'report.view' },
-  { href: '/tables', label: 'tables', icon: LayoutGrid, part: 'TABLES', permission: 'order.take' },
+  { href: '/tables', label: 'tables', icon: LayoutGrid, part: 'TABLES', permission: 'order.view' },
   {
     href: '/orders',
     label: 'orders',
     icon: ClipboardList,
     part: 'ORDERS',
-    permission: 'order.take',
+    permission: 'order.view',
   },
   {
     href: '/kitchen',
@@ -109,7 +109,7 @@ export const MORE_ITEMS: NavItem[] = [
     label: 'approvals',
     icon: BadgeCheck,
     part: 'APPROVALS',
-    permission: 'spend.approve',
+    permission: 'spend.view',
   },
   ...HOTEL_ITEMS,
   {
@@ -117,7 +117,7 @@ export const MORE_ITEMS: NavItem[] = [
     label: 'repairs',
     icon: Wrench,
     part: 'REPAIRS',
-    permission: 'hotel.housekeeping',
+    permission: 'repair.view',
   },
   { href: '/attendance', label: 'attendance', icon: Clock, part: 'ATTENDANCE' },
   {
@@ -125,34 +125,34 @@ export const MORE_ITEMS: NavItem[] = [
     label: 'takeaway',
     icon: ShoppingBag,
     part: 'TAKEAWAY',
-    permission: 'order.take',
+    permission: 'order.view',
   },
-  { href: '/delivery', label: 'delivery', icon: Truck, part: 'DELIVERY', permission: 'order.take' },
+  { href: '/delivery', label: 'delivery', icon: Truck, part: 'DELIVERY', permission: 'order.view' },
   {
     href: '/bookings',
     label: 'bookings',
     icon: CalendarDays,
     part: 'RESERVATIONS',
-    permission: 'reservation.manage',
+    permission: 'reservation.view',
   },
   {
     href: '/drawer',
     label: 'drawer',
     icon: Wallet,
     part: 'CASH_DRAWER',
-    permission: 'cash.manage',
+    permission: 'cash.view',
   },
-  { href: '/bills', label: 'bills', icon: ScrollText, permission: 'bill.create' },
+  { href: '/bills', label: 'bills', icon: ScrollText, permission: 'bill.view' },
   {
     href: '/qr-payments',
     label: 'qr-payments',
     icon: QrCode,
     part: 'QR_PAYMENTS',
-    permission: 'payment.take',
+    permission: 'payment.view',
     needsQr: true,
   },
   { href: '/stock', label: 'stock', icon: Boxes, part: 'STOCK', permission: 'stock.shelf' },
-  { href: '/printer', label: 'printer', icon: Printer, permission: 'order.take' },
+  { href: '/printer', label: 'printer', icon: Printer, permission: 'order.view' },
 ];
 
 const ALL_ITEMS = [...TAB_ITEMS, ...MORE_ITEMS];

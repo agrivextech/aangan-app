@@ -1,3 +1,4 @@
+import { IfCan } from '@/features/auth';
 import { useState } from 'react';
 import { useFormatter, useTranslations } from 'use-intl';
 import { Badge, type BadgeTone } from '@/components/ui/badge';
@@ -35,7 +36,9 @@ export function RepairCard({ repair }: { repair: Repair }) {
         </Row>
         {repair.detail ? <Txt>{repair.detail}</Txt> : null}
         <RepairPhotos ids={repair.imageIds} />
-        <RepairActions repair={repair} />
+        <IfCan right="repair.edit">
+          <RepairActions repair={repair} />
+        </IfCan>
       </Stack>
     </Panel>
   );
