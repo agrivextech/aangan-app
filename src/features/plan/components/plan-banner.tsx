@@ -9,6 +9,10 @@ export function PlanBanner() {
   const format = useFormatter();
   const { data: plan } = usePlan();
   if (!plan) return null;
+  if (plan.suspension) {
+    const text = t('suspended', { reason: plan.suspension.reason });
+    return <Banner icon={CreditCard} tone="danger" text={text} />;
+  }
   if (!plan.writable) return <Banner icon={CreditCard} tone="danger" text={t('readOnly')} />;
   if (plan.status !== 'PAST_DUE') return null;
   const date = format.dateTime(new Date(plan.endsAt), { dateStyle: 'medium' });
