@@ -15,6 +15,8 @@ export function PlanBanner() {
   }
   if (!plan.writable) return <Banner icon={CreditCard} tone="danger" text={t('readOnly')} />;
   if (plan.status !== 'PAST_DUE') return null;
+  // Aangan may let an unpaid plan run on after the day it was due.
+  if (new Date(plan.endsAt) <= new Date()) return <Banner icon={CreditCard} text={t('longDue')} />;
   const date = format.dateTime(new Date(plan.endsAt), { dateStyle: 'medium' });
   return <Banner icon={CreditCard} text={t('pastDue', { date })} />;
 }

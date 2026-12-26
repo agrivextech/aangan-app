@@ -1298,7 +1298,8 @@
   "plan": {
     "pastDue": "The Aangan plan has run out. Unless it's paid in Aangan admin by {date}, orders stop saving.",
     "readOnly": "The Aangan plan has ended. Orders can't be saved until it's paid in Aangan admin.",
-    "suspended": "Aangan has suspended this account: {reason} You can look, but new orders can't be saved."
+    "suspended": "Aangan has suspended this account: {reason} You can look, but new orders can't be saved.",
+    "longDue": "The Aangan plan has run out. Please ask the owner to pay for it."
   },
   "printing": {
     "title": "Receipt printer",
