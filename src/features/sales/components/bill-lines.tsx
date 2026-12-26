@@ -56,7 +56,7 @@ function BillTotals({ bill }: { bill: SaleBill }) {
       {rows
         .filter(([key, paisa]) => paisa !== 0 || key === 'vatAmount')
         .map(([key, paisa]) => (
-          <FactRow key={key} label={t(key)}>
+          <FactRow key={key} label={t(key, { rate: bill.vatRateBp / 100 })}>
             <Amount paisa={paisa} tone="ink" />
           </FactRow>
         ))}

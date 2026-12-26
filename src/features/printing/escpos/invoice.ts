@@ -50,7 +50,7 @@ const totals: Lines = (r, { kind, totals: sums, totalInWords }) => {
     ['Service charge', sums.serviceCharge],
     ['Taxable amount', sums.vat ? sums.taxable : 0],
     ['Non-taxable amount', sums.exempt],
-    ['VAT 13%', sums.vat],
+    [`VAT ${sums.vatRateBp / 100}%`, sums.vat],
     ['Delivery', sums.delivery],
     ['Rounding', sums.rounding],
   ];

@@ -53,6 +53,12 @@ describe('bills', () => {
     expect(lines.some((line) => /^Total +Rs 370\.00$/.test(line))).toBe(true);
     expect([...data.slice(-4)]).toEqual([0x1d, 0x56, 66, 3]);
   });
+
+  it('labels VAT with the rate the bill was issued at', () => {
+    const ticket = sampleTicket();
+    const totals = { ...ticket.totals, vat: 5_550, vatRateBp: 1500 };
+    expect(linesOf(invoiceBytes({ ...ticket, totals }, 80)).join('\n')).toMatch(/VAT 15% +55\.50/);
+  });
 });
 
 describe('kitchen tickets', () => {

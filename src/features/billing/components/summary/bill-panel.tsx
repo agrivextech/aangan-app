@@ -62,7 +62,7 @@ function BillTotals({ summary }: { summary: BillSummary }) {
         />
       ))}
       <TotalRow label={t('serviceCharge')} paisa={summary.serviceCharge} />
-      <TotalRow label={t('vat')} paisa={summary.vatAmount} />
+      <TotalRow label={t('vat', { rate: summary.vatRateBp / 100 })} paisa={summary.vatAmount} />
       <TotalRow label={t('delivery')} paisa={summary.deliveryCharge} />
       <TotalRow label={t('rounding')} paisa={summary.roundingAdjustment} />
       <Row justify="space-between">
