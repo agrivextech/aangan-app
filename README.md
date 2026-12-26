@@ -51,6 +51,8 @@ Each phone picks its alerts under More. Kitchen tickets start off for people who
 
 A client with only a hotel gets Front desk and Housekeeping as tabs, and nothing about tables, orders or the kitchen. The branch's package decides, through `useModules`.
 
+Any other part can be switched off by Aangan or the owner. Its tab, buttons and fetches then go away: `part` in `nav-items.ts`, `useHasPart` for a button and `usePart` for a query. `PartGate` keeps its screens from opening.
+
 Once a branch turns its hotel on, More shows what the person may use: the front desk (who comes and goes today, check-in, guest requests), rooms to clean, and repairs with photos. A bill can be charged to a guest's room. Check-in works here when the booking is confirmed, a room is given and ready, and the ID is known; anything else is done in the back office, and the app says so.
 
 ## Receipt printers
