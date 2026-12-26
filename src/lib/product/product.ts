@@ -13,6 +13,7 @@ export const BUILT_IN: Product = {
   supportPhone: null,
   supportEmail: null,
   supportWhatsapp: null,
+  legalPages: [],
 };
 
 export const productName = ({ nameEn, nameNe }: Product, locale: Locale) =>
