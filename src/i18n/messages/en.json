@@ -1369,7 +1369,8 @@
       "hotel_web_booking": "Room booked online",
       "hotel_request": "Guest request",
       "hotel_connector_failed": "Connection failed",
-      "account_status": "Aangan account"
+      "account_status": "Aangan account",
+      "support_visit": "Aangan support"
     },
     "hint": "Tap an alert to mark it read. Open Aangan admin to sort it out.",
     "urgent": {

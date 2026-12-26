@@ -23,6 +23,7 @@ export const NOTICE_KINDS = [
   'staff.document_ending',
   'report.daily',
   'support.reply',
+  'support.visit',
   'account.closing',
   'account.status',
   'hotel.cleaning',

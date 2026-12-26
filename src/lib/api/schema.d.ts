@@ -10324,6 +10324,150 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/platform/businesses/{id}/visits": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["VisitsDeskController_list"];
+        put?: never;
+        post: operations["VisitsDeskController_start"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/visits/{id}/open": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["VisitsDeskController_open"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/visits/{id}/ask-changes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["VisitsDeskController_askChanges"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/visits/{id}/end": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["VisitsDeskController_end"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support-visits": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["VisitsOwnerController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support-visits/access": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["VisitsOwnerController_setAccess"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support-visits/{id}/answer": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["VisitsOwnerController_answer"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support-visits/{id}/changes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["VisitsOwnerController_answerChanges"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/support-visits/{id}/stop": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["VisitsOwnerController_stop"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -10416,6 +10560,15 @@ export interface components {
             id: string;
             name: string;
         };
+        /** @enum {string} */
+        VisitChanges: "NONE" | "ASKED" | "ALLOWED" | "REFUSED";
+        MyVisitDto: {
+            id: string;
+            reason: string;
+            /** Format: date-time */
+            endsAt: string;
+            changes: components["schemas"]["VisitChanges"];
+        };
         MeDto: {
             id: string;
             name: string;
@@ -10430,6 +10583,8 @@ export interface components {
             business: components["schemas"]["IdNameDto"];
             branch: components["schemas"]["IdNameDto"];
             branches: components["schemas"]["IdNameDto"][];
+            /** @description Only for someone from Aangan's team helping this business */
+            visit?: components["schemas"]["MyVisitDto"];
         };
         UpdateProfileDto: {
             /** @example Sita Thapa */
@@ -20483,6 +20638,57 @@ export interface components {
             /** @description What they sign in with */
             email: string;
         };
+        /** @enum {string} */
+        SupportAccess: "ALLOWED" | "ASK_FIRST" | "NEVER";
+        /** @enum {string} */
+        VisitState: "WAITING" | "OPEN" | "REFUSED" | "ENDED";
+        SupportVisitDto: {
+            id: string;
+            /** @description Who from Aangan's team */
+            by: string;
+            isMine: boolean;
+            reason: string;
+            minutes: number;
+            state: components["schemas"]["VisitState"];
+            changes: components["schemas"]["VisitChanges"];
+            /** @description The parts they opened */
+            areas: string[];
+            /** Format: date-time */
+            startedAt: string | null;
+            /**
+             * Format: date-time
+             * @description Or until when it waits for an answer
+             */
+            endsAt: string;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        SupportVisitsDto: {
+            access: components["schemas"]["SupportAccess"];
+            /** @description Latest first */
+            visits: components["schemas"]["SupportVisitDto"][];
+        };
+        StartVisitDto: {
+            /** @description Shown to the business in its activity log */
+            reason: string;
+            /** @enum {number} */
+            minutes: 15 | 30 | 60 | 120 | 240;
+        };
+        OpenVisitDto: {
+            /** @description The first branch when left out */
+            branchId?: string;
+        };
+        VisitTokenDto: {
+            accessToken: string;
+            /** @example 15m */
+            expiresIn: string;
+        };
+        SupportAccessDto: {
+            access: components["schemas"]["SupportAccess"];
+        };
+        AnswerVisitDto: {
+            allow: boolean;
+        };
     };
     responses: never;
     parameters: never;
@@ -21112,7 +21318,7 @@ export interface operations {
                 search?: string;
                 adminId?: string;
                 businessId?: string;
-                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "support_ticket" | "problem" | "platform_admin" | "platform_role";
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit";
                 /** @description First day */
                 from?: string;
                 /** @description Last day */
@@ -38975,6 +39181,220 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["JoinedDto"];
                 };
+            };
+        };
+    };
+    VisitsDeskController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SupportVisitsDto"];
+                };
+            };
+        };
+    };
+    VisitsDeskController_start: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["StartVisitDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SupportVisitsDto"];
+                };
+            };
+        };
+    };
+    VisitsDeskController_open: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OpenVisitDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["VisitTokenDto"];
+                };
+            };
+        };
+    };
+    VisitsDeskController_askChanges: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    VisitsDeskController_end: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    VisitsOwnerController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SupportVisitsDto"];
+                };
+            };
+        };
+    };
+    VisitsOwnerController_setAccess: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SupportAccessDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    VisitsOwnerController_answer: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AnswerVisitDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    VisitsOwnerController_answerChanges: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AnswerVisitDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    VisitsOwnerController_stop: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };

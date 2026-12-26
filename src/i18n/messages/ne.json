@@ -1369,7 +1369,8 @@
       "hotel_web_booking": "अनलाइन कोठा बुकिङ",
       "hotel_request": "पाहुनाको अनुरोध",
       "hotel_connector_failed": "जडान असफल",
-      "account_status": "आँगन खाता"
+      "account_status": "आँगन खाता",
+      "support_visit": "आँगन सपोर्ट"
     },
     "hint": "पढिएको बनाउन सूचनामा थिच्नुहोस्। मिलाउन Aangan एडमिन खोल्नुहोस्।",
     "urgent": {
