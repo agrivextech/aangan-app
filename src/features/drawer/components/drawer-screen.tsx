@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useFormatter, useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
 import { Screen } from '@/components/layout/screen';
+import { EmptyState } from '@/components/ui/empty-state';
 import { ScrollBody } from '@/components/ui/scroll-body';
 import { Txt } from '@/components/ui/txt';
 import { useCan } from '@/features/auth';
@@ -30,7 +31,7 @@ export function DrawerScreen() {
             {!drawer && closed ? (
               <ClosedCard drawer={closed} onDone={() => setClosed(null)} />
             ) : null}
-            {!drawer && !closed ? <OpenDrawerCard /> : null}
+            {!drawer && !closed ? <NoDrawer /> : null}
           </ScrollBody>
         )}
       </QueryView>
@@ -60,9 +61,16 @@ function DrawerView({ drawer, onClosed }: DrawerViewProps) {
           float: formatMoney(drawer.summary.openingFloat),
         })}
       </Txt>
-      <DrawerActions drawer={drawer} onClosed={onClosed} />
+      {can('cash.manage') ? <DrawerActions drawer={drawer} onClosed={onClosed} /> : null}
       {can('report.view') ? <XReport drawer={drawer} /> : null}
       <MovementList movements={drawer.movements} />
     </>
   );
+}
+
+/** Whoever may only look is told there is none, not asked to open one. */
+function NoDrawer() {
+  const t = useTranslations('drawer');
+  if (useCan()('cash.manage')) return <OpenDrawerCard />;
+  return <EmptyState title={t('noneOpen')} />;
 }
