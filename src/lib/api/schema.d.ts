@@ -9924,6 +9924,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/subscription/price": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SubscriptionsController_price"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/subscription/checkout": {
         parameters: {
             query?: never;
@@ -9998,6 +10014,38 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["SubscriptionsController_switchToFree"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/offers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["OffersController_list"];
+        put?: never;
+        post: operations["OffersController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/offers/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["OffersController_update"];
+        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -11182,7 +11230,7 @@ export interface components {
         SettingLevel: "PLATFORM" | "PLAN" | "BUSINESS" | "BRANCH";
         DeskSettingDto: {
             /** @enum {string} */
-            key: "plan.trialDays" | "plan.invoiceDueDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
+            key: "plan.trialDays" | "plan.invoiceDueDays" | "plan.graceDays" | "plan.whenUnpaid" | "plan.closingDays" | "business.creditDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
             /** @enum {string} */
             unit: "days" | "hours" | "minutes" | "count" | "percent" | "money" | "choice";
             builtIn: number;
@@ -11206,7 +11254,7 @@ export interface components {
         };
         SettingDto: {
             /** @enum {string} */
-            key: "plan.trialDays" | "plan.invoiceDueDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
+            key: "plan.trialDays" | "plan.invoiceDueDays" | "plan.graceDays" | "plan.whenUnpaid" | "plan.closingDays" | "business.creditDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
             /** @enum {string} */
             unit: "days" | "hours" | "minutes" | "count" | "percent" | "money" | "choice";
             builtIn: number;
@@ -20835,6 +20883,8 @@ export interface components {
             /** @description Photos and papers, in MB; null for no limit */
             maxStorageMb: number | null;
             isActive: boolean;
+            /** @description What a new business with its package tries */
+            isTrial: boolean;
         };
         SuspensionDto: {
             /** Format: date-time */
@@ -20866,7 +20916,13 @@ export interface components {
             planCode: string;
             /** @enum {string} */
             cycle: "MONTHLY" | "YEARLY";
+            /** @description After the discount, before VAT */
             amount: number;
+            discount: number;
+            /** @description The offer used */
+            offerEn: string | null;
+            offerNe: string | null;
+            note: string | null;
             vatAmount: number;
             total: number;
             /** @enum {string} */
@@ -20927,11 +20983,22 @@ export interface components {
             hotel: boolean;
             off: components["schemas"]["ModuleCode"][];
         };
+        QuoteDto: {
+            /** @description Before the discount and VAT */
+            price: number;
+            discount: number;
+            offerEn: string | null;
+            offerNe: string | null;
+            vatAmount: number;
+            total: number;
+        };
         CheckoutDto: {
             /** @example starter */
             planCode: string;
             /** @enum {string} */
             cycle: "MONTHLY" | "YEARLY";
+            /** @example DASHAIN */
+            couponCode?: string;
         };
         PayeeBankDto: {
             name: string;
@@ -20965,6 +21032,51 @@ export interface components {
         FreePlanDto: {
             /** @description Which free plan; the one for what the business runs if none */
             planCode?: string;
+        };
+        OfferDto: {
+            id: string;
+            code: string | null;
+            nameEn: string;
+            nameNe: string;
+            percent: number | null;
+            amount: number | null;
+            /** Format: date */
+            startsOn: string;
+            /** Format: date */
+            endsOn: string | null;
+            maxUses: number | null;
+            planCodes: string[];
+            /** @enum {string|null} */
+            cycle: "MONTHLY" | "YEARLY" | null;
+            isFirstOnly: boolean;
+            isActive: boolean;
+            /** @description Paid invoices it was used on */
+            uses: number;
+        };
+        SaveOfferDto: {
+            /**
+             * @description What the owner types; none for an offer everyone gets
+             * @example DASHAIN
+             */
+            code?: string | null;
+            nameEn: string;
+            nameNe: string;
+            percent?: number | null;
+            /** @description Paisa off, before VAT */
+            amount?: number | null;
+            /** Format: date */
+            startsOn: string;
+            /** Format: date */
+            endsOn?: string | null;
+            /** @description How many businesses in all */
+            maxUses?: number | null;
+            /** @description Empty for every plan */
+            planCodes: string[];
+            /** @enum {string|null} */
+            cycle?: "MONTHLY" | "YEARLY" | null;
+            /** @description Only for a business that never paid before */
+            isFirstOnly: boolean;
+            isActive: boolean;
         };
         PlatformLoginDto: {
             email: string;
@@ -21166,6 +21278,9 @@ export interface components {
             planCode: string;
             /** @enum {string} */
             cycle: "MONTHLY" | "YEARLY";
+            couponCode?: string;
+            /** @description Printed on the invoice */
+            note?: string;
         };
         PlatformInvoiceDto: {
             id: string;
@@ -21173,7 +21288,13 @@ export interface components {
             planCode: string;
             /** @enum {string} */
             cycle: "MONTHLY" | "YEARLY";
+            /** @description After the discount, before VAT */
             amount: number;
+            discount: number;
+            /** @description The offer used */
+            offerEn: string | null;
+            offerNe: string | null;
+            note: string | null;
             vatAmount: number;
             total: number;
             /** @enum {string} */
@@ -21224,6 +21345,8 @@ export interface components {
             maxStorageMb?: number | null;
             nameNe?: string | null;
             isActive?: boolean;
+            /** @description New businesses try this one */
+            isTrial?: boolean;
         };
         UpdatePlanDto: {
             code?: string;
@@ -21238,6 +21361,8 @@ export interface components {
             maxStorageMb?: number | null;
             nameNe?: string | null;
             isActive?: boolean;
+            /** @description New businesses try this one */
+            isTrial?: boolean;
         };
         ChangeDeskPasswordDto: {
             currentPassword: string;
@@ -22197,7 +22322,7 @@ export interface operations {
                 search?: string;
                 adminId?: string;
                 businessId?: string;
-                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "legal_rate" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "subscription_offer" | "setting" | "legal_rate" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
                 /** @description First day */
                 from?: string;
                 /** @description Last day */
@@ -39491,6 +39616,29 @@ export interface operations {
             };
         };
     };
+    SubscriptionsController_price: {
+        parameters: {
+            query: {
+                planCode: string;
+                cycle: "MONTHLY" | "YEARLY";
+                couponCode?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QuoteDto"];
+                };
+            };
+        };
+    };
     SubscriptionsController_checkout: {
         parameters: {
             query?: never;
@@ -39597,6 +39745,69 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["SubscriptionDto"];
                 };
+            };
+        };
+    };
+    OffersController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OfferDto"][];
+                };
+            };
+        };
+    };
+    OffersController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveOfferDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OffersController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveOfferDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };
