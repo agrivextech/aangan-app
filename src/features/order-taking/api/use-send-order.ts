@@ -38,11 +38,14 @@ export function useSendOrder(target: OrderTarget) {
         return { queued: true, ref: local.id };
       }
     },
-    onSettled: () =>
-      Promise.all([
+    onSettled: async (result) => {
+      const fresh = Promise.all([
         queryClient.invalidateQueries({ queryKey: orderKeys.all() }),
         queryClient.invalidateQueries({ queryKey: FLOOR_KEY }),
-      ]),
+      ]);
+      // An order saved here must not wait for a server that does not answer.
+      if (!result?.queued) await fresh;
+    },
   });
 }
 

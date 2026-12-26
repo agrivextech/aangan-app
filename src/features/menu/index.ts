@@ -1,4 +1,4 @@
-export { posMenuKeys, usePosMenu } from './api/use-pos-menu';
+export { posMenuKeys, useMenusSaved, usePosMenu } from './api/use-pos-menu';
 export { menuAfterPicks } from './lib/after-picks';
 export {
   filterItems,

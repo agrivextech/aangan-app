@@ -9892,6 +9892,22 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/platform/usage": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PlatformController_usage"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/platform/businesses/{id}/owner-link": {
         parameters: {
             query?: never;
@@ -10462,6 +10478,150 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["VisitsOwnerController_stop"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/service-status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ServiceControlController_status"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/service": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ServiceControlController_desk"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/service/maintenance": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ServiceControlController_saveMaintenance"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/service/app": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ServiceControlController_saveApp"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/announcements": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["AnnouncementsDeskController_list"];
+        put?: never;
+        post: operations["AnnouncementsDeskController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/announcements/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["AnnouncementsDeskController_update"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/announcements/{id}/end": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["AnnouncementsDeskController_end"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/announcements": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["AnnouncementsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/announcements/{id}/read": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["AnnouncementsController_putAway"];
         delete?: never;
         options?: never;
         head?: never;
@@ -20395,6 +20555,33 @@ export interface components {
             data: components["schemas"]["PlatformBusinessRowDto"][];
             meta: components["schemas"]["PageMetaDto"];
         };
+        LimitsInUseDto: {
+            branches: number | null;
+            devices: number | null;
+            users: number | null;
+            rooms: number | null;
+            storageMb: number | null;
+        };
+        BusinessUsageDto: {
+            id: string;
+            name: string;
+            planName: string | null;
+            /**
+             * Format: date-time
+             * @description By anyone there
+             */
+            lastSignInAt: string | null;
+            /** Format: date-time */
+            lastBillAt: string | null;
+            /** @description In the last 30 days */
+            recentBills: number;
+            usage: components["schemas"]["UsageDto"];
+            limits: components["schemas"]["LimitsInUseDto"] | null;
+        };
+        BusinessUsagePageDto: {
+            data: components["schemas"]["BusinessUsageDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
         CreateClientDto: {
             /** @example Himalayan Brew */
             businessName: string;
@@ -20688,6 +20875,98 @@ export interface components {
         };
         AnswerVisitDto: {
             allow: boolean;
+        };
+        MaintenanceDto: {
+            messageEn: string;
+            messageNe: string;
+            /** @description When Aangan expects to be back; it does not end by itself */
+            until: string | null;
+        };
+        AppRuleDto: {
+            /** @description Older ones must update */
+            oldest: string | null;
+            /** @description Where to get it; the app store when empty */
+            downloadUrl: string | null;
+        };
+        ServiceStatusDto: {
+            maintenance: components["schemas"]["MaintenanceDto"] | null;
+            app: components["schemas"]["AppRuleDto"];
+        };
+        AppCopiesDto: {
+            /** @description 0 for copies too old to say */
+            version: string;
+            /** @description People signed in with it */
+            people: number;
+        };
+        DeskServiceDto: {
+            maintenance: components["schemas"]["MaintenanceDto"] | null;
+            app: components["schemas"]["AppRuleDto"];
+            /** @description Newest first */
+            copies: components["schemas"]["AppCopiesDto"][];
+        };
+        SaveMaintenanceDto: {
+            /** @description Shown to the business in its activity log */
+            reason: string;
+            isOn: boolean;
+            messageEn: string;
+            messageNe: string;
+            until: string | null;
+        };
+        SaveAppRuleDto: {
+            /** @description Shown to the business in its activity log */
+            reason: string;
+            /** @example 1.2.0 */
+            oldest: string | null;
+            downloadUrl: string | null;
+        };
+        ChosenBusinessDto: {
+            id: string;
+            name: string;
+        };
+        DeskAnnouncementDto: {
+            id: string;
+            titleEn: string;
+            titleNe: string;
+            bodyEn: string;
+            bodyNe: string;
+            isUrgent: boolean;
+            isForOwners: boolean;
+            /** @description Empty for all */
+            businesses: components["schemas"]["ChosenBusinessDto"][];
+            /** Format: date-time */
+            startsAt: string;
+            /** Format: date-time */
+            endsAt: string;
+            /** @description Who at Aangan wrote it */
+            by: string;
+            /** @description People who put it away */
+            reads: number;
+        };
+        AnnouncementPageDto: {
+            data: components["schemas"]["DeskAnnouncementDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        SaveAnnouncementDto: {
+            titleEn: string;
+            titleNe: string;
+            bodyEn: string;
+            bodyNe: string;
+            /** @description Stands out, for what cannot wait */
+            isUrgent: boolean;
+            /** @description Hidden from the rest of the staff */
+            isForOwners: boolean;
+            /** @description Who sees it; empty for every business */
+            businessIds: string[];
+            startsAt: string;
+            endsAt: string;
+        };
+        AnnouncementDto: {
+            id: string;
+            titleEn: string;
+            titleNe: string;
+            bodyEn: string;
+            bodyNe: string;
+            isUrgent: boolean;
         };
     };
     responses: never;
@@ -21318,7 +21597,7 @@ export interface operations {
                 search?: string;
                 adminId?: string;
                 businessId?: string;
-                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit";
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
                 /** @description First day */
                 from?: string;
                 /** @description Last day */
@@ -38519,6 +38798,32 @@ export interface operations {
             };
         };
     };
+    PlatformController_usage: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                status?: "TRIALING" | "ACTIVE" | "PAST_DUE" | "CANCELLED" | "EXPIRED";
+                /** @description Only those Aangan has suspended */
+                suspended?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BusinessUsagePageDto"];
+                };
+            };
+        };
+    };
     PlatformController_ownerLink: {
         parameters: {
             query?: never;
@@ -39380,6 +39685,218 @@ export interface operations {
         };
     };
     VisitsOwnerController_stop: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ServiceControlController_status: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceStatusDto"];
+                };
+            };
+        };
+    };
+    ServiceControlController_desk: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskServiceDto"];
+                };
+            };
+        };
+    };
+    ServiceControlController_saveMaintenance: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveMaintenanceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskServiceDto"];
+                };
+            };
+        };
+    };
+    ServiceControlController_saveApp: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveAppRuleDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskServiceDto"];
+                };
+            };
+        };
+    };
+    AnnouncementsDeskController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AnnouncementPageDto"];
+                };
+            };
+        };
+    };
+    AnnouncementsDeskController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveAnnouncementDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskAnnouncementDto"];
+                };
+            };
+        };
+    };
+    AnnouncementsDeskController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveAnnouncementDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskAnnouncementDto"];
+                };
+            };
+        };
+    };
+    AnnouncementsDeskController_end: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    AnnouncementsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AnnouncementDto"][];
+                };
+            };
+        };
+    };
+    AnnouncementsController_putAway: {
         parameters: {
             query?: never;
             header?: never;
