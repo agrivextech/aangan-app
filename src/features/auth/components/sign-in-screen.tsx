@@ -2,11 +2,12 @@ import { useState } from 'react';
 import { KeyboardAvoidingView, ScrollView, StyleSheet } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslations } from 'use-intl';
+import { Wordmark } from '@/components/layout/wordmark';
 import { Button } from '@/components/ui/button';
 import { Note } from '@/components/ui/note';
 import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
-import { MaintenanceBanner, UpdateBanner } from '@/features/service';
+import { MaintenanceBanner, SupportPanel, UpdateBanner } from '@/features/service';
 import { useHasRail } from '@/hooks/use-content-width';
 import { space } from '@/theme/tokens';
 import { useColors } from '@/theme/use-colors';
@@ -56,6 +57,7 @@ function FormSide({ isBeside }: { isBeside: boolean }) {
       ) : (
         <PasswordSide />
       )}
+      <SupportPanel />
       <Stack style={styles.language}>
         <LanguagePick />
       </Stack>
@@ -95,9 +97,7 @@ function Band({ isBeside = false }) {
         { backgroundColor: colors.brand, paddingTop: top },
       ]}
     >
-      <Txt size="display" weight="semibold" tone="onBrand">
-        Aangan
-      </Txt>
+      <Wordmark />
     </Stack>
   );
 }

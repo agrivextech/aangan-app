@@ -8,6 +8,7 @@ import { ScrollBody } from '@/components/ui/scroll-body';
 import { AccountPanels, useMe } from '@/features/auth';
 import { DailySummaryPanel } from '@/features/daily-summary';
 import { AlertChoices } from '@/features/notifications';
+import { SupportPanel } from '@/features/service';
 import { useColors } from '@/theme/use-colors';
 import { Screen } from './screen';
 import { useNavItems } from './use-nav-items';
@@ -38,6 +39,7 @@ export function MoreScreen() {
         <AlertsPanel />
         <DailySummaryPanel />
         <AccountPanels />
+        <SupportPanel />
       </ScrollBody>
     </Screen>
   );

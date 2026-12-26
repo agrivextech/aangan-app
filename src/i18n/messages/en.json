@@ -2683,5 +2683,10 @@
     "addHere": "Add Aangan to your authenticator app, then enter the code it shows.",
     "openApp": "Open my authenticator app",
     "manual": "Or type this key into it"
+  },
+  "supportContacts": {
+    "phone": "Call us",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
   }
 }

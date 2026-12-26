@@ -3,11 +3,11 @@ import type { Ticket } from '../types';
 const NO_PARTY = { name: null, pan: null, address: null, phone: null };
 
 /** A short bill to check the paper width and the cut. */
-export const sampleTicket = (): Ticket => ({
+export const sampleTicket = (product: string): Ticket => ({
   kind: 'BILL',
   heading: 'Test print',
   copyLabel: null,
-  seller: { name: 'Aangan', branch: '', pan: null, address: 'Printer check', phone: null },
+  seller: { name: product, branch: '', pan: null, address: 'Printer check', phone: null },
   footer: 'If this reads well and the paper cut, the printer is ready.',
   language: 'en',
   paperWidthMm: 80,
@@ -35,6 +35,6 @@ export const sampleTicket = (): Ticket => ({
   totalInWords: 'Rupees Three Hundred Seventy Only',
   payments: [],
   cashier: null,
-  printedBy: 'Aangan',
+  printedBy: product,
   printedAt: new Date().toISOString(),
 });
