@@ -1,4 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
+import { usePart } from '@/features/auth';
 import { LIVE_REFRESH_MS, orderKeys } from '@/features/orders';
 import { api } from '@/lib/api/client';
 import { unwrap } from '@/lib/api/unwrap';
@@ -15,20 +16,28 @@ export function useDeliveryBoard() {
 }
 
 export function useRiders() {
-  return useQuery({
-    queryKey: ['riders'] as const,
-    queryFn: async () => unwrap(await api.GET('/v1/orders/riders')),
-    staleTime: STAFF_STALE_MS,
-  });
+  const part = usePart('DELIVERY');
+  return part.only(
+    useQuery({
+      enabled: part.isOn,
+      queryKey: ['riders'] as const,
+      queryFn: async () => unwrap(await api.GET('/v1/orders/riders')),
+      staleTime: STAFF_STALE_MS,
+    }),
+  );
 }
 
 /** All partners, so old orders still show who brought them. */
 export function useDeliveryPartners() {
-  return useQuery({
-    queryKey: ['delivery-partners'] as const,
-    queryFn: async () => unwrap(await api.GET('/v1/delivery-partners')),
-    staleTime: STAFF_STALE_MS,
-  });
+  const part = usePart('DELIVERY');
+  return part.only(
+    useQuery({
+      enabled: part.isOn,
+      queryKey: ['delivery-partners'] as const,
+      queryFn: async () => unwrap(await api.GET('/v1/delivery-partners')),
+      staleTime: STAFF_STALE_MS,
+    }),
+  );
 }
 
 export function usePartnerName(partnerId: string | null | undefined): string | null {

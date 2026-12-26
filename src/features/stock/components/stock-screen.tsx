@@ -4,7 +4,7 @@ import { useTranslations } from 'use-intl';
 import { QueryView } from '@/components/layout/query-view';
 import { Screen } from '@/components/layout/screen';
 import { ChipGroup } from '@/components/ui/chip-group';
-import { useCan } from '@/features/auth';
+import { useCan, useHasPart } from '@/features/auth';
 import { space } from '@/theme/tokens';
 import { useShelf } from '../api/use-shelf';
 import { CountTab } from './count/count-tab';
@@ -17,13 +17,25 @@ type TabName = (typeof TABS)[number];
 
 const VIEWS = { count: CountTab, requests: RequestsTab, waste: WasteTab, receive: ReceiveTab };
 
+/** The tabs this person and this branch have a use for. */
+function useTabs(): TabName[] {
+  const can = useCan();
+  const hasPart = useHasPart();
+  const isShown: Record<TabName, boolean> = {
+    count: true,
+    requests: hasPart('CENTRAL_KITCHEN'),
+    waste: true,
+    receive: hasPart('PURCHASES') && can('purchase.manage'),
+  };
+  return TABS.filter((name) => isShown[name]);
+}
+
 /** Stock work done standing at the shelf. */
 export function StockScreen() {
   const t = useTranslations('stock');
-  const can = useCan();
   const shelf = useShelf();
   const [tab, setTab] = useState<TabName>('count');
-  const tabs = TABS.filter((name) => name !== 'receive' || can('purchase.manage'));
+  const tabs = useTabs();
   return (
     <Screen title={t('title')} backTo="/more">
       <View style={styles.tabs}>

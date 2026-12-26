@@ -1,4 +1,5 @@
 import { Tabs } from 'expo-router/js-tabs';
+import { partGate } from '@/components/layout/part-gate';
 import { TabBar } from '@/components/layout/tab-bar';
 import { BesideRail, useHasRail } from '@/hooks/use-content-width';
 
@@ -7,6 +8,7 @@ export default function TabsLayout() {
   return (
     <BesideRail value={hasRail}>
       <Tabs
+        screenLayout={partGate}
         screenOptions={{ headerShown: false, tabBarPosition: hasRail ? 'left' : 'bottom' }}
         tabBar={(props) => <TabBar {...props} />}
       >

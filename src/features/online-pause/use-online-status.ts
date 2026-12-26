@@ -1,7 +1,7 @@
 'use client';
 
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { useCan } from '@/features/auth';
+import { useCan, usePart } from '@/features/auth';
 import { api } from '@/lib/api/client';
 import { unwrap } from '@/lib/api/unwrap';
 
@@ -11,12 +11,15 @@ const REFRESH_MS = 60_000;
 /** Whether the café's web page is taking orders, for staff who may stop it. */
 export function useOnlineStatus() {
   const can = useCan();
-  return useQuery({
-    queryKey: KEY,
-    queryFn: async () => unwrap(await api.GET('/v1/online-settings/status')),
-    refetchInterval: REFRESH_MS,
-    enabled: can('order.take'),
-  });
+  const part = usePart('ONLINE_ORDERING');
+  return part.only(
+    useQuery({
+      enabled: part.isOn && can('order.take'),
+      queryKey: KEY,
+      queryFn: async () => unwrap(await api.GET('/v1/online-settings/status')),
+      refetchInterval: REFRESH_MS,
+    }),
+  );
 }
 
 /** Zero minutes starts taking orders again. */

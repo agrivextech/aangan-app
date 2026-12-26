@@ -1,4 +1,4 @@
-import { QueryClient } from '@tanstack/react-query';
+import { MutationCache, QueryCache, QueryClient } from '@tanstack/react-query';
 import { PersistQueryClientProvider } from '@tanstack/react-query-persist-client';
 import Constants from 'expo-constants';
 import { useState, type ReactNode } from 'react';
@@ -14,6 +14,28 @@ function shouldRetry(failureCount: number, error: unknown): boolean {
   return failureCount < MAX_RETRIES;
 }
 
+/** Refused by a part that was just switched off: ask again what is on, so it hides. */
+function createClient(): QueryClient {
+  const onError = (error: unknown) => {
+    if (isApiError(error) && error.code === 'MODULE_OFF')
+      void client.invalidateQueries({ queryKey: ['modules'] });
+  };
+  const client: QueryClient = new QueryClient({
+    queryCache: new QueryCache({ onError }),
+    mutationCache: new MutationCache({ onError }),
+    defaultOptions: {
+      queries: {
+        staleTime: STALE_MS,
+        gcTime: DAY_MS,
+        retry: shouldRetry,
+        refetchOnWindowFocus: false,
+      },
+      mutations: { retry: false, networkMode: 'always' },
+    },
+  });
+  return client;
+}
+
 export interface QueryProviderProps {
   children: ReactNode;
 }
@@ -24,20 +46,7 @@ export interface QueryProviderProps {
  * the order outbox decides what can wait for the connection.
  */
 export function QueryProvider({ children }: QueryProviderProps) {
-  const [client] = useState(
-    () =>
-      new QueryClient({
-        defaultOptions: {
-          queries: {
-            staleTime: STALE_MS,
-            gcTime: DAY_MS,
-            retry: shouldRetry,
-            refetchOnWindowFocus: false,
-          },
-          mutations: { retry: false, networkMode: 'always' },
-        },
-      }),
-  );
+  const [client] = useState(createClient);
   return (
     <PersistQueryClientProvider
       client={client}

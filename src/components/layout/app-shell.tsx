@@ -17,6 +17,7 @@ import { useErrorMessage } from '@/i18n/use-error-message';
 import { useOutboxSync } from '@/lib/offline/use-outbox';
 import { useColors } from '@/theme/use-colors';
 import { OfflineBanner } from './offline-banner';
+import { partGate, useLeaveHidden } from './part-gate';
 
 /** Everything behind sign-in: live updates, saved orders going out, and the shared banners. */
 export function AppShell() {
@@ -28,6 +29,7 @@ export function AppShell() {
   useOutboxSync();
   useMenusSaved(useCan()('order.take'));
   usePhoneAlerts(!!me.data);
+  useLeaveHidden();
   // Which tabs there are depends on it; without a connection it opens as a restaurant.
   const isFinding = modules.isPending && modules.fetchStatus !== 'paused';
   if (!me.data || isFinding) return <Opening me={me} />;
@@ -35,6 +37,7 @@ export function AppShell() {
     <View style={styles.fill}>
       <View style={styles.fill}>
         <Stack
+          screenLayout={partGate}
           screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.paper } }}
         />
       </View>

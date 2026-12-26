@@ -1,4 +1,5 @@
 import { useInfiniteQuery, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { usePart } from '@/features/auth';
 import { api } from '@/lib/api/client';
 import { unwrap } from '@/lib/api/unwrap';
 import type { QrPayment, QrStatus, StartQrInput } from '../types';
@@ -13,12 +14,15 @@ const byId = (id: string) => ({ params: { path: { id } } });
 
 /** Payment methods this branch collects with an automatic QR. */
 export function useQrMethods(isAllowed = true) {
-  return useQuery({
-    queryKey: qrKeys.methods(),
-    queryFn: async () => unwrap(await api.GET('/v1/qr-payments/methods')),
-    enabled: isAllowed,
-    staleTime: METHODS_STALE_MS,
-  });
+  const part = usePart('QR_PAYMENTS');
+  return part.only(
+    useQuery({
+      enabled: part.isOn && isAllowed,
+      queryKey: qrKeys.methods(),
+      queryFn: async () => unwrap(await api.GET('/v1/qr-payments/methods')),
+      staleTime: METHODS_STALE_MS,
+    }),
+  );
 }
 
 /** Asks for a QR once per client id; the API answers a repeat with the same QR. */
