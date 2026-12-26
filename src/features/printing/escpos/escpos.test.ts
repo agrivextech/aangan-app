@@ -47,7 +47,7 @@ describe('bills', () => {
     [80, 48],
     [58, 32],
   ] as const)('fit %i mm paper and end with a cut', (paper, width) => {
-    const data = invoiceBytes(sampleTicket(), paper);
+    const data = invoiceBytes(sampleTicket('Aangan'), paper);
     const lines = linesOf(data);
     expect(Math.max(...lines.map((line) => line.length))).toBe(width);
     expect(lines.some((line) => /^Total +Rs 370\.00$/.test(line))).toBe(true);
@@ -55,7 +55,7 @@ describe('bills', () => {
   });
 
   it('labels VAT with the rate the bill was issued at', () => {
-    const ticket = sampleTicket();
+    const ticket = sampleTicket('Aangan');
     const totals = { ...ticket.totals, vat: 5_550, vatRateBp: 1500 };
     expect(linesOf(invoiceBytes({ ...ticket, totals }, 80)).join('\n')).toMatch(/VAT 15% +55\.50/);
   });

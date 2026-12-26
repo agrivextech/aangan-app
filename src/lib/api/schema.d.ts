@@ -628,6 +628,70 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/product": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ProductController_view"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/product/logo/{version}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ProductController_logo"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/product": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ProductController_details"];
+        put: operations["ProductController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/product/logo": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ProductController_saveLogo"];
+        post?: never;
+        delete: operations["ProductController_removeLogo"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/platform/messages": {
         parameters: {
             query?: never;
@@ -11534,6 +11598,61 @@ export interface components {
             sortOrder: number;
             isActive: boolean;
         };
+        ProductShadesDto: {
+            brand: string;
+            brandPressed: string;
+            brandTint: string;
+            onBrand: string;
+            marigold: string;
+            marigoldTint: string;
+            onMarigold: string;
+        };
+        ProductColorsDto: {
+            day: components["schemas"]["ProductShadesDto"];
+            night: components["schemas"]["ProductShadesDto"];
+        };
+        ProductDto: {
+            nameEn: string;
+            nameNe: string;
+            logoUrl: string | null;
+            /** @description Null while the product has the colours it came with */
+            colors: components["schemas"]["ProductColorsDto"] | null;
+            supportPhone: string | null;
+            supportEmail: string | null;
+            supportWhatsapp: string | null;
+        };
+        ProductDeskDto: {
+            nameEn: string | null;
+            nameNe: string | null;
+            mainColor: string | null;
+            accentColor: string | null;
+            supportPhone: string | null;
+            supportEmail: string | null;
+            supportWhatsapp: string | null;
+            invoiceWordsEn: string | null;
+            invoiceWordsNe: string | null;
+            logoUrl: string | null;
+        };
+        SaveProductDto: {
+            /** @example Aangan */
+            nameEn?: string;
+            /** @example आँगन */
+            nameNe?: string;
+            /** @example #145a5e */
+            mainColor?: string;
+            /** @example #f0a81c */
+            accentColor?: string;
+            supportPhone?: string;
+            supportEmail?: string;
+            supportWhatsapp?: string;
+            /** @description Printed under each new plan invoice */
+            invoiceWordsEn?: string;
+            invoiceWordsNe?: string;
+        };
+        SaveLogoDto: {
+            /** @description A PNG, JPEG or WebP image, in base64 */
+            image: string;
+        };
         /** @enum {string} */
         MessageKey: "kot.new" | "kot.ready" | "order.kiosk" | "order.guest" | "order.online" | "table.call" | "table.bill" | "booking.asked" | "booking.cancelled" | "feedback.low" | "feedback.lowSilent" | "print.failed" | "cash.over" | "cash.short" | "expense.due" | "approval.order" | "approval.expense" | "approval.drawer" | "cheque.received" | "cheque.given" | "qrPayment.unplaced" | "qrPayment.unsure" | "bill.mismatch" | "bill.renumbered" | "cbms.failed" | "report.daily" | "stock.low" | "stock.expiring" | "stock.counted" | "stock.requested" | "stock.sent" | "stock.declined" | "purchase.dearer" | "hotel.sold" | "hotel.soldChanged" | "hotel.oversold" | "hotel.soldCancelled" | "hotel.calendarFailed" | "hotel.toClean" | "hotel.roomReady" | "hotel.repair" | "hotel.repairPlain" | "hotel.repairYours" | "hotel.auditDue" | "hotel.askedService" | "hotel.askedCleaning" | "hotel.askedLate" | "hotel.askedOut" | "hotel.askedOther" | "hotel.webAsked" | "hotel.webBooked" | "hotel.webCancelled" | "hotel.connectorFailed" | "attendance.newPhone" | "document.ended" | "document.ending" | "account.newDevice" | "auth.confirmEmail" | "auth.resetPassword" | "auth.welcome" | "report.dailyEmail" | "support.reply" | "account.closing" | "account.closingByUs" | "account.staysOpen" | "account.suspended" | "account.reopened" | "visit.started" | "visit.asked" | "visit.changes" | "vat.changed" | "bill.header" | "bill.footer" | "team.invite" | "team.request" | "team.problem" | "team.problemOver";
         /** @enum {string} */
@@ -21136,6 +21255,9 @@ export interface components {
             offerEn: string | null;
             offerNe: string | null;
             note: string | null;
+            /** @description The usual words under every invoice, as they were then */
+            wordsEn: string | null;
+            wordsNe: string | null;
             vatAmount: number;
             total: number;
             /** @enum {string} */
@@ -21513,6 +21635,9 @@ export interface components {
             offerEn: string | null;
             offerNe: string | null;
             note: string | null;
+            /** @description The usual words under every invoice, as they were then */
+            wordsEn: string | null;
+            wordsNe: string | null;
             vatAmount: number;
             total: number;
             /** @enum {string} */
@@ -22540,7 +22665,7 @@ export interface operations {
                 search?: string;
                 adminId?: string;
                 businessId?: string;
-                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "subscription_offer" | "setting" | "legal_rate" | "starter_list" | "message" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "subscription_offer" | "setting" | "legal_rate" | "starter_list" | "message" | "product" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
                 /** @description First day */
                 from?: string;
                 /** @description Last day */
@@ -22882,6 +23007,128 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    ProductController_view: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProductDto"];
+                };
+            };
+        };
+    };
+    ProductController_logo: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                version: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ProductController_details: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProductDeskDto"];
+                };
+            };
+        };
+    };
+    ProductController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveProductDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProductDeskDto"];
+                };
+            };
+        };
+    };
+    ProductController_saveLogo: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveLogoDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProductDeskDto"];
+                };
+            };
+        };
+    };
+    ProductController_removeLogo: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProductDeskDto"];
+                };
             };
         };
     };

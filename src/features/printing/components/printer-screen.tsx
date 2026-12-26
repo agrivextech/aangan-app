@@ -16,6 +16,7 @@ import {
   savePrinterSettings,
   usePrinterSettings,
 } from '../lib/printer-settings';
+import { useProductName } from '@/lib/product/product-state';
 import { sampleTicket } from '../lib/sample-ticket';
 import { sendToPrinter } from '../lib/send-to-printer';
 import { BluetoothField, NetworkField } from './printer-fields';
@@ -88,10 +89,11 @@ function TestButton({ isDisabled }: { isDisabled: boolean }) {
   const t = useTranslations('printing');
   const [isPrinting, setIsPrinting] = useState(false);
   const paper = usePrinterSettings((settings) => settings.paper);
+  const product = useProductName();
   const print = async () => {
     setIsPrinting(true);
     try {
-      await sendToPrinter(invoiceBytes(sampleTicket(), paper));
+      await sendToPrinter(invoiceBytes(sampleTicket(product), paper));
       toast.success(t('tested'));
     } catch {
       toast.error(t('unreachable'));

@@ -13,8 +13,10 @@ import { LanguageProvider } from '@/components/providers/language-provider';
 import { QueryProvider } from '@/components/providers/query-provider';
 import { Toasts } from '@/components/ui/toaster';
 import { AppLock, loadKeptLogin, lock } from '@/features/auth';
+import { useProductNews } from '@/features/service';
 import { restoreSession, useSessionState } from '@/lib/auth/session-state';
 import { watchForCrashes } from '@/lib/problems/report';
+import { loadProduct } from '@/lib/product/product-state';
 import { loadPreferences } from '@/lib/storage/preferences';
 import { useColors, useIsNight } from '@/theme/use-colors';
 
@@ -50,7 +52,7 @@ function useStart(): boolean {
   const [isRestored, setIsRestored] = useState(false);
   const isReady = isRestored && (hasFonts || !!fontError);
   useEffect(() => {
-    void Promise.all([loadPreferences(), restoreSession()])
+    void Promise.all([loadPreferences(), loadProduct(), restoreSession()])
       .then(() => Promise.all([lock(), loadKeptLogin()]))
       .finally(() => setIsRestored(true));
   }, []);
@@ -61,6 +63,7 @@ function useStart(): boolean {
 }
 
 function Screens() {
+  useProductNews();
   const colors = useColors();
   const isNight = useIsNight();
   const isSignedIn = useSessionState((state) => state.status === 'signed-in');
