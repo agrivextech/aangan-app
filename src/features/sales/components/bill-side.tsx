@@ -41,8 +41,8 @@ export function PaymentsPanel({ bill }: { bill: SaleBill }) {
   const t = useTranslations('sales');
   const can = useCan();
   const stamp = useStamp();
-  const { data } = useBillPayments(bill.id, can('payment.take'));
-  if (!can('payment.take')) return null;
+  const { data } = useBillPayments(bill.id, can('payment.view'));
+  if (!can('payment.view')) return null;
   const paid = { paid: formatMoney(bill.paidAmount), total: formatMoney(bill.total) };
   return (
     <Panel>

@@ -1,6 +1,16 @@
 import { useTranslations } from 'use-intl';
 
-const SYSTEM_ROLES = ['owner', 'manager', 'cashier', 'waiter', 'kitchen', 'rider'] as const;
+const SYSTEM_ROLES = [
+  'owner',
+  'manager',
+  'accountant',
+  'cashier',
+  'front_desk',
+  'waiter',
+  'kitchen',
+  'housekeeping',
+  'rider',
+] as const;
 type SystemRole = (typeof SYSTEM_ROLES)[number];
 
 const isSystemRole = (name: string): name is SystemRole =>

@@ -16,7 +16,7 @@ export function TodayStats() {
   return (
     <StatGrid>
       <SalesTiles />
-      {can('order.take') ? <FloorTiles /> : null}
+      {can('order.view') ? <FloorTiles /> : null}
     </StatGrid>
   );
 }

@@ -13,7 +13,8 @@ import type { KitchenLineStatus, KotLine } from '../types';
 export interface TicketLineProps {
   line: KotLine;
   isBusy: boolean;
-  onStep: (status: KitchenLineStatus) => void;
+  /** Missing for someone who may only look. */
+  onStep?: (status: KitchenLineStatus) => void;
 }
 
 /** The whole row is the button: a cook taps with a knuckle, not a fingertip. */
@@ -21,7 +22,7 @@ export function TicketLine({ line, isBusy, onStep }: TicketLineProps) {
   const t = useTranslations('kitchen.line');
   const localName = useLocalName();
   const colors = useColors();
-  const next = nextLineStatus(line.status);
+  const next = onStep ? nextLineStatus(line.status) : null;
   const isGone = line.status === 'CANCELLED' || line.status === 'SERVED';
   const tone = isGone || line.status === 'READY' ? 'inkMuted' : 'ink';
   return (
@@ -30,7 +31,7 @@ export function TicketLine({ line, isBusy, onStep }: TicketLineProps) {
       accessibilityLabel={`${line.quantity} ${localName(line)}`}
       accessibilityHint={next ? t(`step.${next}`) : undefined}
       disabled={!next || isBusy}
-      onPress={() => next && onStep(next)}
+      onPress={() => next && onStep?.(next)}
       style={({ pressed }) => [
         styles.row,
         { borderColor: colors.line },

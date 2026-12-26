@@ -54,7 +54,7 @@ function useShownActions(order: Order) {
     reprint: ticketsOf(order.items).length > 0,
     cancel: live.every(isUnsent) || can('order.cancel_item'),
   };
-  return ACTIONS.filter((action) => isShown[action.key]);
+  return can('order.edit') ? ACTIONS.filter((action) => isShown[action.key]) : [];
 }
 
 /** Everything done to an open order beyond adding dishes: tables, merge, move, void, reprint. */
@@ -62,7 +62,9 @@ export function OrderActionsMenu({ order }: { order: Order }) {
   const t = useTranslations('order.actions');
   const [isOpen, setIsOpen] = useState(false);
   const [current, setCurrent] = useState<ActionKey | null>(null);
+  const actions = useShownActions(order);
   const picked = ACTIONS.find((action) => action.key === current);
+  if (!actions.length) return null;
   return (
     <>
       <IconButton
@@ -75,7 +77,7 @@ export function OrderActionsMenu({ order }: { order: Order }) {
         isOpen={isOpen}
         onClose={() => setIsOpen(false)}
         title={t('menu')}
-        actions={useShownActions(order).map(({ key, icon }) => ({
+        actions={actions.map(({ key, icon }) => ({
           key,
           icon,
           label: t(`${key}.item`),

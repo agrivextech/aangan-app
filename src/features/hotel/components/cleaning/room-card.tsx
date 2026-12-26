@@ -1,3 +1,4 @@
+import { IfCan } from '@/features/auth';
 import { useState } from 'react';
 import { useTranslations } from 'use-intl';
 import { Badge, type BadgeTone } from '@/components/ui/badge';
@@ -29,7 +30,11 @@ export function RoomCard({ room }: { room: CleaningRoom }) {
         label={t('house.open', { room: number })}
         edge={room.isWanted && condition === 'DIRTY' ? 'warning' : undefined}
         onPress={() => setIsOpen(true)}
-        actions={<NextStep room={room} />}
+        actions={
+          <IfCan right="housekeeping.edit">
+            <NextStep room={room} />
+          </IfCan>
+        }
       >
         <Row gap={3} justify="space-between" align="flex-start">
           <Stack isGrowing>

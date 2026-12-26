@@ -16,12 +16,12 @@ export interface PickedLine {
 const ICONS = { edit: Pencil, complimentary: Gift, cancel: Ban };
 
 /** What this person may do to a saved line; the kitchen's progress decides most of it. */
-export function useLineKinds(isEditable: boolean) {
+export function useLineKinds(canChange: boolean) {
   const can = useCan();
   const canCancelSent = can('order.cancel_item');
   const canGift = can('order.complimentary');
   return (line: OrderLine): LineKind[] => {
-    if (!isEditable || line.status === 'CANCELLED') return [];
+    if (!canChange || line.status === 'CANCELLED') return [];
     const unsent = isUnsent(line);
     const kinds: LineKind[] = [];
     if (unsent) kinds.push('edit');

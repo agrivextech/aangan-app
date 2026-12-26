@@ -40,7 +40,7 @@ export function StayCard({ stay, rooms }: StayCardProps) {
         {stay.warning ? <Txt tone="danger">{stay.warning}</Txt> : null}
         {stay.note ? <Txt>{stay.note}</Txt> : null}
         {stay.guestPhone ? <PhoneLink phone={stay.guestPhone} /> : null}
-        {isComing && can('hotel.book') ? <CheckIn stay={stay} rooms={rooms} /> : null}
+        {isComing && can('booking.edit') ? <CheckIn stay={stay} rooms={rooms} /> : null}
       </Stack>
     </Panel>
   );

@@ -10,7 +10,7 @@ const ITEMS: Record<Place, NavItem[]> = { tabs: TAB_ITEMS, more: MORE_ITEMS };
 export function useNavItems(place: Place): NavItem[] {
   const can = useCan();
   const hasPart = useHasPart();
-  const hasQr = !!useQrMethods(can('payment.take')).data?.length;
+  const hasQr = !!useQrMethods(can('payment.view')).data?.length;
   const isOnlyHotel = useIsOnlyHotel();
   return useMemo(
     () =>

@@ -1,3 +1,4 @@
+import { IfCan, useCan } from '@/features/auth';
 import { CheckCheck } from 'lucide-react-native';
 import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
@@ -48,7 +49,9 @@ export function TicketCard({ kot }: { kot: Kot }) {
         </View>
       ) : null}
       <TicketLines kot={kot} />
-      <BumpButton kot={kot} />
+      <IfCan right="kitchen.edit">
+        <BumpButton kot={kot} />
+      </IfCan>
     </View>
   );
 }
@@ -93,6 +96,7 @@ function TicketLines({ kot }: { kot: Kot }) {
   const t = useTranslations('kitchen.ticket');
   const courses = byCourse(kot.items);
   const step = useLineStep();
+  const canStep = useCan()('kitchen.edit');
   return courses.map(({ course, lines }) => (
     <View key={course}>
       {courses.length > 1 ? (
@@ -105,7 +109,7 @@ function TicketLines({ kot }: { kot: Kot }) {
           key={line.id}
           line={line}
           isBusy={step.busyId === line.id}
-          onStep={(status) => step.run(line.id, status)}
+          onStep={canStep ? (status) => step.run(line.id, status) : undefined}
         />
       ))}
     </View>

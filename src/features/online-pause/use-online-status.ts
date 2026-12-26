@@ -14,7 +14,7 @@ export function useOnlineStatus() {
   const part = usePart('ONLINE_ORDERING');
   return part.only(
     useQuery({
-      enabled: part.isOn && can('order.take'),
+      enabled: part.isOn && can('order.edit'),
       queryKey: KEY,
       queryFn: async () => unwrap(await api.GET('/v1/online-settings/status')),
       refetchInterval: REFRESH_MS,

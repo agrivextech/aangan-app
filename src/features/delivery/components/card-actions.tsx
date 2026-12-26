@@ -23,10 +23,11 @@ export function CardActions({ order, stage, onSendOut, onFail }: CardActionsProp
   const t = useTranslations('delivery.actions');
   const can = useCan();
   const router = useRouter();
+  const canMove = can('order.edit');
   const showPay = paymentProgress(order) !== 'paid' && can('bill.create');
   return (
     <>
-      {stage === 'toSend' ? (
+      {canMove && stage === 'toSend' ? (
         <Button
           isWide
           icon={Bike}
@@ -35,8 +36,8 @@ export function CardActions({ order, stage, onSendOut, onFail }: CardActionsProp
           onPress={() => onSendOut(order)}
         />
       ) : null}
-      {stage === 'onTheWay' ? <RoadActions order={order} onFail={onFail} /> : null}
-      {stage === 'failed' ? <RetryButton order={order} /> : null}
+      {canMove && stage === 'onTheWay' ? <RoadActions order={order} onFail={onFail} /> : null}
+      {canMove && stage === 'failed' ? <RetryButton order={order} /> : null}
       {showPay ? (
         <Button
           isWide

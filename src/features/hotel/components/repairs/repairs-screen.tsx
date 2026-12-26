@@ -1,3 +1,4 @@
+import { IfCan } from '@/features/auth';
 import { Plus } from 'lucide-react-native';
 import { useState } from 'react';
 import { useTranslations } from 'use-intl';
@@ -21,9 +22,12 @@ export function RepairsScreen() {
       title={nav('repairs')}
       backTo="/more"
       footer={
-        <ScreenFooter>
-          <Button size="lg" icon={Plus} label={t('add')} onPress={() => setIsReporting(true)} />
-        </ScreenFooter>
+        <IfCan right="repair.add">
+          {' '}
+          <ScreenFooter>
+            <Button size="lg" icon={Plus} label={t('add')} onPress={() => setIsReporting(true)} />
+          </ScreenFooter>
+        </IfCan>
       }
     >
       <QueryView query={query}>

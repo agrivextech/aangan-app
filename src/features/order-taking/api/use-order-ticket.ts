@@ -1,3 +1,4 @@
+import { useCan } from '@/features/auth';
 import { useRouter } from 'expo-router';
 import { useTranslations } from 'use-intl';
 import {
@@ -56,6 +57,8 @@ export function useOrderTicket(target: OrderTarget, order: Order | undefined) {
   const draft = draftFor(target);
   const lines = useCartLines(draft);
   const store = useCartStore.getState();
+  const can = useCan();
+  const isEditable = !order || order.status === 'OPEN';
   const unsentOnOrder = (order?.items ?? []).filter((line) => line.status === 'PENDING');
   const waiting = cartCount(lines) + unsentOnOrder.reduce((sum, line) => sum + line.quantity, 0);
   return {
@@ -65,7 +68,9 @@ export function useOrderTicket(target: OrderTarget, order: Order | undefined) {
     lines,
     waiting,
     total: (order?.subtotal ?? 0) + cartTotal(lines),
-    isEditable: !order || order.status === 'OPEN',
+    isEditable,
+    canAdd: isEditable && can('order.add'),
+    canChange: isEditable && can('order.edit'),
     add: (line: Parameters<typeof store.add>[1]) => store.add(draft, line),
     setQuantity: (id: string, quantity: number) => store.setQuantity(draft, id, quantity),
     setCourse: (id: string, course: number) => store.setCourse(draft, id, course),

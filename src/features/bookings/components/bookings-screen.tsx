@@ -1,3 +1,4 @@
+import { IfCan } from '@/features/auth';
 import { Plus } from 'lucide-react-native';
 import { useState } from 'react';
 import { useTranslations } from 'use-intl';
@@ -31,9 +32,11 @@ export function BookingsScreen() {
       detail={query.data && !isDeposits ? t('expected', expectedGuests(query.data)) : undefined}
       backTo="/more"
       footer={
-        <ScreenFooter>
-          <Button size="lg" icon={Plus} label={t('add')} onPress={() => setEditing('new')} />
-        </ScreenFooter>
+        <IfCan right="reservation.add">
+          <ScreenFooter>
+            <Button size="lg" icon={Plus} label={t('add')} onPress={() => setEditing('new')} />
+          </ScreenFooter>
+        </IfCan>
       }
     >
       <Stack gap={3} style={{ paddingVertical: space(3) }}>

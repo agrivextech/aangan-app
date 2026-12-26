@@ -7,12 +7,14 @@ import { PasswordInput } from '@/components/ui/password-input';
 import { Sheet } from '@/components/ui/sheet';
 import { useMutationFeedback } from '@/hooks/use-mutation-feedback';
 import { useChangePassword } from '../api/use-account';
+import { usePasswordHint } from '../hooks/use-password-hint';
 import { newPasswordSchema, type NewPasswordValues } from '../schemas/sign-in.schema';
 
 const EMPTY: NewPasswordValues = { currentPassword: '', newPassword: '' };
 
 export function PasswordSheet({ isOpen, onClose }: { isOpen: boolean; onClose: () => void }) {
   const t = useTranslations('app.account');
+  const rule = usePasswordHint();
   const change = useChangePassword();
   const feedback = useMutationFeedback();
   const { control, handleSubmit, reset } = useForm<NewPasswordValues>({
@@ -38,7 +40,7 @@ export function PasswordSheet({ isOpen, onClose }: { isOpen: boolean; onClose: (
         control={control}
         name="newPassword"
         label={t('new')}
-        hint={t('newHint')}
+        hint={`${rule} ${t('newHint')}`}
         as={PasswordInput}
       />
     </Sheet>

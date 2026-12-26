@@ -85,7 +85,7 @@ function CardActions({ order }: { order: Order }) {
   const handOver = useHandOver();
   const { run } = useMutationFeedback();
   const showPay = paymentProgress(order) !== 'paid' && can('bill.create');
-  const showHandOver = canHandOver(order) && can('order.take');
+  const showHandOver = canHandOver(order) && can('order.edit');
   return (
     <>
       {showPay ? (

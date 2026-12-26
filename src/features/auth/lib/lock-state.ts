@@ -4,8 +4,9 @@ import { useSessionState } from '@/lib/auth/session-state';
 import { usePreferences } from '@/lib/storage/preferences';
 import { hasPhoneLock } from './phone-lock';
 
-/** Long enough to answer a call or scan a QR without unlocking again. */
-const GRACE_MS = 60_000;
+/** Long enough to answer a call or scan a QR; the business may choose otherwise. */
+const GRACE_MINUTES = 1;
+const MINUTE_MS = 60_000;
 
 export const useLockState = create<{ isLocked: boolean }>()(() => ({ isLocked: false }));
 
@@ -24,7 +25,7 @@ export async function lock(): Promise<void> {
 }
 
 /** A clock turned back while away counts as a long time, not a short one. */
-export function wasAwayLong(leftAt: number, now: number): boolean {
+export function wasAwayLong(leftAt: number, now: number, minutes = GRACE_MINUTES): boolean {
   const away = now - leftAt;
-  return away < 0 || away >= GRACE_MS;
+  return away < 0 || away >= minutes * MINUTE_MS;
 }

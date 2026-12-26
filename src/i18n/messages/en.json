@@ -284,7 +284,9 @@
     "BUSINESS_SUSPENDED": "Aangan has suspended this account, so nothing can be saved. The owner can ask Aangan for help.",
     "STORAGE_FULL": "There is no room left for files on this plan. The owner can ask Aangan for more.",
     "MAINTENANCE": "Aangan is being worked on. Try again in a few minutes.",
-    "APP_TOO_OLD": "This Aangan app is too old. Update it to sign in."
+    "APP_TOO_OLD": "This Aangan app is too old. Update it to sign in.",
+    "CODE_SETUP_REQUIRED": "Set up your sign-in code.",
+    "PASSWORD_TOO_WEAK": "Use at least {length} characters{mix, select, yes {, with letters and numbers} other {}}."
   },
   "form": {
     "required": "Fill this in.",
@@ -317,7 +319,9 @@
     "positive": "Enter more than zero.",
     "creditReason": "Say why, in at least 3 characters.",
     "moreThanRefundable": "That's more than is left to give back.",
-    "voucherCode": "Enter the voucher code."
+    "voucherCode": "Enter the voucher code.",
+    "passwordRule": "At least {length} characters.",
+    "passwordRuleMix": "At least {length} characters, with letters and numbers."
   },
   "auth": {
     "roles": {
@@ -326,7 +330,10 @@
       "cashier": "Cashier",
       "waiter": "Waiter",
       "kitchen": "Kitchen",
-      "rider": "Rider"
+      "rider": "Rider",
+      "accountant": "Accountant",
+      "front_desk": "Front desk",
+      "housekeeping": "Housekeeping"
     }
   },
   "shell": {
@@ -1984,7 +1991,7 @@
       "password": "Change password",
       "current": "Current password",
       "new": "New password",
-      "newHint": "At least 8 characters. You stay signed in here only.",
+      "newHint": "You stay signed in here only.",
       "changed": "Password changed",
       "signOut": "Remove from this phone",
       "signOutTitle": "Remove your account from this phone?",
@@ -2655,5 +2662,24 @@
     "from": "From Aangan",
     "later": "Close, and read it later",
     "done": "Got it"
+  },
+  "signInCode": {
+    "offHint": "You need a free authenticator app on your phone, such as Google Authenticator. It works without internet.",
+    "password": "Your password",
+    "next": "Next",
+    "code": "Code from the app",
+    "codeHint": "The 6 digits it shows now.",
+    "turnOn": "Turn on",
+    "kept": "I've saved them",
+    "needed": {
+      "title": "Set up your sign-in code",
+      "about": "{business} asks for a six-digit code from your phone as well as your password. It takes a minute, once."
+    },
+    "backupTitle": "Save your backup codes",
+    "backupAbout": "The sign-in code is on. If you lose your phone, each of these signs you in once. They are shown only now.",
+    "noApp": "No authenticator app found on this phone. Install one, or type the key into it.",
+    "addHere": "Add Aangan to your authenticator app, then enter the code it shows.",
+    "openApp": "Open my authenticator app",
+    "manual": "Or type this key into it"
   }
 }

@@ -25,7 +25,7 @@ function useTabs(): TabName[] {
     count: true,
     requests: hasPart('CENTRAL_KITCHEN'),
     waste: true,
-    receive: hasPart('PURCHASES') && can('purchase.manage'),
+    receive: hasPart('PURCHASES') && can('purchase.add'),
   };
   return TABS.filter((name) => isShown[name]);
 }
