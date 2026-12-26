@@ -10,7 +10,7 @@ import {
 import { useState } from 'react';
 import { useTranslations } from 'use-intl';
 import { Row } from '@/components/ui/stack';
-import { useCan } from '@/features/auth';
+import { useCan, useHasPart } from '@/features/auth';
 import { formatMoney } from '@/lib/format/money';
 import type { Checkout } from '../../hooks/use-checkout';
 import { countLeft } from '../../lib/split';
@@ -54,12 +54,13 @@ export function AdjustPanel({ checkout }: { checkout: Checkout }) {
 
 function useOffered({ adjustments, billable }: Checkout): Editing[] {
   const can = useCan();
+  const hasPart = useHasPart();
   const offers: [Editing, boolean][] = [
-    ['customer', true],
+    ['customer', hasPart('CUSTOMERS')],
     ['discount', can('bill.discount')],
     ['split', countLeft(billable) > 1],
-    ['coupon', true],
-    ['points', (adjustments.customer?.loyaltyPoints ?? 0) > 0],
+    ['coupon', hasPart('COUPONS')],
+    ['points', hasPart('LOYALTY') && (adjustments.customer?.loyaltyPoints ?? 0) > 0],
     ['buyer', true],
   ];
   return offers.filter(([, isOffered]) => isOffered).map(([key]) => key);

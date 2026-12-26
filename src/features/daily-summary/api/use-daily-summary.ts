@@ -1,4 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { usePart } from '@/features/auth';
 import { api } from '@/lib/api/client';
 import type { components } from '@/lib/api/schema';
 import { unwrap } from '@/lib/api/unwrap';
@@ -9,10 +10,14 @@ const KEY = ['daily-summary'] as const;
 
 /** When this person gets the day's figures, if they want them. */
 export function useDailySummary() {
-  return useQuery({
-    queryKey: KEY,
-    queryFn: async () => unwrap(await api.GET('/v1/daily-summary')),
-  });
+  const part = usePart('DAILY_SUMMARY');
+  return part.only(
+    useQuery({
+      enabled: part.isOn,
+      queryKey: KEY,
+      queryFn: async () => unwrap(await api.GET('/v1/daily-summary')),
+    }),
+  );
 }
 
 export function useSaveDailySummary() {

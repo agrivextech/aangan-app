@@ -2,6 +2,7 @@ import { PackageSearch, RotateCcw, Sparkles, Wrench } from 'lucide-react-native'
 import { useState } from 'react';
 import { useTranslations } from 'use-intl';
 import { MenuSheet, type MenuAction } from '@/components/ui/menu-sheet';
+import { useHasPart } from '@/features/auth';
 import { useMutationFeedback } from '@/hooks/use-mutation-feedback';
 import { useSetCondition } from '../../api/use-house';
 import type { CleaningRoom, RoomCondition } from '../../types';
@@ -19,11 +20,22 @@ export function RoomMenu({ room, isOpen, onClose }: RoomMenuProps) {
   const t = useTranslations('hotel');
   const [form, setForm] = useState<'repair' | 'found' | null>(null);
   const marks = useMarks(room);
-  const actions: MenuAction[] = [
-    ...marks,
-    { key: 'repair', label: t('repairs.add'), icon: Wrench, onPress: () => setForm('repair') },
-    { key: 'found', label: t('lost.add'), icon: PackageSearch, onPress: () => setForm('found') },
-  ];
+  const hasPart = useHasPart();
+  const actions: MenuAction[] = [...marks];
+  if (hasPart('REPAIRS'))
+    actions.push({
+      key: 'repair',
+      label: t('repairs.add'),
+      icon: Wrench,
+      onPress: () => setForm('repair'),
+    });
+  if (hasPart('LOST_PROPERTY'))
+    actions.push({
+      key: 'found',
+      label: t('lost.add'),
+      icon: PackageSearch,
+      onPress: () => setForm('found'),
+    });
   const close = () => setForm(null);
   return (
     <>

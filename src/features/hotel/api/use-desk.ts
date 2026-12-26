@@ -1,4 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
+import { usePart } from '@/features/auth';
 import { api } from '@/lib/api/client';
 import { unwrap } from '@/lib/api/unwrap';
 import { hotelKeys } from './keys';
@@ -13,13 +14,17 @@ export const useBoard = () =>
   });
 
 /** Still waiting for an answer; the API sends the latest answered ones along. */
-export const useStayRequests = (isEnabled = true) =>
-  useQuery({
-    queryKey: hotelKeys.of('requests'),
-    queryFn: async () => unwrap(await api.GET('/v1/hotel/stay-requests')),
-    select: (requests) => requests.filter(({ status }) => status === 'OPEN'),
-    enabled: isEnabled,
-  });
+export function useStayRequests(isEnabled = true) {
+  const part = usePart('ROOMS');
+  return part.only(
+    useQuery({
+      enabled: part.isOn && isEnabled,
+      queryKey: hotelKeys.of('requests'),
+      queryFn: async () => unwrap(await api.GET('/v1/hotel/stay-requests')),
+      select: (requests) => requests.filter(({ status }) => status === 'OPEN'),
+    }),
+  );
+}
 
 export interface RequestEnd {
   id: string;

@@ -10628,6 +10628,102 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/platform/modules": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DeskModulesController_view"];
+        put: operations["DeskModulesController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/modules/check": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["DeskModulesController_check"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/modules/copy/check": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["DeskModulesController_checkCopy"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/modules/copy": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["DeskModulesController_copy"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/modules": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["OwnModulesController_list"];
+        put: operations["OwnModulesController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/modules/check": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OwnModulesController_check"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
 }
 export type webhooks = Record<string, never>;
 export interface components {
@@ -20414,10 +20510,13 @@ export interface components {
             ownLimits: components["schemas"]["OwnLimitsDto"] | null;
             invoices: components["schemas"]["SubscriptionInvoiceDto"][];
         };
+        /** @enum {string} */
+        ModuleCode: "MENU" | "PRICE_LISTS" | "ORDERS" | "TABLES" | "KITCHEN" | "TAKEAWAY" | "DELIVERY" | "RESERVATIONS" | "WAITING_LIST" | "ORDER_BOARD" | "GUEST_DISPLAY" | "KIOSK" | "QR_ORDERING" | "ONLINE_ORDERING" | "QUOTATIONS" | "CUSTOMERS" | "PROMOTIONS" | "COUPONS" | "VOUCHERS" | "LOYALTY" | "MEMBERSHIPS" | "CAMPAIGNS" | "COMPLAINTS" | "FEEDBACK" | "WEBSITE" | "STOCK" | "RECIPES" | "BAR_STOCK" | "PURCHASES" | "SUPPLIER_QUOTES" | "GOODS_RECEIVED" | "CENTRAL_KITCHEN" | "IMPORTS" | "CASH_DRAWER" | "QR_PAYMENTS" | "EXPENSES" | "APPROVALS" | "REPORTS" | "DAILY_SUMMARY" | "MULTI_BRANCH" | "ACCOUNTING" | "BANKING" | "CHEQUES" | "BUDGETS" | "DEPARTMENT_PROFIT" | "FOREIGN_CURRENCY" | "FIXED_ASSETS" | "YEAR_END" | "STAFF" | "ATTENDANCE" | "SALARY" | "STAFF_DOCUMENTS" | "STAFF_TARGETS" | "ROOMS" | "GUEST_BILLS" | "NIGHT_AUDIT" | "FRONT_DESK" | "HOUSEKEEPING" | "REPAIRS" | "LOST_PROPERTY" | "EVENTS" | "TRAVEL_ACCOUNTS" | "BOOKING_CHANNELS" | "ROOM_BOOKING" | "FOREIGN_GUESTS" | "DOOR_LOCK" | "TELEPHONE" | "WIFI" | "SUPPORT" | "GUIDES";
         ModulesDto: {
             package: components["schemas"]["PlanPackage"];
             restaurant: boolean;
             hotel: boolean;
+            off: components["schemas"]["ModuleCode"][];
         };
         CheckoutDto: {
             /** @example starter */
@@ -20474,7 +20573,7 @@ export interface components {
             /** @description Set for the ready-made roles, whose name is translated */
             roleCode: string | null;
             isSuperadmin: boolean;
-            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
+            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "module.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
             /** @description False until they set one up; nothing else opens before */
             hasSignInCode: boolean;
         };
@@ -20809,12 +20908,12 @@ export interface components {
             code: string | null;
             name: string;
             isSuperadmin: boolean;
-            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
+            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "module.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
             people: number;
         };
         SaveDeskRoleDto: {
             name: string;
-            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
+            permissions: ("business.view" | "business.create" | "business.manage" | "business.suspend" | "business.access" | "business.visit" | "ticket.manage" | "problem.manage" | "invoice.view" | "invoice.manage" | "plan.manage" | "module.manage" | "setting.manage" | "announcement.manage" | "log.view")[];
         };
         JoinTeamDto: {
             token: string;
@@ -20967,6 +21066,98 @@ export interface components {
             bodyEn: string;
             bodyNe: string;
             isUrgent: boolean;
+        };
+        /** @enum {string} */
+        SwitchLevel: "PLAN" | "BUSINESS" | "BRANCH";
+        /** @enum {string} */
+        ModuleGroup: "RESTAURANT" | "GUESTS" | "STOCK" | "MONEY" | "STAFF" | "HOTEL" | "HELP";
+        /** @enum {string} */
+        ModuleReason: "ALWAYS_WAS" | "PLAN" | "BUSINESS" | "BRANCH" | "OWNER" | "NEEDS_OTHER" | "OTHER_SIDE";
+        /**
+         * @description What was chosen at this very level
+         * @enum {string}
+         */
+        ModuleChoice: "ON" | "OFF" | "FOLLOW";
+        ModuleStateDto: {
+            code: components["schemas"]["ModuleCode"];
+            group: components["schemas"]["ModuleGroup"];
+            needs: components["schemas"]["ModuleCode"][];
+            isOn: boolean;
+            isLocked: boolean;
+            reason: components["schemas"]["ModuleReason"];
+            /** @description What was chosen at this very level */
+            choice: components["schemas"]["ModuleChoice"];
+        };
+        NamedPlaceDto: {
+            id: string;
+            name: string;
+        };
+        DeskModulesDto: {
+            name: string;
+            modules: components["schemas"]["ModuleStateDto"][];
+            /** @description Of a business; empty for a plan or a branch */
+            branches: components["schemas"]["NamedPlaceDto"][];
+        };
+        ModuleChangeDto: {
+            module: components["schemas"]["ModuleCode"];
+            choice: components["schemas"]["ModuleChoice"];
+            /** @description The owner may not hide it */
+            isLocked?: boolean;
+        };
+        CheckModulesDto: {
+            level: components["schemas"]["SwitchLevel"];
+            scopeId: string;
+            changes: components["schemas"]["ModuleChangeDto"][];
+        };
+        ModuleLossDto: {
+            module: components["schemas"]["ModuleCode"];
+            branches: number;
+            /** @description Unfinished work in it */
+            open: number;
+            /** @description It cannot go off until that is finished */
+            isBlocked: boolean;
+        };
+        ModuleGainDto: {
+            module: components["schemas"]["ModuleCode"];
+            branches: number;
+        };
+        ModuleEffectDto: {
+            off: components["schemas"]["ModuleLossDto"][];
+            on: components["schemas"]["ModuleGainDto"][];
+            businesses: number;
+            isBlocked: boolean;
+        };
+        SaveModulesDto: {
+            level: components["schemas"]["SwitchLevel"];
+            scopeId: string;
+            changes: components["schemas"]["ModuleChangeDto"][];
+            reason: string;
+        };
+        CheckCopyDto: {
+            fromBusinessId: string;
+            toBusinessIds: string[];
+        };
+        CopyEffectDto: {
+            off: components["schemas"]["ModuleLossDto"][];
+            on: components["schemas"]["ModuleGainDto"][];
+            businesses: number;
+            isBlocked: boolean;
+            businessId: string;
+            name: string;
+        };
+        CopyModulesDto: {
+            fromBusinessId: string;
+            toBusinessIds: string[];
+            reason: string;
+        };
+        OwnModuleChangeDto: {
+            module: components["schemas"]["ModuleCode"];
+            choice: components["schemas"]["ModuleChoice"];
+        };
+        OwnModulesDto: {
+            changes: components["schemas"]["OwnModuleChangeDto"][];
+            /** @description For every branch, not only this one */
+            isEveryBranch?: boolean;
         };
     };
     responses: never;
@@ -21597,7 +21788,7 @@ export interface operations {
                 search?: string;
                 adminId?: string;
                 businessId?: string;
-                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "module" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
                 /** @description First day */
                 from?: string;
                 /** @description Last day */
@@ -39912,6 +40103,183 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+        };
+    };
+    DeskModulesController_view: {
+        parameters: {
+            query: {
+                level: components["schemas"]["SwitchLevel"];
+                scopeId: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskModulesDto"];
+                };
+            };
+        };
+    };
+    DeskModulesController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveModulesDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DeskModulesDto"];
+                };
+            };
+        };
+    };
+    DeskModulesController_check: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CheckModulesDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ModuleEffectDto"];
+                };
+            };
+        };
+    };
+    DeskModulesController_checkCopy: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CheckCopyDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CopyEffectDto"][];
+                };
+            };
+        };
+    };
+    DeskModulesController_copy: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CopyModulesDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    OwnModulesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ModuleStateDto"][];
+                };
+            };
+        };
+    };
+    OwnModulesController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OwnModulesDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ModuleStateDto"][];
+                };
+            };
+        };
+    };
+    OwnModulesController_check: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OwnModulesDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ModuleEffectDto"];
+                };
             };
         };
     };

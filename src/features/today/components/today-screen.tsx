@@ -10,7 +10,7 @@ import { PanelColumns } from '@/components/ui/panel-columns';
 import { ScrollBody } from '@/components/ui/scroll-body';
 import { Stack } from '@/components/ui/stack';
 import { Txt } from '@/components/ui/txt';
-import { useCan, useMe, useRuns } from '@/features/auth';
+import { useCan, useHasPart, useMe, useRuns } from '@/features/auth';
 import {
   DailySalesChart,
   HourlySalesChart,
@@ -35,13 +35,14 @@ export function TodayScreen({ actions }: { actions?: ReactNode }) {
   const { data: me } = useMe();
   const can = useCan();
   const hasHotel = useRuns('hotel');
+  const hasDesk = useHasPart()('FRONT_DESK') && hasHotel;
   const hasMenu = useRuns('restaurant');
   const pull = usePullRefresh(() => client.invalidateQueries({ queryKey: reportKeys.all() }));
   const today = kathmanduToday();
   return (
     <Screen title={me?.branch.name ?? ''} actions={actions}>
       <ScrollBody isFull {...pull}>
-        {hasHotel && can('hotel.view') ? <HotelStats /> : null}
+        {hasDesk && can('hotel.view') ? <HotelStats /> : null}
         <TodayStats />
         <PanelColumns>
           <AttentionList />

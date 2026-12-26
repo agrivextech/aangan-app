@@ -10,7 +10,7 @@ import { useState } from 'react';
 import { useTranslations } from 'use-intl';
 import { Button } from '@/components/ui/button';
 import { Row, Stack } from '@/components/ui/stack';
-import { useCan } from '@/features/auth';
+import { useCan, useHasPart } from '@/features/auth';
 import type { Drawer } from '../types';
 import { CloseSheet } from './close-sheet';
 import { ExpenseSheet } from './expense-sheet';
@@ -35,10 +35,11 @@ export interface DrawerActionsProps {
 export function DrawerActions({ drawer, onClosed }: DrawerActionsProps) {
   const t = useTranslations('drawer.actions');
   const can = useCan();
+  const hasPart = useHasPart();
   const [open, setOpen] = useState<Action | null>(null);
   const actions: Action[] = ['cashIn', 'cashOut'];
-  if (can('expense.manage')) actions.push('expense');
-  if (can('payment.take')) actions.push('voucher');
+  if (hasPart('EXPENSES') && can('expense.manage')) actions.push('expense');
+  if (hasPart('VOUCHERS') && can('payment.take')) actions.push('voucher');
   return (
     <Stack gap={2}>
       <Row gap={2} isWrapped>

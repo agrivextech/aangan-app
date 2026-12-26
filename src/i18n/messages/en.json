@@ -330,6 +330,7 @@
     }
   },
   "shell": {
+    "partOff": "This part is switched off here",
     "retry": "Try again",
     "account": "Your account",
     "roleAt": "{role} at {branch}",

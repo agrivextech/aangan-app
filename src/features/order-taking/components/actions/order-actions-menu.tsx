@@ -12,7 +12,7 @@ import { useState, type ComponentType } from 'react';
 import { useTranslations } from 'use-intl';
 import { IconButton } from '@/components/ui/icon-button';
 import { MenuSheet } from '@/components/ui/menu-sheet';
-import { useCan } from '@/features/auth';
+import { useCan, useHasPart } from '@/features/auth';
 import { liveLines, type Order } from '@/features/orders';
 import { ticketsOf } from '../../lib/kitchen-tickets';
 import { isUnsent } from '../../lib/line-status';
@@ -44,9 +44,10 @@ const ACTIONS: Action[] = [
 /** Which actions make sense for this order and this person right now. */
 function useShownActions(order: Order) {
   const can = useCan();
+  const hasTables = useHasPart()('TABLES');
   const live = liveLines(order);
   const isShown: Record<ActionKey, boolean> = {
-    tables: order.type === 'DINE_IN',
+    tables: hasTables && order.type === 'DINE_IN',
     merge: true,
     move: live.length > 0,
     details: true,

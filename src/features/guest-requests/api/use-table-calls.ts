@@ -1,4 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { usePart } from '@/features/auth';
 import { api } from '@/lib/api/client';
 import { unwrap } from '@/lib/api/unwrap';
 import { livePoll } from '@/lib/realtime/connection';
@@ -8,12 +9,15 @@ export const callKeys = { all: () => ['table-calls'] as const };
 
 /** Guests waiting on someone; pushed by the socket, polled as a backup. */
 export function useTableCalls(isEnabled = true) {
-  return useQuery({
-    queryKey: callKeys.all(),
-    queryFn: async () => unwrap(await api.GET('/v1/table-calls')),
-    refetchInterval: livePoll(CALLS_REFRESH_MS),
-    enabled: isEnabled,
-  });
+  const part = usePart('QR_ORDERING');
+  return part.only(
+    useQuery({
+      enabled: part.isOn && isEnabled,
+      queryKey: callKeys.all(),
+      queryFn: async () => unwrap(await api.GET('/v1/table-calls')),
+      refetchInterval: livePoll(CALLS_REFRESH_MS),
+    }),
+  );
 }
 
 export function useResolveCall() {
