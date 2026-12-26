@@ -13,6 +13,8 @@ export const BUILT_IN: Product = {
   supportPhone: null,
   supportEmail: null,
   supportWhatsapp: null,
+  siteDomain: null,
+  tillUrl: null,
   legalPages: [],
 };
 

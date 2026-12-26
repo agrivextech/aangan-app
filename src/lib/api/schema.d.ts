@@ -452,6 +452,3190 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/platform/services": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PlatformServicesController_all"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/services/{service}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["PlatformServicesController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/services/{service}/test": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PlatformServicesController_test"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/services/{service}/use-file": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PlatformServicesController_useFile"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/mail-account": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["MailAccountController_view"];
+        put: operations["MailAccountController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/mail-account/test": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["MailAccountController_test"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/mail-account/clear": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["MailAccountController_clear"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/notifications": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["NotificationsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/notifications/unread-count": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["NotificationsController_unread"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/notifications/read-all": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["NotificationsController_readAll"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/notifications/phone": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["NotificationsController_registerPhone"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/notifications/phone/remove": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["NotificationsController_removePhone"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/notifications/{id}/read": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["NotificationsController_read"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ClientSetupController_view"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/branch": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ClientSetupController_branch"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/tax": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ClientSetupController_tax"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/logo": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ClientSetupController_logo"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/payments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ClientSetupController_payments"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/website": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ClientSetupController_website"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/roles": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ClientSetupController_roles"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/fonepay": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ClientKeysController_fonepay"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/ird": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ClientKeysController_ird"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/mail": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["ClientKeysController_mail"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/import/menu": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ClientImportsController_menu"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/import/stock": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ClientImportsController_stock"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/businesses/{id}/setup/import/customers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ClientImportsController_customers"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/setup-choices": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SetupChoicesController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/branches": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BranchesController_list"];
+        put?: never;
+        post: operations["BranchesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/branches/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BranchesController_get"];
+        put?: never;
+        post?: never;
+        delete: operations["BranchesController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["BranchesController_update"];
+        trace?: never;
+    };
+    "/v1/business": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BusinessController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["BusinessController_update"];
+        trace?: never;
+    };
+    "/v1/cbms/settings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CbmsController_get"];
+        put: operations["CbmsController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/cbms/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CbmsController_status"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/cbms/retry": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CbmsController_retry"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/imports/menu": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ImportsController_importMenu"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/imports/stock": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ImportsController_importStock"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/imports/customers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ImportsController_importCustomers"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/stats/customers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomerStatsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers/aging": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomerAgingController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomersController_list"];
+        put?: never;
+        post: operations["CustomersController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomersController_get"];
+        put?: never;
+        post?: never;
+        delete: operations["CustomersController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["CustomersController_update"];
+        trace?: never;
+    };
+    "/v1/customers/{id}/ledger": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CustomersController_statement"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers/{id}/settlements": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CustomersController_settle"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers/{id}/adjustments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CustomersController_adjust"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/bills/{id}/payments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PaymentsController_list"];
+        put?: never;
+        post: operations["PaymentsController_take"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/credit-notes/{id}/refunds": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PaymentsController_refund"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/stats/expenses": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ExpenseStatsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/repeating-expenses": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RepeatingExpensesController_list"];
+        put?: never;
+        post: operations["RepeatingExpensesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/repeating-expenses/skip": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["RepeatingExpensesController_skip"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/repeating-expenses/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["RepeatingExpensesController_update"];
+        post?: never;
+        delete: operations["RepeatingExpensesController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/cash-sessions/current": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CashController_current"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/cash-sessions": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CashController_sessionList"];
+        put?: never;
+        post: operations["CashController_open"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/cash-sessions/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CashController_session"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/cash-sessions/current/movements": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CashController_move"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/cash-sessions/{id}/close": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["CashController_close"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/expense-categories": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CashController_categories"];
+        put?: never;
+        post: operations["CashController_createCategory"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/expense-categories/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["CashController_renameCategory"];
+        trace?: never;
+    };
+    "/v1/expenses": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CashController_expenseList"];
+        put?: never;
+        post: operations["CashController_createExpense"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/expenses/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["CashController_removeExpense"];
+        options?: never;
+        head?: never;
+        patch: operations["CashController_updateExpense"];
+        trace?: never;
+    };
+    "/v1/day-close/preview": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CashController_preview"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/day-close": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CashController_history"];
+        put?: never;
+        post: operations["CashController_closeDay"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/taxes/tds-rates": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["TdsRatesController_list"];
+        put?: never;
+        post: operations["TdsRatesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/taxes/tds-rates/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["TdsRatesController_update"];
+        trace?: never;
+    };
+    "/v1/approvals": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ApprovalsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/approvals/limits": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ApprovalsController_limits"];
+        put: operations["ApprovalsController_saveLimits"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/approvals/{id}/approve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ApprovalsController_approve"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/pickup": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PickupController_waiting"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}/hand-over": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PickupController_handOver"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/deliveries": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DeliveryController_board"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/riders": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DeliveryController_riders"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}/delivery": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["DeliveryController_step"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["OrdersController_list"];
+        put?: never;
+        post: operations["OrdersController_open"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["OrdersController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["OrdersController_update"];
+        trace?: never;
+    };
+    "/v1/orders/{id}/tables": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["OrdersController_tables"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}/move-items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OrdersController_move"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OrdersController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}/merge": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OrdersController_merge"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{orderId}/items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OrderItemsController_add"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{orderId}/items/{itemId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["OrderItemsController_update"];
+        trace?: never;
+    };
+    "/v1/orders/{orderId}/items/{itemId}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OrderItemsController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{orderId}/items/{itemId}/complimentary": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OrderItemsController_complimentary"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/categories": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CategoriesController_list"];
+        put?: never;
+        post: operations["CategoriesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/categories/order": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["CategoriesController_reorder"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/categories/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["CategoriesController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["CategoriesController_update"];
+        trace?: never;
+    };
+    "/v1/menu/items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ItemsController_list"];
+        put?: never;
+        post: operations["ItemsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/items/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ItemsController_get"];
+        put?: never;
+        post?: never;
+        delete: operations["ItemsController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["ItemsController_update"];
+        trace?: never;
+    };
+    "/v1/menu/addon-groups": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["AddonGroupsController_list"];
+        put?: never;
+        post: operations["AddonGroupsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/addon-groups/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["AddonGroupsController_update"];
+        post?: never;
+        delete: operations["AddonGroupsController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/note-presets": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["NotePresetsController_list"];
+        put?: never;
+        post: operations["NotePresetsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/note-presets/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["NotePresetsController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["NotePresetsController_update"];
+        trace?: never;
+    };
+    "/v1/menu/branch-items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BranchItemsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/branch-items/{itemId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["BranchItemsController_update"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/branch-items/{itemId}/sold-out": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["BranchItemsController_soldOut"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/branch-items/{itemId}/left": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["BranchItemsController_left"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/price-lists": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PriceListsController_list"];
+        put?: never;
+        post: operations["PriceListsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/price-lists/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["PriceListsController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["PriceListsController_update"];
+        trace?: never;
+    };
+    "/v1/menu/price-lists/{id}/items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["PriceListsController_setItems"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/pos": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PosMenuController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/stats": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["MenuStatsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/sub-menus": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["SubMenusController_list"];
+        put?: never;
+        post: operations["SubMenusController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/sub-menus/order": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["SubMenusController_reorder"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/sub-menus/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["SubMenusController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["SubMenusController_update"];
+        trace?: never;
+    };
+    "/v1/menu/menu-sets": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["MenuSetsController_list"];
+        put?: never;
+        post: operations["MenuSetsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/menu/menu-sets/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["MenuSetsController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["MenuSetsController_update"];
+        trace?: never;
+    };
+    "/v1/stats/stock": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StockStatsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/units": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["InventorySetupController_units"];
+        put?: never;
+        post: operations["InventorySetupController_createUnit"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/units/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["InventorySetupController_updateUnit"];
+        trace?: never;
+    };
+    "/v1/inventory/categories": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["InventorySetupController_categories"];
+        put?: never;
+        post: operations["InventorySetupController_createCategory"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/categories/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["InventorySetupController_updateCategory"];
+        trace?: never;
+    };
+    "/v1/inventory/stores": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["InventorySetupController_stores"];
+        put?: never;
+        post: operations["InventorySetupController_createStore"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/stores/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["InventorySetupController_updateStore"];
+        trace?: never;
+    };
+    "/v1/inventory/items": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StockController_list"];
+        put?: never;
+        post: operations["StockController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/items/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StockController_get"];
+        put?: never;
+        post?: never;
+        delete: operations["StockController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["StockController_update"];
+        trace?: never;
+    };
+    "/v1/inventory/recipes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StockController_listRecipes"];
+        put: operations["StockController_saveRecipe"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/recipes/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["StockController_removeRecipe"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/moves": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StockController_moves"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/waste": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["StockController_waste"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/production": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["StockController_produce"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/reorder": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReorderController_suggest"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/inventory/expiring": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ExpiryController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/floor": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["AreasController_floor"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/floor/areas": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["AreasController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/floor/areas/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["AreasController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["AreasController_update"];
+        trace?: never;
+    };
+    "/v1/floor/tables": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["TablesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/floor/layout": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["TablesController_layout"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/floor/tables/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["TablesController_remove"];
+        options?: never;
+        head?: never;
+        patch: operations["TablesController_update"];
+        trace?: never;
+    };
+    "/v1/floor/tables/{id}/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["TablesController_status"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/floor/tables/{id}/rotate-qr": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["TablesController_rotateQr"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/promotions": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PromotionsController_listPromotions"];
+        put?: never;
+        post: operations["PromotionsController_createPromotion"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/promotions/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["PromotionsController_updatePromotion"];
+        trace?: never;
+    };
+    "/v1/coupons": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PromotionsController_listCoupons"];
+        put?: never;
+        post: operations["PromotionsController_createCoupon"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/coupons/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["PromotionsController_updateCoupon"];
+        trace?: never;
+    };
+    "/v1/gift-vouchers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PromotionsController_listVouchers"];
+        put?: never;
+        post: operations["PromotionsController_sellVoucher"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/gift-vouchers/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["PromotionsController_updateVoucher"];
+        trace?: never;
+    };
+    "/v1/reservations/deposits": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["DepositsController_held"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reservations/{id}/deposit": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["DepositsController_take"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reservations/{id}/deposit/return": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["DepositsController_giveBack"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reservations/{id}/deposit/keep": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["DepositsController_keep"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reservations": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReservationsController_list"];
+        put?: never;
+        post: operations["ReservationsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reservations/requests": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ReservationsController_requests"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/reservations/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["ReservationsController_update"];
+        trace?: never;
+    };
+    "/v1/reservations/{id}/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ReservationsController_status"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/loyalty/program": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["LoyaltyController_program"];
+        put: operations["LoyaltyController_saveProgram"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/loyalty/tiers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["LoyaltyController_tiers"];
+        put?: never;
+        post: operations["LoyaltyController_createTier"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/loyalty/tiers/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["LoyaltyController_removeTier"];
+        options?: never;
+        head?: never;
+        patch: operations["LoyaltyController_updateTier"];
+        trace?: never;
+    };
+    "/v1/customers/{id}/loyalty": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["LoyaltyController_customer"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/customers/{id}/loyalty/adjustments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["LoyaltyController_adjust"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/hotel/room-guests": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["RoomChargesController_guests"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online-settings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["OnlineSettingsController_get"];
+        put: operations["OnlineSettingsController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online-settings/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["OnlineSettingsController_status"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online-settings/pause": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OnlineSettingsController_pause"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online/shops/{slug}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ShopController_shop"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online/shops/{slug}/orders": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ShopController_order"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online/shops/{slug}/bookings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ShopController_book"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online/orders/{token}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ShopController_followOrder"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online/orders/{token}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ShopController_cancelOrder"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online/bookings/{token}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["ShopController_followBooking"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/online/bookings/{token}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["ShopController_cancelBooking"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}/bill-preview": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["BillsController_preview"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/bills": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BillsController_list"];
+        put?: never;
+        post: operations["BillsController_issue"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/stats/bills": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BillsController_stats"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/bills/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BillsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/bills/{id}/credit-notes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["BillsController_credits"];
+        put?: never;
+        post: operations["BillsController_credit"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/bills/{id}/print": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PrintController_printBill"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/credit-notes/{id}/print": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["PrintController_printCreditNote"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/membership-plans": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["MembershipsController_listPlans"];
+        put?: never;
+        post: operations["MembershipsController_createPlan"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/membership-plans/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["MembershipsController_updatePlan"];
+        trace?: never;
+    };
+    "/v1/memberships": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["MembershipsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/memberships/summary": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["MembershipsController_summary"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/memberships/{id}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["MembershipsController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/guest/tables/{token}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GuestController_view"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/guest/tables/{token}/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["GuestController_status"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/guest/tables/{token}/orders": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GuestController_place"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/guest/tables/{token}/calls": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GuestController_call"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/guest/tables/{token}/feedback": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GuestController_rate"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}/accept": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OrderApprovalController_accept"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}/reject": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["OrderApprovalController_reject"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/table-calls": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["TableCallsController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/table-calls/{id}/done": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["TableCallsController_done"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/kitchen/tickets": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["KitchenController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/kitchen/tickets/{id}/bump": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["KitchenController_bump"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/kitchen/tickets/{id}/recall": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["KitchenController_recall"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/kitchen/items/{id}/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["KitchenController_lineStatus"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/orders/{id}/fire": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FireController_send"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/kitchen/tickets/{id}/reprint": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["FireController_reprint"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/feedback": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["FeedbackController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/feedback/summary": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["FeedbackController_summary"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/feedback/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["FeedbackController_resolve"];
+        trace?: never;
+    };
+    "/v1/payment-methods": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["PaymentMethodsController_list"];
+        put?: never;
+        post: operations["PaymentMethodsController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/payment-methods/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch: operations["PaymentMethodsController_update"];
+        trace?: never;
+    };
+    "/v1/payment-methods/{id}/branch": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["PaymentMethodsController_toggle"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/qr-settings": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["QrSettingsController_get"];
+        put: operations["QrSettingsController_save"];
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/qr-settings/check": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["QrSettingsController_check"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/qr-payments/methods": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["QrPaymentsController_methods"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/qr-payments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["QrPaymentsController_list"];
+        put?: never;
+        post: operations["QrPaymentsController_start"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/stats/qr-payments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["QrPaymentsController_stats"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/qr-payments/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["QrPaymentsController_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/qr-payments/{id}/check": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["QrPaymentsController_check"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/qr-payments/{id}/cancel": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["QrPaymentsController_cancel"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/qr-payments/{id}/resolve": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["QrPaymentsController_resolve"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/platform/settings": {
         parameters: {
             query?: never;
@@ -1588,22 +4772,6 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/v1/business": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["BusinessController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["BusinessController_update"];
-        trace?: never;
-    };
     "/v1/platform/businesses/{id}": {
         parameters: {
             query?: never;
@@ -1678,86 +4846,6 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["BusinessControlController_signOut"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/branches": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["BranchesController_list"];
-        put?: never;
-        post: operations["BranchesController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/branches/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["BranchesController_get"];
-        put?: never;
-        post?: never;
-        delete: operations["BranchesController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["BranchesController_update"];
-        trace?: never;
-    };
-    "/v1/payment-methods": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["PaymentMethodsController_list"];
-        put?: never;
-        post: operations["PaymentMethodsController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/payment-methods/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["PaymentMethodsController_update"];
-        trace?: never;
-    };
-    "/v1/payment-methods/{id}/branch": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["PaymentMethodsController_toggle"];
-        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -1908,1206 +4996,6 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/v1/menu/categories": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CategoriesController_list"];
-        put?: never;
-        post: operations["CategoriesController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/categories/order": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["CategoriesController_reorder"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/categories/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["CategoriesController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["CategoriesController_update"];
-        trace?: never;
-    };
-    "/v1/menu/items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ItemsController_list"];
-        put?: never;
-        post: operations["ItemsController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/items/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ItemsController_get"];
-        put?: never;
-        post?: never;
-        delete: operations["ItemsController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["ItemsController_update"];
-        trace?: never;
-    };
-    "/v1/menu/addon-groups": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["AddonGroupsController_list"];
-        put?: never;
-        post: operations["AddonGroupsController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/addon-groups/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["AddonGroupsController_update"];
-        post?: never;
-        delete: operations["AddonGroupsController_remove"];
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/note-presets": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["NotePresetsController_list"];
-        put?: never;
-        post: operations["NotePresetsController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/note-presets/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["NotePresetsController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["NotePresetsController_update"];
-        trace?: never;
-    };
-    "/v1/menu/branch-items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["BranchItemsController_list"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/branch-items/{itemId}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["BranchItemsController_update"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/branch-items/{itemId}/sold-out": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["BranchItemsController_soldOut"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/branch-items/{itemId}/left": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["BranchItemsController_left"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/price-lists": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["PriceListsController_list"];
-        put?: never;
-        post: operations["PriceListsController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/price-lists/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["PriceListsController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["PriceListsController_update"];
-        trace?: never;
-    };
-    "/v1/menu/price-lists/{id}/items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["PriceListsController_setItems"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/pos": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["PosMenuController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/stats": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["MenuStatsController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/sub-menus": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["SubMenusController_list"];
-        put?: never;
-        post: operations["SubMenusController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/sub-menus/order": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["SubMenusController_reorder"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/sub-menus/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["SubMenusController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["SubMenusController_update"];
-        trace?: never;
-    };
-    "/v1/menu/menu-sets": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["MenuSetsController_list"];
-        put?: never;
-        post: operations["MenuSetsController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/menu/menu-sets/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["MenuSetsController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["MenuSetsController_update"];
-        trace?: never;
-    };
-    "/v1/stats/stock": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["StockStatsController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/units": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["InventorySetupController_units"];
-        put?: never;
-        post: operations["InventorySetupController_createUnit"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/units/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["InventorySetupController_updateUnit"];
-        trace?: never;
-    };
-    "/v1/inventory/categories": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["InventorySetupController_categories"];
-        put?: never;
-        post: operations["InventorySetupController_createCategory"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/categories/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["InventorySetupController_updateCategory"];
-        trace?: never;
-    };
-    "/v1/inventory/stores": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["InventorySetupController_stores"];
-        put?: never;
-        post: operations["InventorySetupController_createStore"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/stores/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["InventorySetupController_updateStore"];
-        trace?: never;
-    };
-    "/v1/inventory/items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["StockController_list"];
-        put?: never;
-        post: operations["StockController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/items/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["StockController_get"];
-        put?: never;
-        post?: never;
-        delete: operations["StockController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["StockController_update"];
-        trace?: never;
-    };
-    "/v1/inventory/recipes": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["StockController_listRecipes"];
-        put: operations["StockController_saveRecipe"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/recipes/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["StockController_removeRecipe"];
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/moves": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["StockController_moves"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/waste": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["StockController_waste"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/production": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["StockController_produce"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/reorder": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReorderController_suggest"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/inventory/expiring": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ExpiryController_list"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/floor": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["AreasController_floor"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/floor/areas": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["AreasController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/floor/areas/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["AreasController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["AreasController_update"];
-        trace?: never;
-    };
-    "/v1/floor/tables": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["TablesController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/floor/layout": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["TablesController_layout"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/floor/tables/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["TablesController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["TablesController_update"];
-        trace?: never;
-    };
-    "/v1/floor/tables/{id}/status": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["TablesController_status"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/floor/tables/{id}/rotate-qr": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["TablesController_rotateQr"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reservations/deposits": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["DepositsController_held"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reservations/{id}/deposit": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["DepositsController_take"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reservations/{id}/deposit/return": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["DepositsController_giveBack"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reservations/{id}/deposit/keep": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["DepositsController_keep"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reservations": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReservationsController_list"];
-        put?: never;
-        post: operations["ReservationsController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reservations/requests": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ReservationsController_requests"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/reservations/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["ReservationsController_update"];
-        trace?: never;
-    };
-    "/v1/reservations/{id}/status": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["ReservationsController_status"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/stats/expenses": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ExpenseStatsController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/repeating-expenses": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["RepeatingExpensesController_list"];
-        put?: never;
-        post: operations["RepeatingExpensesController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/repeating-expenses/skip": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["RepeatingExpensesController_skip"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/repeating-expenses/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["RepeatingExpensesController_update"];
-        post?: never;
-        delete: operations["RepeatingExpensesController_remove"];
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/cash-sessions/current": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CashController_current"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/cash-sessions": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CashController_sessionList"];
-        put?: never;
-        post: operations["CashController_open"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/cash-sessions/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CashController_session"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/cash-sessions/current/movements": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["CashController_move"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/cash-sessions/{id}/close": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["CashController_close"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/expense-categories": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CashController_categories"];
-        put?: never;
-        post: operations["CashController_createCategory"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/expense-categories/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["CashController_renameCategory"];
-        trace?: never;
-    };
-    "/v1/expenses": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CashController_expenseList"];
-        put?: never;
-        post: operations["CashController_createExpense"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/expenses/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["CashController_removeExpense"];
-        options?: never;
-        head?: never;
-        patch: operations["CashController_updateExpense"];
-        trace?: never;
-    };
-    "/v1/day-close/preview": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CashController_preview"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/day-close": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CashController_history"];
-        put?: never;
-        post: operations["CashController_closeDay"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/taxes/tds-rates": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["TdsRatesController_list"];
-        put?: never;
-        post: operations["TdsRatesController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/taxes/tds-rates/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["TdsRatesController_update"];
-        trace?: never;
-    };
-    "/v1/approvals": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ApprovalsController_list"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/approvals/limits": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ApprovalsController_limits"];
-        put: operations["ApprovalsController_saveLimits"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/approvals/{id}/approve": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["ApprovalsController_approve"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/v1/waiting-list": {
         parameters: {
             query?: never;
@@ -3150,246 +5038,6 @@ export interface paths {
         get: operations["GuestWaitingController_view"];
         put?: never;
         post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/pickup": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["PickupController_waiting"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}/hand-over": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["PickupController_handOver"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/deliveries": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["DeliveryController_board"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/riders": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["DeliveryController_riders"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}/delivery": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["DeliveryController_step"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["OrdersController_list"];
-        put?: never;
-        post: operations["OrdersController_open"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["OrdersController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["OrdersController_update"];
-        trace?: never;
-    };
-    "/v1/orders/{id}/tables": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["OrdersController_tables"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}/move-items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["OrdersController_move"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}/cancel": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["OrdersController_cancel"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}/merge": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["OrdersController_merge"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{orderId}/items": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["OrderItemsController_add"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{orderId}/items/{itemId}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["OrderItemsController_update"];
-        trace?: never;
-    };
-    "/v1/orders/{orderId}/items/{itemId}/cancel": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["OrderItemsController_cancel"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{orderId}/items/{itemId}/complimentary": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["OrderItemsController_complimentary"];
         delete?: never;
         options?: never;
         head?: never;
@@ -3726,86 +5374,6 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["QuotationsController_order"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/membership-plans": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["MembershipsController_listPlans"];
-        put?: never;
-        post: operations["MembershipsController_createPlan"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/membership-plans/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["MembershipsController_updatePlan"];
-        trace?: never;
-    };
-    "/v1/memberships": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["MembershipsController_list"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/memberships/summary": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["MembershipsController_summary"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/memberships/{id}/cancel": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["MembershipsController_cancel"];
         delete?: never;
         options?: never;
         head?: never;
@@ -4462,230 +6030,6 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["ChequesController_cancel"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/bills/{id}/payments": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["PaymentsController_list"];
-        put?: never;
-        post: operations["PaymentsController_take"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/credit-notes/{id}/refunds": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["PaymentsController_refund"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/promotions": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["PromotionsController_listPromotions"];
-        put?: never;
-        post: operations["PromotionsController_createPromotion"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/promotions/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["PromotionsController_updatePromotion"];
-        trace?: never;
-    };
-    "/v1/coupons": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["PromotionsController_listCoupons"];
-        put?: never;
-        post: operations["PromotionsController_createCoupon"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/coupons/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["PromotionsController_updateCoupon"];
-        trace?: never;
-    };
-    "/v1/gift-vouchers": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["PromotionsController_listVouchers"];
-        put?: never;
-        post: operations["PromotionsController_sellVoucher"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/gift-vouchers/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["PromotionsController_updateVoucher"];
-        trace?: never;
-    };
-    "/v1/loyalty/program": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["LoyaltyController_program"];
-        put: operations["LoyaltyController_saveProgram"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/loyalty/tiers": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["LoyaltyController_tiers"];
-        put?: never;
-        post: operations["LoyaltyController_createTier"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/loyalty/tiers/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete: operations["LoyaltyController_removeTier"];
-        options?: never;
-        head?: never;
-        patch: operations["LoyaltyController_updateTier"];
-        trace?: never;
-    };
-    "/v1/customers/{id}/loyalty": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["LoyaltyController_customer"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers/{id}/loyalty/adjustments": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["LoyaltyController_adjust"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/hotel/room-guests": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["RoomChargesController_guests"];
-        put?: never;
-        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -5426,150 +6770,6 @@ export interface paths {
         options?: never;
         head?: never;
         patch?: never;
-        trace?: never;
-    };
-    "/v1/kitchen/tickets": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["KitchenController_list"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/kitchen/tickets/{id}/bump": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["KitchenController_bump"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/kitchen/tickets/{id}/recall": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["KitchenController_recall"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/kitchen/items/{id}/status": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put: operations["KitchenController_lineStatus"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}/fire": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["FireController_send"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/kitchen/tickets/{id}/reprint": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["FireController_reprint"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/feedback": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["FeedbackController_list"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/feedback/summary": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["FeedbackController_summary"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/feedback/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch: operations["FeedbackController_resolve"];
         trace?: never;
     };
     "/v1/attendance/sheet": {
@@ -6324,150 +7524,6 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/v1/guest/tables/{token}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["GuestController_view"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/guest/tables/{token}/status": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["GuestController_status"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/guest/tables/{token}/orders": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["GuestController_place"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/guest/tables/{token}/calls": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["GuestController_call"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/guest/tables/{token}/feedback": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["GuestController_rate"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}/accept": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["OrderApprovalController_accept"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}/reject": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["OrderApprovalController_reject"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/table-calls": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["TableCallsController_list"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/table-calls/{id}/done": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["TableCallsController_done"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/v1/kiosk/pair": {
         parameters: {
             query?: never;
@@ -6510,374 +7566,6 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["KioskController_place"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online-settings": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["OnlineSettingsController_get"];
-        put: operations["OnlineSettingsController_save"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online-settings/status": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["OnlineSettingsController_status"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online-settings/pause": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["OnlineSettingsController_pause"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online/shops/{slug}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ShopController_shop"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online/shops/{slug}/orders": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["ShopController_order"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online/shops/{slug}/bookings": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["ShopController_book"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online/orders/{token}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ShopController_followOrder"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online/orders/{token}/cancel": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["ShopController_cancelOrder"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online/bookings/{token}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["ShopController_followBooking"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/online/bookings/{token}/cancel": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["ShopController_cancelBooking"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/orders/{id}/bill-preview": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["BillsController_preview"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/bills": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["BillsController_list"];
-        put?: never;
-        post: operations["BillsController_issue"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/stats/bills": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["BillsController_stats"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/bills/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["BillsController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/bills/{id}/credit-notes": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["BillsController_credits"];
-        put?: never;
-        post: operations["BillsController_credit"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/bills/{id}/print": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["PrintController_printBill"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/credit-notes/{id}/print": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["PrintController_printCreditNote"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/notifications": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["NotificationsController_list"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/notifications/unread-count": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["NotificationsController_unread"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/notifications/read-all": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["NotificationsController_readAll"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/notifications/phone": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["NotificationsController_registerPhone"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/notifications/phone/remove": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["NotificationsController_removePhone"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/notifications/{id}/read": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["NotificationsController_read"];
         delete?: never;
         options?: never;
         head?: never;
@@ -8772,310 +9460,6 @@ export interface paths {
         patch: operations["HotelServicesController_update"];
         trace?: never;
     };
-    "/v1/stats/customers": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomerStatsController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers/aging": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomerAgingController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomersController_list"];
-        put?: never;
-        post: operations["CustomersController_create"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomersController_get"];
-        put?: never;
-        post?: never;
-        delete: operations["CustomersController_remove"];
-        options?: never;
-        head?: never;
-        patch: operations["CustomersController_update"];
-        trace?: never;
-    };
-    "/v1/customers/{id}/ledger": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CustomersController_statement"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers/{id}/settlements": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["CustomersController_settle"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/customers/{id}/adjustments": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["CustomersController_adjust"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/qr-settings": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["QrSettingsController_get"];
-        put: operations["QrSettingsController_save"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/qr-settings/check": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["QrSettingsController_check"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/qr-payments/methods": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["QrPaymentsController_methods"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/qr-payments": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["QrPaymentsController_list"];
-        put?: never;
-        post: operations["QrPaymentsController_start"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/stats/qr-payments": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["QrPaymentsController_stats"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/qr-payments/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["QrPaymentsController_get"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/qr-payments/{id}/check": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["QrPaymentsController_check"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/qr-payments/{id}/cancel": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["QrPaymentsController_cancel"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/qr-payments/{id}/resolve": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["QrPaymentsController_resolve"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/imports/menu": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["ImportsController_importMenu"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/imports/stock": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["ImportsController_importStock"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/imports/customers": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["ImportsController_importCustomers"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/v1/shelf": {
         parameters: {
             query?: never;
@@ -10062,54 +10446,6 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["SyncController_push"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/cbms/settings": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CbmsController_get"];
-        put: operations["CbmsController_save"];
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/cbms/status": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get: operations["CbmsController_status"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/v1/cbms/retry": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        post: operations["CbmsController_retry"];
         delete?: never;
         options?: never;
         head?: never;
@@ -11471,1153 +11807,276 @@ export interface components {
             data: components["schemas"]["PlatformLogDto"][];
             meta: components["schemas"]["PageMetaDto"];
         };
-        /** @enum {string} */
-        SettingLevel: "PLATFORM" | "PLAN" | "BUSINESS" | "BRANCH";
-        DeskSettingDto: {
+        ServiceDto: {
             /** @enum {string} */
-            key: "plan.trialDays" | "plan.invoiceDueDays" | "plan.graceDays" | "plan.whenUnpaid" | "plan.closingDays" | "business.creditDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
+            service: "company" | "email" | "push" | "payee" | "storage" | "domains" | "alerts" | "advanced";
             /** @enum {string} */
-            unit: "days" | "hours" | "minutes" | "count" | "percent" | "money" | "choice";
-            builtIn: number;
-            min: number;
-            max: number;
-            /** @description The value in use here */
-            value: number;
-            /** @description Where the value comes from; null for the built-in one */
-            source?: components["schemas"]["SettingLevel"] | null;
-            lockedAt?: components["schemas"]["SettingLevel"] | null;
-            /** @description Places below that set their own value */
-            changedBelow: number;
-        };
-        SaveDeskSettingDto: {
-            level: components["schemas"]["SettingLevel"];
-            id?: string;
-            value: number;
-            /** @description Nobody below may choose another value */
-            isLocked: boolean;
-            reason?: string;
-        };
-        SettingDto: {
-            /** @enum {string} */
-            key: "plan.trialDays" | "plan.invoiceDueDays" | "plan.graceDays" | "plan.whenUnpaid" | "plan.closingDays" | "business.creditDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
-            /** @enum {string} */
-            unit: "days" | "hours" | "minutes" | "count" | "percent" | "money" | "choice";
-            builtIn: number;
-            min: number;
-            max: number;
-            /** @description The value in use here */
-            value: number;
-            /** @description Where the value comes from; null for the built-in one */
-            source?: components["schemas"]["SettingLevel"] | null;
-            lockedAt?: components["schemas"]["SettingLevel"] | null;
-        };
-        SaveOwnSettingDto: {
-            /** @enum {string} */
-            level: "BUSINESS" | "BRANCH";
-            value: number;
-        };
-        /** @enum {string} */
-        LegalKind: "vat" | "fullInvoice" | "irdSending" | "serviceCharge" | "luxuryFee" | "tds" | "taxDueDay" | "bookYears" | "socialSecurity" | "salaryTax";
-        LegalFieldDto: {
-            key: string;
-            /** @enum {string} */
-            unit: "percentBp" | "money" | "count" | "choice";
-            min: number;
-            max: number;
-        };
-        LegalYearDto: {
-            /** @example 2084/85 */
-            label: string;
-            /** Format: date */
-            startsOn: string;
-        };
-        LegalRateDto: {
-            /** @description None for what is built in */
-            id: string | null;
-            /** Format: date */
-            startsOn: string | null;
-            /** @description Percentages in hundredths, amounts in paisa */
-            value: {
-                [key: string]: unknown;
-            };
-            source: string | null;
-            adminName: string | null;
-            isInForce: boolean;
-            /** @description It has not started yet */
-            canRemove: boolean;
-        };
-        LegalKindDto: {
-            kind: components["schemas"]["LegalKind"];
-            fields: components["schemas"]["LegalFieldDto"][];
+            state: "WORKING" | "FAILING" | "NOT_SET_UP" | "NOT_TESTED";
             /**
-             * Format: date
-             * @description A new one can start from here
-             */
-            earliest: string;
-            /** @description It starts with one of these fiscal years; empty for any day */
-            years: components["schemas"]["LegalYearDto"][];
-            /** @description Newest first */
-            rates: components["schemas"]["LegalRateDto"][];
-        };
-        OwnVatBranchDto: {
-            businessId: string;
-            businessName: string;
-            branchName: string;
-            vatRateBp: number;
-        };
-        VatBranchesDto: {
-            /** @description Branches that move with the national rate */
-            following: number;
-            /** @description They stay as they are */
-            own: components["schemas"]["OwnVatBranchDto"][];
-        };
-        SaveLegalRateDto: {
-            kind: components["schemas"]["LegalKind"];
-            /** Format: date */
-            startsOn: string;
-            /** @description Percentages in hundredths, amounts in paisa */
-            value: {
-                [key: string]: unknown;
-            };
-            /** @description The law or notice it comes from */
-            source: string;
-        };
-        VatFromDto: {
-            /** Format: date */
-            startsOn: string | null;
-            bp: number;
-        };
-        TaxStepDto: {
-            /** @description None for the last */
-            upTo: number | null;
-            bp: number;
-        };
-        SalaryTaxNowDto: {
-            bands: components["schemas"]["TaxStepDto"][];
-            womensRebateBp: number;
-        };
-        LawNowDto: {
-            /** @description Oldest first */
-            vat: components["schemas"]["VatFromDto"][];
-            serviceChargeBp: number;
-            luxuryFeeBp: number;
-            ssfEmployeeBp: number;
-            ssfEmployerBp: number;
-            salaryTax: components["schemas"]["SalaryTaxNowDto"];
-            taxDueDay: number;
-            bookYears: number;
-        };
-        /** @enum {string} */
-        StarterList: "PAYMENT_METHODS" | "STATIONS" | "MENU_CATEGORIES" | "UNITS" | "EXPENSE_CATEGORIES" | "DELIVERY_PARTNERS" | "CHART" | "ASSET_GROUPS" | "CURRENCIES" | "HOLIDAYS" | "RECIPES";
-        StarterFieldDto: {
-            key: string;
-            /** @enum {string} */
-            kind: "choice" | "number" | "percent" | "text" | "per" | "flag" | "words" | "ingredients";
-            options?: string[];
-        };
-        StarterItemDto: {
-            nameEn: string;
-            nameNe: string;
-            /** @description What the list says about it, by the fields of the list */
-            details: {
-                [key: string]: unknown;
-            };
-            sortOrder: number;
-            isActive: boolean;
-            code: string;
-            /** @enum {string|null} */
-            package: "RESTAURANT" | "HOTEL" | null;
-            /** @description Only its name and place can change */
-            isNeeded: boolean;
-            /** @description Comes with Aangan */
-            isBuiltIn: boolean;
-            /** @description Differs from how it came */
-            isChanged: boolean;
-        };
-        StarterListDto: {
-            list: components["schemas"]["StarterList"];
-            fields: components["schemas"]["StarterFieldDto"][];
-            /** @description A new one needs a code typed by hand */
-            hasCode: boolean;
-            /**
-             * @description Copied into new businesses, or offered to every one
+             * @description Typed in on a screen, or from the server file
              * @enum {string}
              */
-            reaches: "NEW" | "EVERYONE";
-            items: components["schemas"]["StarterItemDto"][];
-        };
-        AddStarterItemDto: {
-            nameEn: string;
-            nameNe: string;
-            /** @description What the list says about it, by the fields of the list */
-            details: {
-                [key: string]: unknown;
+            source: "SCREEN" | "FILE";
+            /** @description Never a password or key */
+            values: {
+                [key: string]: string;
             };
-            /**
-             * @description Only for businesses that run this side
-             * @enum {string|null}
-             */
-            package?: "RESTAURANT" | "HOTEL" | null;
-            sortOrder: number;
-            isActive: boolean;
-            /** @description Where the code means something: accounts and currencies */
+            /** @description Passwords and keys that are saved, by name only */
+            savedSecrets: string[];
+            /** @description What the service itself said when the test failed */
+            error: string | null;
+            /** Format: date-time */
+            testedAt: string | null;
+        };
+        SaveServiceDto: {
+            /** @description Code from the authenticator app */
+            code?: string;
+            /** @description Every open field; empty clears it. A password or key left out stays as it is. */
+            values: {
+                [key: string]: string | null;
+            };
+        };
+        ServiceCodeDto: {
+            /** @description Code from the authenticator app */
             code?: string;
         };
-        SaveStarterItemDto: {
-            nameEn: string;
-            nameNe: string;
-            /** @description What the list says about it, by the fields of the list */
-            details: {
+        NotificationDto: {
+            /** @example stock.low */
+            type: string;
+            id: string;
+            title: string;
+            body: string;
+            data: {
                 [key: string]: unknown;
-            };
-            /**
-             * @description Only for businesses that run this side
-             * @enum {string|null}
-             */
-            package?: "RESTAURANT" | "HOTEL" | null;
-            sortOrder: number;
-            isActive: boolean;
+            } | null;
+            /** Format: date-time */
+            readAt: string | null;
+            /** Format: date-time */
+            createdAt: string;
         };
-        ProductShadesDto: {
-            brand: string;
-            brandPressed: string;
-            brandTint: string;
-            onBrand: string;
-            marigold: string;
-            marigoldTint: string;
-            onMarigold: string;
+        NotificationPageDto: {
+            data: components["schemas"]["NotificationDto"][];
+            meta: components["schemas"]["PageMetaDto"];
         };
-        ProductColorsDto: {
-            day: components["schemas"]["ProductShadesDto"];
-            night: components["schemas"]["ProductShadesDto"];
+        UnreadCountDto: {
+            unread: number;
         };
-        LegalLinkDto: {
-            code: string;
-            titleEn: string;
-            titleNe: string;
+        RegisterPhoneDto: {
+            /** @description The Firebase token of this phone */
+            token: string;
+            /** @description What this phone should not be told while the app is closed */
+            muted?: ("tables" | "food" | "kitchen" | "online" | "money" | "stock" | "hotel" | "other")[];
         };
-        ProductDto: {
-            nameEn: string;
-            nameNe: string;
-            logoUrl: string | null;
-            /** @description Null while the product has the colours it came with */
-            colors: components["schemas"]["ProductColorsDto"] | null;
-            supportPhone: string | null;
-            supportEmail: string | null;
-            supportWhatsapp: string | null;
-            legalPages: components["schemas"]["LegalLinkDto"][];
+        PhoneDto: {
+            /** @description The Firebase token of this phone */
+            token: string;
         };
-        ProductDeskDto: {
-            nameEn: string | null;
-            nameNe: string | null;
-            mainColor: string | null;
-            accentColor: string | null;
-            supportPhone: string | null;
-            supportEmail: string | null;
-            supportWhatsapp: string | null;
-            invoiceWordsEn: string | null;
-            invoiceWordsNe: string | null;
-            logoUrl: string | null;
+        SetupPartDto: {
+            /** @enum {string} */
+            part: "BRANCH" | "TAX" | "LOGO" | "PAYMENTS" | "FONEPAY" | "IRD" | "MAIL" | "WEBSITE" | "ROLES" | "MENU" | "STOCK" | "CUSTOMERS";
+            /** @enum {string} */
+            state: "SET" | "MISSING" | "FAILED" | "OFF";
+            /** @description What the service said when it failed */
+            error: string | null;
         };
-        SaveProductDto: {
-            /** @example Aangan */
-            nameEn?: string;
-            /** @example आँगन */
-            nameNe?: string;
-            /** @example #145a5e */
-            mainColor?: string;
-            /** @example #f0a81c */
-            accentColor?: string;
-            supportPhone?: string;
-            supportEmail?: string;
-            supportWhatsapp?: string;
-            /** @description Printed under each new plan invoice */
-            invoiceWordsEn?: string;
-            invoiceWordsNe?: string;
+        SetupBranchViewDto: {
+            name: string;
+            address: string | null;
+            city: string | null;
+            phone: string | null;
         };
-        SaveLogoDto: {
+        SetupTaxViewDto: {
+            panNumber: string | null;
+            isVatRegistered: boolean;
+            pricesIncludeTax: boolean;
+            isServiceChargeEnabled: boolean;
+            serviceChargeRateBp: number;
+        };
+        SetupFonepayViewDto: {
+            isTest: boolean;
+            merchantCode: string | null;
+            username: string | null;
+            isSaved: boolean;
+        };
+        SetupIrdViewDto: {
+            username: string | null;
+            isSaved: boolean;
+        };
+        ClientSetupDto: {
+            /** @description The owner has not signed in yet, so keys can still be typed in without a code */
+            isNew: boolean;
+            parts: components["schemas"]["SetupPartDto"][];
+            branch: components["schemas"]["SetupBranchViewDto"];
+            tax: components["schemas"]["SetupTaxViewDto"];
+            payTypes: ("CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT")[];
+            fonepay: components["schemas"]["SetupFonepayViewDto"];
+            ird: components["schemas"]["SetupIrdViewDto"];
+            mail: components["schemas"]["ServiceDto"];
+            slug: string;
+            /** @description Templates of the ready-made roles it has */
+            roleTemplateIds: string[];
+        };
+        SetupBranchDto: {
+            name?: string;
+            address?: string;
+            city?: string;
+            phone?: string;
+        };
+        SetupTaxDto: {
+            panNumber?: string;
+            isVatRegistered: boolean;
+            pricesIncludeTax: boolean;
+            isServiceChargeEnabled: boolean;
+            /** @description Basis points */
+            serviceChargeRateBp: number;
+        };
+        SetupLogoDto: {
             /** @description A PNG, JPEG or WebP image, in base64 */
             image: string;
         };
-        /**
-         * @description Parts a branch must all have
-         * @enum {string}
-         */
-        ModuleCode: "MENU" | "PRICE_LISTS" | "ORDERS" | "TABLES" | "KITCHEN" | "TAKEAWAY" | "DELIVERY" | "RESERVATIONS" | "WAITING_LIST" | "ORDER_BOARD" | "GUEST_DISPLAY" | "KIOSK" | "QR_ORDERING" | "ONLINE_ORDERING" | "QUOTATIONS" | "CUSTOMERS" | "PROMOTIONS" | "COUPONS" | "VOUCHERS" | "LOYALTY" | "MEMBERSHIPS" | "CAMPAIGNS" | "COMPLAINTS" | "FEEDBACK" | "WEBSITE" | "STOCK" | "RECIPES" | "BAR_STOCK" | "PURCHASES" | "SUPPLIER_QUOTES" | "GOODS_RECEIVED" | "CENTRAL_KITCHEN" | "IMPORTS" | "CASH_DRAWER" | "QR_PAYMENTS" | "EXPENSES" | "APPROVALS" | "REPORTS" | "DAILY_SUMMARY" | "MULTI_BRANCH" | "ACCOUNTING" | "BANKING" | "CHEQUES" | "BUDGETS" | "DEPARTMENT_PROFIT" | "FOREIGN_CURRENCY" | "FIXED_ASSETS" | "YEAR_END" | "STAFF" | "ATTENDANCE" | "SALARY" | "STAFF_DOCUMENTS" | "STAFF_TARGETS" | "ROOMS" | "GUEST_BILLS" | "NIGHT_AUDIT" | "FRONT_DESK" | "HOUSEKEEPING" | "REPAIRS" | "LOST_PROPERTY" | "EVENTS" | "TRAVEL_ACCOUNTS" | "BOOKING_CHANNELS" | "ROOM_BOOKING" | "FOREIGN_GUESTS" | "DOOR_LOCK" | "TELEPHONE" | "WIFI" | "SUPPORT" | "GUIDES";
-        HelpGuideDto: {
-            code: string;
-            titleEn: string;
-            titleNe: string;
-            /** @description One step a line; a legal page has paragraphs */
-            textEn: string;
-            textNe: string;
-            /** @description The page of the back office it is about */
-            page: string | null;
-            /** @description What a person on the till must be allowed to do to need it */
-            permission: string | null;
-            /** @description Parts a branch must all have */
-            modules: components["schemas"]["ModuleCode"][];
+        SetupPaymentsDto: {
+            types: ("CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT")[];
         };
-        /** @enum {string} */
-        HelpPlace: "BACK_OFFICE" | "TILL" | "LEGAL";
-        HelpDeskGuideDto: {
-            code: string;
-            titleEn: string;
-            titleNe: string;
-            /** @description One step a line; a legal page has paragraphs */
-            textEn: string;
-            textNe: string;
-            /** @description The page of the back office it is about */
-            page: string | null;
-            /** @description What a person on the till must be allowed to do to need it */
-            permission: string | null;
-            /** @description Parts a branch must all have */
-            modules: components["schemas"]["ModuleCode"][];
-            place: components["schemas"]["HelpPlace"];
-            sortOrder: number;
-            isPublished: boolean;
-            /** @description The product came with it */
-            isBuiltIn: boolean;
-            isChanged: boolean;
+        SetupWebsiteDto: {
+            /** @example himalayan-cafe */
+            slug: string;
         };
-        SaveGuideDto: {
-            titleEn: string;
-            titleNe: string;
-            textEn: string;
-            textNe: string;
-            /** @example /menu/items */
-            page?: string;
-            modules?: components["schemas"]["ModuleCode"][];
-            sortOrder: number;
-            isPublished: boolean;
+        SetupRolesDto: {
+            /** @description The ready-made roles it should have */
+            templateIds: string[];
         };
-        /** @enum {string} */
-        MessageKey: "kot.new" | "kot.ready" | "order.kiosk" | "order.guest" | "order.online" | "table.call" | "table.bill" | "booking.asked" | "booking.cancelled" | "feedback.low" | "feedback.lowSilent" | "print.failed" | "cash.over" | "cash.short" | "expense.due" | "approval.order" | "approval.expense" | "approval.drawer" | "cheque.received" | "cheque.given" | "qrPayment.unplaced" | "qrPayment.unsure" | "bill.mismatch" | "bill.renumbered" | "cbms.failed" | "report.daily" | "stock.low" | "stock.expiring" | "stock.counted" | "stock.requested" | "stock.sent" | "stock.declined" | "purchase.dearer" | "hotel.sold" | "hotel.soldChanged" | "hotel.oversold" | "hotel.soldCancelled" | "hotel.calendarFailed" | "hotel.toClean" | "hotel.roomReady" | "hotel.repair" | "hotel.repairPlain" | "hotel.repairYours" | "hotel.auditDue" | "hotel.askedService" | "hotel.askedCleaning" | "hotel.askedLate" | "hotel.askedOut" | "hotel.askedOther" | "hotel.webAsked" | "hotel.webBooked" | "hotel.webCancelled" | "hotel.connectorFailed" | "attendance.newPhone" | "document.ended" | "document.ending" | "account.newDevice" | "auth.confirmEmail" | "auth.resetPassword" | "auth.welcome" | "report.dailyEmail" | "support.reply" | "account.closing" | "account.closingByUs" | "account.staysOpen" | "account.suspended" | "account.reopened" | "visit.started" | "visit.asked" | "visit.changes" | "vat.changed" | "bill.header" | "bill.footer" | "team.invite" | "team.request" | "team.problem" | "team.problemOver";
-        /** @enum {string} */
-        MessageGroup: "selling" | "money" | "stock" | "hotel" | "staff" | "account" | "bills" | "team";
-        MessagePartDto: {
-            /** @description Stands between braces in the text */
-            name: string;
-            /** @description An example, in English */
-            en: string;
-            /** @description An example, in Nepali */
-            ne: string;
-            /** @description The text cannot do without it */
-            isNeeded: boolean;
-        };
-        MessageWordsDto: {
-            title: string;
-            body: string;
-        };
-        MessageTemplateDto: {
-            message: components["schemas"]["MessageKey"];
-            group: components["schemas"]["MessageGroup"];
-            /** @enum {string} */
-            channel: "ALERT" | "EMAIL" | "BOTH" | "TEAM" | "BILL";
-            parts: components["schemas"]["MessagePartDto"][];
-            en: components["schemas"]["MessageWordsDto"];
-            ne: components["schemas"]["MessageWordsDto"];
-            /** @description Written here, for everyone or for the business asked for */
-            isChanged: boolean;
-        };
-        SaveMessageDto: {
-            en: components["schemas"]["MessageWordsDto"];
-            ne: components["schemas"]["MessageWordsDto"];
-        };
-        /** @enum {string} */
-        AccountType: "ASSET" | "LIABILITY" | "EQUITY" | "INCOME" | "EXPENSE";
-        /** @enum {string} */
-        BalanceNature: "DEBIT" | "CREDIT";
-        /**
-         * @description Set on the account itself; null takes its group�s
-         * @enum {string}
-         */
-        StatementSection: "CASH" | "CURRENT_ASSET" | "NON_CURRENT_ASSET" | "CURRENT_LIABILITY" | "NON_CURRENT_LIABILITY" | "EQUITY" | "REVENUE" | "OTHER_INCOME" | "COST_OF_SALES" | "OPERATING_EXPENSE";
-        AccountDto: {
-            id: string;
-            code: string;
-            name: string;
-            description: string | null;
-            type: components["schemas"]["AccountType"];
-            nature: components["schemas"]["BalanceNature"];
-            parentId: string | null;
-            isGroup: boolean;
-            isControl: boolean;
-            systemKey: string | null;
-            /** @description Set on the account itself; null takes its group�s */
-            section: components["schemas"]["StatementSection"] | null;
-            /** @description Where it appears in the financial statements */
-            statementSection: components["schemas"]["StatementSection"];
-            isActive: boolean;
-            /** @description Posted balance on the account’s own side, paisa; groups include sub-accounts */
-            balance: number;
-            /** @description Has posted transactions */
-            isUsed: boolean;
-        };
-        CreateAccountDto: {
-            /** @example 1132 */
-            code: string;
-            /** @example Nabil Bank current account */
-            name: string;
-            description?: string;
-            /** @description The group it sits under; sets its type */
-            parentId: string;
-            /** @description Holds other accounts instead of postings */
-            isGroup?: boolean;
-            /** @description Defaults to the usual side of its type */
-            nature?: components["schemas"]["BalanceNature"];
-            /** @description Where it and the accounts under it go in the statements */
-            section?: components["schemas"]["StatementSection"] | null;
-        };
-        UpdateAccountDto: {
-            /** @example 1132 */
+        SetupFonepayDto: {
+            /** @description Code from the authenticator app */
             code?: string;
-            /** @example Nabil Bank current account */
-            name?: string;
-            description?: string;
-            /** @description The group it sits under; sets its type */
-            parentId?: string;
-            /** @description Defaults to the usual side of its type */
-            nature?: components["schemas"]["BalanceNature"];
-            /** @description Where it and the accounts under it go in the statements */
-            section?: components["schemas"]["StatementSection"] | null;
+            isTest: boolean;
+            merchantCode: string;
+            username: string;
+            password?: string;
+            secretKey?: string;
         };
-        AccountStatusDto: {
-            isActive: boolean;
+        SetupIrdDto: {
+            /** @description Code from the authenticator app */
+            code?: string;
+            username: string;
+            password?: string;
         };
-        /** @enum {string} */
-        JournalStatus: "DRAFT" | "APPROVED" | "POSTED" | "REVERSED";
-        /** @enum {string} */
-        VoucherType: "JOURNAL" | "RECEIPT" | "PAYMENT" | "CONTRA" | "SALES" | "PURCHASE" | "CREDIT_NOTE" | "DEBIT_NOTE" | "OPENING" | "CLOSING";
-        /** @enum {string} */
-        PartyType: "CUSTOMER" | "SUPPLIER";
-        JournalLineDto: {
-            accountId: string;
-            accountCode: string;
-            accountName: string;
-            branchId: string;
-            debit: number;
-            credit: number;
-            description: string | null;
-            partyType: components["schemas"]["PartyType"] | null;
-            partyId: string | null;
-        };
-        JournalDto: {
-            id: string;
-            number: string | null;
-            voucherType: components["schemas"]["VoucherType"];
-            status: components["schemas"]["JournalStatus"];
-            date: string;
-            narration: string;
-            branchId: string;
-            totalDebit: number;
-            totalCredit: number;
-            /** @example Rupees One Hundred Only */
-            totalInWords: string;
-            sourceType: string | null;
-            sourceId: string | null;
-            reversalOfId: string | null;
-            reversedById: string | null;
-            attachmentFileId: string | null;
-            createdById: string;
-            approvedById: string | null;
-            postedById: string | null;
-            postedAt: string | null;
-            /** Format: date-time */
-            createdAt: string;
-            lines: components["schemas"]["JournalLineDto"][];
-        };
-        JournalPageDto: {
-            data: components["schemas"]["JournalDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        JournalLineInputDto: {
-            accountId: string;
+        VariantInputDto: {
+            /** @description Keep to update; omit to add */
+            id?: string;
+            /** @example Large */
+            name: string;
+            nameNe?: string | null;
             /** @description Paisa */
-            debit?: number;
+            price: number;
+            sortOrder?: number;
+            isActive?: boolean;
+        };
+        MenuRowDto: {
+            /** @example Masala tea */
+            name: string;
+            nameNe?: string | null;
+            /** @example T01 */
+            code?: string | null;
+            barcode?: string | null;
+            description?: string | null;
             /** @description Paisa */
-            credit?: number;
-            description?: string;
-        };
-        SaveJournalDto: {
-            /** @default JOURNAL */
-            voucherType: components["schemas"]["VoucherType"];
-            /** @example 2026-12-19 */
-            date: string;
-            narration: string;
-            /** @description Defaults to the signed-in branch */
-            branchId?: string;
-            attachmentFileId?: string;
-            lines: components["schemas"]["JournalLineInputDto"][];
-        };
-        ReverseJournalDto: {
-            reason: string;
-            /** @description Defaults to today */
-            date?: string;
-        };
-        OpeningBalancesDto: {
+            basePrice: number;
+            /** @enum {string} */
+            taxClass?: "STANDARD" | "EXEMPT";
+            /** @enum {string|null} */
+            dietType?: "VEG" | "NON_VEG" | "EGG" | "VEGAN" | null;
+            variants?: components["schemas"]["VariantInputDto"][];
             /**
-             * @description Usually the first day of the fiscal year
-             * @example 2026-07-17
+             * @description Added if it is new
+             * @example Hot drinks
              */
-            date: string;
-            branchId?: string;
-            /** @description Any difference between debits and credits goes to opening balance equity */
-            lines: components["schemas"]["JournalLineInputDto"][];
+            category: string;
         };
-        HistoryResultDto: {
-            bills: number;
-            creditNotes: number;
-            payments: number;
-            refunds: number;
-            customerEntries: number;
-            goodsReceipts: number;
-            purchases: number;
-            purchaseReturns: number;
-            supplierPayments: number;
-            supplierEntries: number;
-            expenses: number;
-            drawerDifferences: number;
-            stockDocuments: number;
-            stockTransfers: number;
-            salaryMonths: number;
+        ImportMenuDto: {
+            /** @description Say what would happen without saving */
+            isCheck: boolean;
+            rows: components["schemas"]["MenuRowDto"][];
         };
-        LedgerRowDto: {
-            lineId: string;
-            entryId: string;
-            number: string;
-            date: string;
-            voucherType: components["schemas"]["VoucherType"];
-            narration: string;
-            description: string | null;
-            accountId: string;
-            branchId: string;
-            partyType: components["schemas"]["PartyType"] | null;
-            partyId: string | null;
-            debit: number;
-            credit: number;
-            /** @description On the account’s own side, after this line */
-            balance: number;
+        ImportProblemDto: {
+            /** @description Place in the rows sent, from 0 */
+            index: number;
+            /** @enum {string} */
+            code: "CODE_TAKEN";
         };
-        LedgerDto: {
-            accountId: string;
-            code: string;
+        ImportResultDto: {
+            /** @description Rows added, or that would be */
+            added: number;
+            /** @description Rows already here, from 0 */
+            existing: number[];
+            problems: components["schemas"]["ImportProblemDto"][];
+            newCategories: string[];
+            newUnits: string[];
+        };
+        StockRowDto: {
+            /** @example Chicken */
             name: string;
-            nature: components["schemas"]["BalanceNature"];
-            from: string;
-            to: string;
-            opening: number;
-            totalDebit: number;
-            totalCredit: number;
-            closing: number;
-            data: components["schemas"]["LedgerRowDto"][];
-            meta: components["schemas"]["PageMetaDto"];
+            code?: string;
+            /** @description Warn below this, thousandths */
+            reorderLevel?: number;
+            /**
+             * @description Added if new
+             * @example Vegetables
+             */
+            category?: string;
+            /**
+             * @description Added if it is new
+             * @example kg
+             */
+            unit: string;
         };
-        TrialBalanceRowDto: {
-            accountId: string;
-            code: string;
+        ImportStockDto: {
+            /** @description Say what would happen without saving */
+            isCheck: boolean;
+            rows: components["schemas"]["StockRowDto"][];
+        };
+        CustomerRowDto: {
+            /** @example Sita Sharma */
             name: string;
-            type: components["schemas"]["AccountType"];
-            parentId: string | null;
-            openingDebit: number;
-            openingCredit: number;
-            debit: number;
-            credit: number;
-            closingDebit: number;
-            closingCredit: number;
+            /** @example 9841000000 */
+            phone?: string;
+            email?: string;
+            panNumber?: string;
+            note?: string;
+            /** @description Paisa the customer may owe */
+            creditLimit?: number;
+            /** @description Off: left out of campaigns */
+            wantsOffers?: boolean;
+            address?: string;
         };
-        TrialBalanceTotalsDto: {
-            openingDebit: number;
-            openingCredit: number;
-            debit: number;
-            credit: number;
-            closingDebit: number;
-            closingCredit: number;
-        };
-        TrialBalanceDto: {
-            from: string;
-            to: string;
-            rows: components["schemas"]["TrialBalanceRowDto"][];
-            totals: components["schemas"]["TrialBalanceTotalsDto"];
-            /** @description Debits equal credits in every column */
-            balanced: boolean;
-        };
-        /** @enum {string} */
-        PeriodStatus: "OPEN" | "CLOSED";
-        PeriodDto: {
-            id: string;
-            fiscalYearId: string;
-            /** @example Shrawan */
-            name: string;
-            /** Format: date-time */
-            startsOn: string;
-            /** Format: date-time */
-            endsOn: string;
-            status: components["schemas"]["PeriodStatus"];
-            closedById: string | null;
-            /** Format: date-time */
-            closedAt: string | null;
-        };
-        ReopenPeriodDto: {
-            reason: string;
-        };
-        InventoryBranchDto: {
-            branchId: string;
-            name: string;
-            /** @description Paisa, from stock levels at average cost */
-            stockValue: number;
-            /** @description Paisa, the inventory account balance */
-            bookValue: number;
-            /** @description Stock value minus book value */
-            difference: number;
-        };
-        InventoryCheckDto: {
-            branches: components["schemas"]["InventoryBranchDto"][];
-            stockValue: number;
-            bookValue: number;
-            difference: number;
-            /** @description Stock documents not yet in the books; post earlier documents first */
-            unposted: number;
-        };
-        InventoryAdjustmentDto: {
-            branches: components["schemas"]["InventoryBranchDto"][];
-            stockValue: number;
-            bookValue: number;
-            difference: number;
-            /** @description Stock documents not yet in the books; post earlier documents first */
-            unposted: number;
-            /** @description The adjusting journal, or null when nothing differed */
-            journalId: string | null;
-        };
-        OverviewMonthDto: {
-            /** @example Poush 2083 */
-            name: string;
-            startsOn: string;
-            income: number;
-            expense: number;
-        };
-        OverviewAccountDto: {
-            accountId: string;
-            name: string;
-            amount: number;
-        };
-        BooksOverviewDto: {
-            /** @description Cash and bank together */
-            cash: number;
-            /** @description Customers still owe this */
-            receivable: number;
-            /** @description Owed to suppliers */
-            payable: number;
-            /** @description This fiscal year so far */
-            yearProfit: number;
-            /** @description The last twelve Nepali months, oldest first */
-            months: components["schemas"]["OverviewMonthDto"][];
-            /** @description Cash and bank accounts that hold anything */
-            accounts: components["schemas"]["OverviewAccountDto"][];
-            /** @description Where most money went this month */
-            topExpenses: components["schemas"]["OverviewAccountDto"][];
-            /** @description Journals waiting to be posted */
-            drafts: number;
-            /** @description Debits equal credits across the books */
-            isBalanced: boolean;
-        };
-        StatementLineDto: {
-            accountId: string;
-            code: string;
-            name: string;
-            /** @description Levels below the top group of its section */
-            depth: number;
-            /** @description A group: its amount is its accounts’ total */
-            isGroup: boolean;
-            /** @description Paisa; negative for contra accounts */
-            amount: number;
-        };
-        StatementPartDto: {
-            section: components["schemas"]["StatementSection"];
-            lines: components["schemas"]["StatementLineDto"][];
-            total: number;
-        };
-        ProfitLossStatementDto: {
-            from: string;
-            to: string;
-            branchId: string | null;
-            revenue: components["schemas"]["StatementPartDto"];
-            costOfSales: components["schemas"]["StatementPartDto"];
-            grossProfit: number;
-            operatingExpenses: components["schemas"]["StatementPartDto"];
-            operatingProfit: number;
-            otherIncome: components["schemas"]["StatementPartDto"];
-            netProfit: number;
-            /** @description Basis points of revenue; none without revenue */
-            grossMarginBp: number | null;
-            /** @description Basis points of revenue; none without revenue */
-            operatingMarginBp: number | null;
-            /** @description Basis points of revenue; none without revenue */
-            netMarginBp: number | null;
-        };
-        BalanceSheetDto: {
-            date: string;
-            branchId: string | null;
-            cash: components["schemas"]["StatementPartDto"];
-            currentAssets: components["schemas"]["StatementPartDto"];
-            nonCurrentAssets: components["schemas"]["StatementPartDto"];
-            totalAssets: number;
-            currentLiabilities: components["schemas"]["StatementPartDto"];
-            nonCurrentLiabilities: components["schemas"]["StatementPartDto"];
-            totalLiabilities: number;
-            equity: components["schemas"]["StatementPartDto"];
-            /** @description Earlier years, until closed into equity */
-            earlierProfit: number;
-            /** @description This fiscal year up to the date */
-            currentProfit: number;
-            totalEquity: number;
-            /** @description One branch only: what it owes the others, negative when they owe it */
-            interBranch: number;
-            totalLiabilitiesAndEquity: number;
-            /** @description Assets less liabilities and equity */
-            difference: number;
-            balanced: boolean;
-        };
-        CashFlowDto: {
-            from: string;
-            to: string;
-            branchId: string | null;
-            /** @description With balances opened inside the range */
-            openingCash: number;
-            netProfit: number;
-            /** @description Depreciation and other write-downs; each line is what it did to cash */
-            nonCashItems: components["schemas"]["StatementPartDto"];
-            /** @description Receivables, stock and other current assets; each line is what it did to cash */
-            currentAssets: components["schemas"]["StatementPartDto"];
-            /** @description Payables, taxes and other current liabilities; each line is what it did to cash */
-            currentLiabilities: components["schemas"]["StatementPartDto"];
-            operating: number;
-            /** @description Fixed assets bought and sold; each line is what it did to cash */
-            investing: components["schemas"]["StatementPartDto"];
-            /** @description Loans; each line is what it did to cash */
-            nonCurrentLiabilities: components["schemas"]["StatementPartDto"];
-            /** @description Capital and drawings; each line is what it did to cash */
-            equity: components["schemas"]["StatementPartDto"];
-            financing: number;
-            /** @description One branch only: what it owes the others, negative when they owe it */
-            interBranch: number;
-            netChange: number;
-            closingCash: number;
-            /** @description Cash moved less the change explained */
-            difference: number;
-            balanced: boolean;
-        };
-        BooksRangeDto: {
-            /** @description Defaults the range to this year */
-            fiscalYearId?: string;
-            /** @description Defaults to the fiscal year start */
-            from?: string;
-            /** @description Defaults to today */
-            to?: string;
-        };
-        /** @enum {string} */
-        PermissionArea: "business" | "branch" | "tax_setup" | "payment_setup" | "selling_setup" | "website" | "support" | "subscription" | "device" | "printer" | "audit" | "menu" | "table" | "order" | "kitchen" | "delivery" | "reservation" | "waiting_list" | "quotation" | "bill" | "payment" | "gift_voucher" | "customer" | "promotion" | "loyalty" | "membership" | "membership_plan" | "campaign" | "complaint" | "feedback" | "stock" | "recipe" | "stock_count" | "waste" | "production" | "transfer" | "purchase" | "supplier" | "cash" | "day" | "expense" | "spend" | "report" | "tax_book" | "accounting" | "journal" | "books_setup" | "statement" | "bank" | "cheque" | "tax" | "asset" | "budget" | "department" | "currency" | "staff" | "role" | "attendance" | "staff_document" | "salary" | "incentive" | "hotel" | "booking" | "guest" | "folio" | "stay_request" | "room" | "rate" | "hall_event" | "hall" | "housekeeping" | "repair" | "lost_item" | "night_audit" | "travel_account" | "connection";
-        /** @enum {string} */
-        PermissionSection: "BUSINESS" | "MENU" | "SALES" | "GUESTS" | "STOCK" | "MONEY" | "BOOKS" | "STAFF" | "HOTEL";
-        PermissionAreaDto: {
-            area: components["schemas"]["PermissionArea"];
-            section: components["schemas"]["PermissionSection"];
-            label: string;
-            module: components["schemas"]["ModuleCode"] | null;
-            actions: string[];
-        };
-        /** @enum {string} */
-        RolePermission: "business.view" | "business.edit" | "branch.add" | "branch.edit" | "branch.delete" | "tax_setup.view" | "tax_setup.edit" | "payment_setup.view" | "payment_setup.add" | "payment_setup.edit" | "selling_setup.add" | "selling_setup.edit" | "website.view" | "website.edit" | "website.approve" | "support.view" | "support.edit" | "subscription.view" | "subscription.edit" | "subscription.close" | "device.view" | "device.add" | "device.edit" | "device.approve" | "printer.add" | "printer.edit" | "audit.view" | "menu.view" | "menu.add" | "menu.edit" | "menu.delete" | "menu.export" | "table.add" | "table.edit" | "table.delete" | "order.view" | "order.add" | "order.edit" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "kitchen.edit" | "delivery.ride" | "reservation.view" | "reservation.add" | "reservation.edit" | "waiting_list.view" | "waiting_list.add" | "waiting_list.edit" | "quotation.view" | "quotation.add" | "quotation.edit" | "bill.view" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.view" | "payment.take" | "payment.refund" | "gift_voucher.view" | "gift_voucher.add" | "gift_voucher.edit" | "customer.view" | "customer.add" | "customer.edit" | "customer.delete" | "promotion.view" | "promotion.add" | "promotion.edit" | "loyalty.add" | "loyalty.edit" | "loyalty.delete" | "membership.view" | "membership.edit" | "membership_plan.view" | "membership_plan.add" | "membership_plan.edit" | "campaign.view" | "campaign.add" | "campaign.edit" | "complaint.view" | "complaint.add" | "complaint.edit" | "feedback.view" | "feedback.edit" | "stock.view" | "stock.add" | "stock.edit" | "stock.delete" | "stock.shelf" | "recipe.view" | "recipe.edit" | "recipe.delete" | "stock_count.add" | "stock_count.edit" | "stock_count.delete" | "stock_count.approve" | "waste.add" | "production.add" | "transfer.add" | "transfer.edit" | "purchase.view" | "purchase.add" | "purchase.edit" | "purchase.delete" | "purchase.export" | "supplier.view" | "supplier.add" | "supplier.edit" | "supplier.delete" | "supplier.pay" | "cash.view" | "cash.manage" | "day.view" | "day.close" | "expense.view" | "expense.add" | "expense.edit" | "expense.delete" | "spend.view" | "spend.approve" | "report.view" | "report.export" | "tax_book.view" | "tax_book.export" | "accounting.view" | "accounting.approve" | "accounting.export" | "accounting.period" | "journal.add" | "journal.edit" | "journal.delete" | "books_setup.add" | "books_setup.edit" | "books_setup.delete" | "statement.export" | "bank.view" | "bank.add" | "bank.edit" | "bank.delete" | "bank.approve" | "cheque.view" | "cheque.add" | "cheque.edit" | "tax.view" | "tax.add" | "tax.approve" | "tax.export" | "asset.view" | "asset.add" | "asset.edit" | "asset.approve" | "budget.view" | "budget.add" | "budget.edit" | "budget.delete" | "department.view" | "department.add" | "department.edit" | "department.delete" | "currency.view" | "currency.add" | "currency.edit" | "currency.delete" | "staff.view" | "staff.add" | "staff.edit" | "staff.delete" | "role.view" | "role.add" | "role.edit" | "role.delete" | "attendance.view" | "attendance.add" | "attendance.edit" | "attendance.delete" | "attendance.approve" | "staff_document.view" | "staff_document.add" | "staff_document.edit" | "staff_document.delete" | "salary.view" | "salary.add" | "salary.edit" | "salary.delete" | "salary.approve" | "incentive.view" | "incentive.add" | "incentive.edit" | "incentive.delete" | "incentive.approve" | "hotel.view" | "hotel.edit" | "booking.view" | "booking.add" | "booking.edit" | "guest.view" | "guest.add" | "guest.edit" | "guest.delete" | "folio.view" | "folio.add" | "folio.edit" | "folio.refund" | "stay_request.edit" | "room.add" | "room.edit" | "room.delete" | "rate.add" | "rate.edit" | "rate.delete" | "hall_event.add" | "hall_event.edit" | "hall.add" | "hall.edit" | "hall.delete" | "housekeeping.view" | "housekeeping.edit" | "repair.view" | "repair.add" | "repair.edit" | "lost_item.view" | "lost_item.add" | "lost_item.edit" | "night_audit.view" | "night_audit.run" | "travel_account.view" | "travel_account.add" | "travel_account.edit" | "travel_account.pay" | "connection.view" | "connection.add" | "connection.edit" | "connection.delete";
-        RoleDto: {
-            id: string;
-            name: string;
-            nameNe: string | null;
-            description?: string | null;
-            isSystem: boolean;
-            permissions: components["schemas"]["RolePermission"][];
-            staffCount: number;
-        };
-        CreateRoleDto: {
-            /** @example Head waiter */
-            name: string;
-            description?: string;
-            permissions: components["schemas"]["RolePermission"][];
-        };
-        UpdateRoleDto: {
-            /** @example Head waiter */
-            name?: string;
-            permissions?: components["schemas"]["RolePermission"][];
-            description?: string | null;
-        };
-        DeskPermissionAreaDto: {
-            area: components["schemas"]["PermissionArea"];
-            section: components["schemas"]["PermissionSection"];
-            label: string;
-            module: components["schemas"]["ModuleCode"] | null;
-            actions: string[];
-            /** @description Actions no plan or business can be kept from */
-            fixed: string[];
-        };
-        /** @enum {string} */
-        LimitLevel: "PLAN" | "BUSINESS";
-        PermissionLimitsDto: {
-            name: string;
-            blocked: components["schemas"]["RolePermission"][];
-            /** @description For a business: what its plan leaves out */
-            planBlocked: components["schemas"]["RolePermission"][];
-        };
-        CheckLimitsDto: {
-            level: components["schemas"]["LimitLevel"];
-            scopeId: string;
-            /** @description Everything that may not be used, not only what is new */
-            blocked: components["schemas"]["RolePermission"][];
-        };
-        LimitEffectDto: {
-            /** @description Whose people lose something */
-            businesses: number;
-            roles: number;
-            staff: number;
-        };
-        SavePermissionLimitsDto: {
-            level: components["schemas"]["LimitLevel"];
-            scopeId: string;
-            /** @description Everything that may not be used, not only what is new */
-            blocked: components["schemas"]["RolePermission"][];
-            reason: string;
+        ImportCustomersDto: {
+            /** @description Say what would happen without saving */
+            isCheck: boolean;
+            rows: components["schemas"]["CustomerRowDto"][];
         };
         /** @enum {string} */
         RoleTemplateFor: "EVERY" | "RESTAURANT" | "HOTEL";
-        RoleTemplateDto: {
+        SetupRoleDto: {
             id: string;
             name: string;
             nameNe: string | null;
-            /** @description Its name is fixed */
-            isBuiltIn: boolean;
             side: components["schemas"]["RoleTemplateFor"];
-            permissions: components["schemas"]["RolePermission"][];
-            version: number;
-            /** @description New businesses get it */
-            isActive: boolean;
-            /** @description Businesses with this role */
-            roles: number;
-            /** @description Of those, made from an older version */
-            behind: number;
         };
-        CreateRoleTemplateDto: {
-            name: string;
-            nameNe: string;
-            side: components["schemas"]["RoleTemplateFor"];
-            permissions: components["schemas"]["RolePermission"][];
-            reason: string;
-        };
-        UpdateRoleTemplateDto: {
-            name?: string;
-            nameNe?: string;
-            side?: components["schemas"]["RoleTemplateFor"];
-            permissions?: components["schemas"]["RolePermission"][];
-            isActive?: boolean;
-            reason: string;
-        };
-        TemplateEffectDto: {
-            businessId: string;
-            businessName: string;
-            /** @description It has no such role yet and would get one */
-            isNew: boolean;
-            /** @description The business chose its permissions itself */
-            isCustomized: boolean;
-            /** @description People with this role */
-            staff: number;
-            gains: components["schemas"]["RolePermission"][];
-            loses: components["schemas"]["RolePermission"][];
-        };
-        TemplateCheckDto: {
-            /** @description Send it back with what to apply */
-            version: number;
-            businesses: components["schemas"]["TemplateEffectDto"][];
-        };
-        ApplyTemplateDto: {
-            version: number;
-            businessIds: string[];
-            reason: string;
-        };
-        BusinessRoleDto: {
-            id: string;
-            name: string;
-            nameNe: string | null;
-            description?: string | null;
-            isSystem: boolean;
-            permissions: components["schemas"]["RolePermission"][];
-            staffCount: number;
-            isCustomized: boolean;
-            /** @description Its template has changed since */
-            isBehind: boolean;
-        };
-        StaffStatsDto: {
-            total: number;
-            /** @description Not disabled */
-            active: number;
-            /** @description Active people with a till PIN */
-            withPin: number;
-            /** @description Active people who signed in during the window */
-            signedIn: number;
-            /** @description Roles held by active people */
-            roles: number;
-            windowDays: number;
-        };
-        RefDto: {
-            id: string;
-            name: string;
-        };
-        StaffDto: {
-            id: string;
-            name: string;
-            email?: string | null;
-            phone?: string | null;
-            role: components["schemas"]["RefDto"];
-            branchIds: string[];
-            maxDiscountBp: number;
-            hasPassword: boolean;
-            hasPin: boolean;
-            /** @description Signs in with a code after the password */
-            hasSignInCode: boolean;
-            isActive: boolean;
-            /** Format: date-time */
-            lastLoginAt?: string | null;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        StaffPageDto: {
-            data: components["schemas"]["StaffDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        CreateStaffDto: {
-            /** @example Sita Thapa */
-            name: string;
-            /** @example sita@example.com */
-            email?: string;
-            /** @example 9800000001 */
-            phone?: string;
-            /** @description For admin sign-in; needs email */
-            password?: string;
+        /** @enum {string} */
+        ModuleCode: "MENU" | "PRICE_LISTS" | "ORDERS" | "TABLES" | "KITCHEN" | "TAKEAWAY" | "DELIVERY" | "RESERVATIONS" | "WAITING_LIST" | "ORDER_BOARD" | "GUEST_DISPLAY" | "KIOSK" | "QR_ORDERING" | "ONLINE_ORDERING" | "QUOTATIONS" | "CUSTOMERS" | "PROMOTIONS" | "COUPONS" | "VOUCHERS" | "LOYALTY" | "MEMBERSHIPS" | "CAMPAIGNS" | "COMPLAINTS" | "FEEDBACK" | "WEBSITE" | "STOCK" | "RECIPES" | "BAR_STOCK" | "PURCHASES" | "SUPPLIER_QUOTES" | "GOODS_RECEIVED" | "CENTRAL_KITCHEN" | "IMPORTS" | "CASH_DRAWER" | "QR_PAYMENTS" | "EXPENSES" | "APPROVALS" | "REPORTS" | "DAILY_SUMMARY" | "MULTI_BRANCH" | "ACCOUNTING" | "BANKING" | "CHEQUES" | "BUDGETS" | "DEPARTMENT_PROFIT" | "FOREIGN_CURRENCY" | "FIXED_ASSETS" | "YEAR_END" | "STAFF" | "ATTENDANCE" | "SALARY" | "STAFF_DOCUMENTS" | "STAFF_TARGETS" | "ROOMS" | "GUEST_BILLS" | "NIGHT_AUDIT" | "FRONT_DESK" | "HOUSEKEEPING" | "REPAIRS" | "LOST_PROPERTY" | "EVENTS" | "TRAVEL_ACCOUNTS" | "BOOKING_CHANNELS" | "ROOM_BOOKING" | "FOREIGN_GUESTS" | "DOOR_LOCK" | "TELEPHONE" | "WIFI" | "SUPPORT" | "GUIDES";
+        SetupModuleDto: {
+            code: components["schemas"]["ModuleCode"];
             /**
-             * @description For POS sign-in
-             * @example 1234
+             * @description Only for that side of a business
+             * @enum {string|null}
              */
-            pin?: string;
-            roleId: string;
-            /** @description Branches this person works in */
-            branchIds: string[];
-            /**
-             * @description Basis points: 1000 = 10%
-             * @default 0
-             */
-            maxDiscountBp: number;
+            side: "RESTAURANT" | "HOTEL" | null;
         };
-        UpdateStaffDto: {
-            /** @example Sita Thapa */
-            name?: string;
-            roleId?: string;
-            /** @description Branches this person works in */
-            branchIds?: string[];
-            /**
-             * @description Basis points: 1000 = 10%
-             * @default 0
-             */
-            maxDiscountBp: number;
-            /** @description Null removes the email and the password with it */
-            email?: string | null;
-            phone?: string | null;
-            isActive?: boolean;
-        };
-        SetPinDto: {
-            /** @example 1234 */
-            pin: string;
-        };
-        SetPasswordDto: {
-            password: string;
-        };
-        StaffDocumentDto: {
-            id: string;
-            staffId: string;
-            staff: string;
-            /** @enum {string} */
-            kind: "IDENTITY" | "CONTRACT" | "PAN" | "BANK" | "HEALTH" | "LICENCE" | "TRAINING" | "EDUCATION" | "OTHER";
-            title: string;
-            fileIds: string[];
-            expiresOn: string | null;
-            /** @enum {string} */
-            ending: "NONE" | "SOON" | "ENDED";
-            note: string | null;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        StaffDocumentPageDto: {
-            data: components["schemas"]["StaffDocumentDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        AddStaffDocumentDto: {
-            /** @enum {string} */
-            kind: "IDENTITY" | "CONTRACT" | "PAN" | "BANK" | "HEALTH" | "LICENCE" | "TRAINING" | "EDUCATION" | "OTHER";
-            title: string;
-            /** @description Private uploads of the same business, in page order */
-            fileIds: string[];
-            expiresOn?: string;
-            note?: string;
-            /** @description Made by the client, so a retry adds nothing */
-            clientId: string;
-            staffId: string;
-        };
-        SaveStaffDocumentDto: {
-            /** @enum {string} */
-            kind: "IDENTITY" | "CONTRACT" | "PAN" | "BANK" | "HEALTH" | "LICENCE" | "TRAINING" | "EDUCATION" | "OTHER";
-            title: string;
-            /** @description Private uploads of the same business, in page order */
-            fileIds: string[];
-            expiresOn?: string;
-            note?: string;
-        };
-        DeviceDto: {
-            id: string;
-            branchId: string;
-            name: string;
-            /** @enum {string} */
-            type: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE" | "KIOSK";
-            /** @example C2 */
-            code: string;
-            /** @enum {string} */
-            status: "PENDING" | "ACTIVE" | "REVOKED";
-            appVersion?: string | null;
-            /** Format: date-time */
-            lastSeenAt?: string | null;
-            /** @description Print bridges: signed in with a secret */
-            paired: boolean;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        RegisterDeviceDto: {
-            /** @example Counter 2 */
-            name: string;
-            /**
-             * @default POS
-             * @enum {string}
-             */
-            type: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE" | "KIOSK";
-            /** @description Defaults to the current branch */
-            branchId?: string;
-            /** @example 0.1.0 */
-            appVersion?: string;
-        };
-        RenameDeviceDto: {
-            /** @example Bar counter */
-            name: string;
-        };
-        PairingCodeDto: {
-            /** @example K7QM-3XRD */
-            code: string;
-            /** Format: date-time */
-            expiresAt: string;
-        };
-        PairBridgeDto: {
-            /** @example K7QM-3XRD */
-            code: string;
-        };
-        BridgePairedDto: {
-            deviceId: string;
-            name: string;
-            /** @description Shown once; the bridge keeps it to sign in */
-            secret: string;
-        };
-        BridgeSignInDto: {
-            deviceId: string;
-            secret: string;
-        };
-        BridgeTokenDto: {
-            accessToken: string;
-            /** @example 15m */
-            expiresIn: string;
-        };
-        BusinessDto: {
-            id: string;
-            name: string;
-            legalName?: string | null;
-            /** @enum {string} */
-            type: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
-            panNumber?: string | null;
-            isVatRegistered: boolean;
-            email?: string | null;
-            phone?: string | null;
-            logoFileId?: string | null;
-            defaultLanguage: string;
-            timezone: string;
-            currency: string;
-            creditDays: number;
-            creditHoldDays: number | null;
-        };
-        UpdateBusinessDto: {
-            name?: string;
-            legalName?: string | null;
-            /** @enum {string} */
-            type?: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
-            /** @example 601234567 */
-            panNumber?: string | null;
-            isVatRegistered?: boolean;
-            email?: string | null;
-            phone?: string | null;
-            logoFileId?: string | null;
-            /** @enum {string} */
-            defaultLanguage?: "en" | "ne";
-            /** @description Days customers have to pay credit */
-            creditDays?: number;
-            /** @description Refuse credit once a due is this many days late; null never */
-            creditHoldDays?: number | null;
-        };
-        EditBusinessDto: {
-            name?: string;
-            legalName?: string | null;
-            /** @enum {string} */
-            type?: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
-            /** @example 601234567 */
-            panNumber?: string | null;
-            isVatRegistered?: boolean;
-            email?: string | null;
-            phone?: string | null;
-            /** @enum {string} */
-            defaultLanguage?: "en" | "ne";
-            /** @description Shown to the business in its activity log */
-            reason: string;
-        };
-        DeskReasonDto: {
-            /** @description Shown to the business in its activity log */
-            reason: string;
-        };
-        SaveLimitsDto: {
-            /** @description Shown to the business in its activity log */
-            reason: string;
-            /** @description Null for the plan's own */
-            maxBranches: number | null;
-            /** @description Null for the plan's own */
-            maxDevices: number | null;
-            /** @description Null for the plan's own */
-            maxUsers: number | null;
-            /** @description Null for the plan's own */
-            maxRooms: number | null;
-            /** @description Null for the plan's own */
-            maxStorageMb: number | null;
-            /**
-             * Format: date-time
-             * @description Then the plan's own limits come back; null for as long as it takes
-             */
-            until: string | null;
-        };
-        SignOutEveryoneDto: {
-            /** @description Shown to the business in its activity log */
-            reason: string;
-            /** @description Tills and print bridges too: each has to be registered again */
-            forgetTills?: boolean;
-        };
-        SignedOutDto: {
-            sessions: number;
-            tills: number;
+        SetupChoicesDto: {
+            /** @description Ready-made roles a new business gets */
+            roles: components["schemas"]["SetupRoleDto"][];
+            modules: components["schemas"]["SetupModuleDto"][];
+            /** @description Ways to pay a new business starts with */
+            payTypes: ("CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT")[];
         };
         BranchDto: {
             /** @example Patan */
@@ -12773,138 +12232,776 @@ export interface components {
             billHeader?: string | null;
             billFooter?: string | null;
         };
-        PaymentMethodDto: {
+        BusinessDto: {
             id: string;
             name: string;
+            legalName?: string | null;
             /** @enum {string} */
-            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
-            sortOrder: number;
-            isActive: boolean;
-            /** @description Offered in the current branch */
+            type: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
+            panNumber?: string | null;
+            isVatRegistered: boolean;
+            email?: string | null;
+            phone?: string | null;
+            logoFileId?: string | null;
+            defaultLanguage: string;
+            timezone: string;
+            currency: string;
+            creditDays: number;
+            creditHoldDays: number | null;
+        };
+        UpdateBusinessDto: {
+            name?: string;
+            legalName?: string | null;
+            /** @enum {string} */
+            type?: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
+            /** @example 601234567 */
+            panNumber?: string | null;
+            isVatRegistered?: boolean;
+            email?: string | null;
+            phone?: string | null;
+            logoFileId?: string | null;
+            /** @enum {string} */
+            defaultLanguage?: "en" | "ne";
+            /** @description Days customers have to pay credit */
+            creditDays?: number;
+            /** @description Refuse credit once a due is this many days late; null never */
+            creditHoldDays?: number | null;
+        };
+        CbmsSettingsDto: {
             enabled: boolean;
+            username: string | null;
+            hasPassword: boolean;
         };
-        CreatePaymentMethodDto: {
-            /** @example Fonepay QR */
-            name: string;
-            /** @enum {string} */
-            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
-            sortOrder?: number;
-        };
-        UpdatePaymentMethodDto: {
-            /** @example Fonepay QR */
-            name?: string;
-            /** @enum {string} */
-            type?: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
-            sortOrder?: number;
-            /** @description Hide everywhere; history is kept */
-            isActive?: boolean;
-        };
-        BranchToggleDto: {
-            /** @description Offer this method in the current branch */
+        SaveCbmsSettingsDto: {
             enabled: boolean;
+            username?: string;
+            /** @description Leave out to keep the saved one */
+            password?: string;
         };
-        StationDto: {
+        CbmsAttemptDto: {
             id: string;
-            name: string;
-            sortOrder: number;
-            isActive: boolean;
-            /** @description In the current branch */
-            printerIds: string[];
-        };
-        CreateStationDto: {
-            /** @example Bar */
-            name: string;
-            sortOrder?: number;
-        };
-        UpdateStationDto: {
-            /** @example Bar */
-            name?: string;
-            sortOrder?: number;
-            isActive?: boolean;
-        };
-        StationPrintersDto: {
-            /** @description Printers of this branch */
-            printerIds: string[];
-        };
-        PrinterDto: {
-            id: string;
-            name: string;
-            /** @enum {string} */
-            connection: "NETWORK" | "USB" | "BLUETOOTH";
-            address?: string | null;
-            paperWidthMm: number;
-            isBillPrinter: boolean;
-            isActive: boolean;
-        };
-        CreatePrinterDto: {
-            /** @example Kitchen printer */
-            name: string;
-            /** @enum {string} */
-            connection?: "NETWORK" | "USB" | "BLUETOOTH";
-            /**
-             * @description IP and port, USB path or Bluetooth address
-             * @example 192.168.1.50:9100
-             */
-            address?: string;
-            /** @enum {number} */
-            paperWidthMm?: 58 | 80;
-            /** @description Prints bills; one per branch */
-            isBillPrinter?: boolean;
-        };
-        UpdatePrinterDto: {
-            /** @example Kitchen printer */
-            name?: string;
-            /** @enum {string} */
-            connection?: "NETWORK" | "USB" | "BLUETOOTH";
-            /**
-             * @description IP and port, USB path or Bluetooth address
-             * @example 192.168.1.50:9100
-             */
-            address?: string;
-            /** @enum {number} */
-            paperWidthMm?: 58 | 80;
-            /** @description Prints bills; one per branch */
-            isBillPrinter?: boolean;
-            isActive?: boolean;
-        };
-        JobPrinterDto: {
-            id: string;
-            name: string;
-            /** @enum {string} */
-            connection: "NETWORK" | "USB" | "BLUETOOTH";
-            address: string | null;
-            paperWidthMm: number;
-        };
-        PrintJobDto: {
-            id: string;
-            /** @enum {string} */
-            documentType: "TAX_INVOICE" | "ABBREVIATED_INVOICE" | "CREDIT_NOTE" | "ORDER" | "KOT" | "PURCHASE_ORDER" | "STOCK_TRANSFER";
-            documentId: string;
-            /** @description Ticket content to render */
-            payload: {
-                [key: string]: unknown;
-            };
-            /** @enum {string} */
-            status: "QUEUED" | "SENT" | "PRINTED" | "FAILED";
-            attempts: number;
-            error: string | null;
-            printer: components["schemas"]["JobPrinterDto"];
+            billId: string | null;
+            creditNoteId: string | null;
+            attempt: number;
+            statusCode: number | null;
+            isSuccess: boolean;
+            /** @description What IRD answered, as sent */
+            responseBody: Record<string, never>;
             /** Format: date-time */
             createdAt: string;
+        };
+        CbmsStatusDto: {
+            pending: number;
+            failed: number;
+            synced: number;
+            /** @description Latest attempts, newest first */
+            recent: components["schemas"]["CbmsAttemptDto"][];
+        };
+        CustomerStatsDto: {
+            total: number;
+            /** @description Added in the window */
+            added: number;
+            /** @description Customers with money owing */
+            owing: number;
+            /** @description What customers owe on credit, paisa */
+            owed: number;
+            /** @description Loyalty points not yet redeemed */
+            points: number;
+            windowDays: number;
+        };
+        AgingBucketsDto: {
+            /** @description Not due yet */
+            current: number;
+            days1to30: number;
+            days31to60: number;
+            days61to90: number;
+            over90: number;
+            /** @description Everything late */
+            overdue: number;
+            total: number;
+        };
+        AgingRowDto: {
+            /** @description Not due yet */
+            current: number;
+            days1to30: number;
+            days31to60: number;
+            days61to90: number;
+            over90: number;
+            /** @description Everything late */
+            overdue: number;
+            total: number;
+            customerId: string;
+            name: string;
+            phone: string | null;
+            creditLimit: number;
+            /** @description The customer’s own terms, else the business’s */
+            creditDays: number;
+            /** @description The oldest due not paid */
+            oldestDueOn: string;
+            /** @description Days the oldest due is late; 0 if not due */
+            daysLate: number;
+        };
+        AgingDto: {
+            date: string;
+            /** @description All matching customers */
+            totals: components["schemas"]["AgingBucketsDto"];
+            data: components["schemas"]["AgingRowDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        AddressDto: {
+            /** @example Home */
+            label: string;
+            address: string;
+            landmark?: string;
+            latitude?: number;
+            longitude?: number;
+            isDefault?: boolean;
+        };
+        CustomerDto: {
+            id: string;
+            name: string;
+            phone?: string | null;
+            email?: string | null;
+            panNumber?: string | null;
+            birthday?: string | null;
+            note?: string | null;
+            creditLimit: number;
+            creditDays: number | null;
+            wantsOffers: boolean;
+            /** @description Paisa owed; negative = in credit */
+            balance: number;
+            loyaltyPoints: number;
+            loyaltyTierId?: string | null;
+            addresses: components["schemas"]["AddressDto"][];
             /** Format: date-time */
-            printedAt: string | null;
+            createdAt: string;
         };
-        ClaimJobsDto: {
-            /** @description Printers this bridge can reach; default all */
-            printerIds?: string[];
-            /** @description Printers to leave alone for now, such as one out of paper */
-            exceptPrinterIds?: string[];
-            /** @default 10 */
-            limit: number;
+        CustomerPageDto: {
+            data: components["schemas"]["CustomerDto"][];
+            meta: components["schemas"]["PageMetaDto"];
         };
-        JobResultDto: {
-            printed: boolean;
-            error?: string;
+        CreateCustomerDto: {
+            /** @example Sita Sharma */
+            name: string;
+            /** @example 9841000000 */
+            phone?: string;
+            email?: string;
+            panNumber?: string;
+            /** Format: date-time */
+            birthday?: string;
+            note?: string;
+            /** @description Paisa the customer may owe */
+            creditLimit?: number;
+            /** @description Days to pay; null follows the business terms */
+            creditDays?: number | null;
+            /** @description Off: left out of campaigns */
+            wantsOffers?: boolean;
+            /** @description Replaces the saved addresses */
+            addresses?: components["schemas"]["AddressDto"][];
+            /** @description Paisa already owed, carried over */
+            openingBalance?: number;
+        };
+        UpdateCustomerDto: {
+            /** @example Sita Sharma */
+            name?: string;
+            /** @description Paisa the customer may owe */
+            creditLimit?: number;
+            /** @description Days to pay; null follows the business terms */
+            creditDays?: number | null;
+            /** @description Off: left out of campaigns */
+            wantsOffers?: boolean;
+            /** @description Replaces the saved addresses */
+            addresses?: components["schemas"]["AddressDto"][];
+            phone?: string | null;
+            email?: string | null;
+            panNumber?: string | null;
+            /** Format: date-time */
+            birthday?: string | null;
+            note?: string | null;
+        };
+        LedgerEntryDto: {
+            id: string;
+            /** @enum {string} */
+            type: "OPENING" | "SALE" | "PAYMENT" | "ADJUSTMENT";
+            amount: number;
+            /** @description Owed after this entry */
+            balanceAfter: number;
+            billId?: string | null;
+            /** @example THM-0042 */
+            billNumber?: string | null;
+            paymentId?: string | null;
+            note?: string | null;
+            /** @description When a charge falls due */
+            dueOn: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        SettleCreditDto: {
+            clientId: string;
+            paymentMethodId: string;
+            amount: number;
+            reference?: string;
+        };
+        AdjustBalanceDto: {
+            /** @description Positive adds to what they owe; negative writes off */
+            amount: number;
+            /** @example Write-off approved by owner */
+            reason: string;
+        };
+        PaymentDto: {
+            id: string;
+            clientId: string;
+            billId?: string | null;
+            customerId?: string | null;
+            paymentMethodId: string;
+            /** @enum {string} */
+            methodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
+            amount: number;
+            tendered?: number | null;
+            change?: number | null;
+            tip: number;
+            reference?: string | null;
+            /** Format: date-time */
+            receivedAt: string;
+        };
+        TenderDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            paymentMethodId: string;
+            /** @description Paisa applied to the bill */
+            amount: number;
+            /** @description Cash handed over, for change */
+            tendered?: number;
+            /** @description Paisa for the staff, on top of the bill */
+            tip?: number;
+            /** @description Card slip, bank or wallet reference */
+            reference?: string;
+            /** @description Booking whose deposit pays this part */
+            reservationId?: string;
+            /** @description Hotel guest whose room it goes on */
+            folioId?: string;
+        };
+        TakePaymentDto: {
+            /** @description Several = split tender */
+            tenders: components["schemas"]["TenderDto"][];
+            /** @description For credit sales when the bill has no customer */
+            customerId?: string;
+        };
+        RefundDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            paymentMethodId: string;
+            amount: number;
+            reference?: string;
+        };
+        RefundResultDto: {
+            id: string;
+            creditNoteId: string | null;
+            paymentMethodId: string;
+            amount: number;
+            reference?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        ExpenseCategoryTotalDto: {
+            id: string;
+            name: string;
+            /** @description Paisa */
+            amount: number;
+        };
+        ExpenseStatsDto: {
+            /** @description Spent at this branch in the window, paisa */
+            spent: number;
+            /** @description Expenses entered in the window */
+            entries: number;
+            /** @description Spent today, paisa */
+            today: number;
+            topCategory?: components["schemas"]["ExpenseCategoryTotalDto"] | null;
+            windowDays: number;
+        };
+        RepeatingExpenseDto: {
+            id: string;
+            name: string;
+            categoryId: string;
+            category: string;
+            amount: number;
+            paymentMethodId: string | null;
+            supplierId: string | null;
+            /** @enum {string} */
+            every: "WEEK" | "MONTH" | "QUARTER" | "YEAR";
+            nextDueOn: string;
+            /** @description Due today or late */
+            isDue: boolean;
+            isPaused: boolean;
+        };
+        SaveRepeatingExpenseDto: {
+            /** @example Shop rent */
+            name: string;
+            categoryId: string;
+            /** @description What it usually comes to, paisa */
+            amount: number;
+            paymentMethodId?: string | null;
+            supplierId?: string | null;
+            /**
+             * @description Months, quarters and years follow the Nepali calendar
+             * @enum {string}
+             */
+            every: "WEEK" | "MONTH" | "QUARTER" | "YEAR";
+            /**
+             * @description Next day it must be paid; later dates follow from it
+             * @example 2026-12-16
+             */
+            nextDueOn: string;
+            isPaused?: boolean;
+        };
+        RepeatingDueDto: {
+            id: string;
+            /** @example 2026-12-16 */
+            dueOn: string;
+        };
+        MethodTotalDto: {
+            paymentMethodId: string;
+            name: string;
+            amount: number;
+            count: number;
+        };
+        DrawerSummaryDto: {
+            openingFloat: number;
+            cashSales: number;
+            cashTips: number;
+            cashRefunds: number;
+            cashIn: number;
+            cashOut: number;
+            cashExpenses: number;
+            supplierPayments: number;
+            expectedCash: number;
+            byMethod: components["schemas"]["MethodTotalDto"][];
+        };
+        SessionMovementDto: {
+            id: string;
+            /** @enum {string} */
+            type: "CASH_IN" | "CASH_OUT";
+            amount: number;
+            reason: string;
+            /** @description Staff name */
+            by: string;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        CashSessionDto: {
+            id: string;
+            /** @enum {string} */
+            status: "OPEN" | "CLOSED";
+            deviceId: string | null;
+            /** @description Device name */
+            device: string | null;
+            openedById: string;
+            /** @description Staff name */
+            openedBy: string;
+            closedBy: string | null;
+            /** Format: date-time */
+            openedAt: string;
+            /** Format: date-time */
+            closedAt: string | null;
+            /** @description Frozen when the drawer closes */
+            expectedCash: number | null;
+            countedCash: number | null;
+            /** @description Counted minus expected */
+            difference: number | null;
+            note: string | null;
+            summary: components["schemas"]["DrawerSummaryDto"];
+            movements: components["schemas"]["SessionMovementDto"][];
+        };
+        OpenSessionDto: {
+            /** @description Cash in the drawer at start, paisa */
+            openingFloat: number;
+            note?: string;
+        };
+        CashMovementDto: {
+            /** @enum {string} */
+            type: "CASH_IN" | "CASH_OUT";
+            amount: number;
+            /** @example Change from bank */
+            reason: string;
+        };
+        CloseSessionDto: {
+            /** @description Cash counted in the drawer, paisa */
+            countedCash: number;
+            note?: string;
+        };
+        ExpenseCategoryDto: {
+            id: string;
+            name: string;
+            accountId: string | null;
+        };
+        SaveExpenseCategoryDto: {
+            /** @example Gas cylinder */
+            name: string;
+            /** @description Expense account its expenses post to; none means other expenses */
+            accountId?: string | null;
+        };
+        ExpenseDto: {
+            id: string;
+            categoryId: string;
+            category: string;
+            amount: number;
+            vatAmount: number;
+            tdsRateId: string | null;
+            /** @description Held back; amount less this was paid out */
+            tdsAmount: number;
+            paymentMethodId: string | null;
+            cashSessionId: string | null;
+            supplierId: string | null;
+            billNo: string | null;
+            note: string | null;
+            attachmentFileId: string | null;
+            spentOn: string;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        ExpensePageDto: {
+            data: components["schemas"]["ExpenseDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        CreateExpenseDto: {
+            categoryId: string;
+            /** @description Total paid, paisa */
+            amount: number;
+            /** @description VAT inside the amount */
+            vatAmount?: number;
+            /** @description Kind of TDS held back; worked out on the amount less VAT */
+            tdsRateId?: string;
+            paymentMethodId?: string;
+            supplierId?: string;
+            billNo?: string;
+            note?: string;
+            attachmentFileId?: string;
+            /** @description Defaults to today */
+            spentOn?: string;
+            /** @description Made on the device; resending is safe */
+            clientId?: string;
+            /** @description The repeating expense this pays; moves it to its next date */
+            repeating?: components["schemas"]["RepeatingDueDto"];
+        };
+        UpdateExpenseDto: {
+            categoryId?: string;
+            /** @description Total paid, paisa */
+            amount?: number;
+            /** @description VAT inside the amount */
+            vatAmount?: number;
+            paymentMethodId?: string;
+            /** @description Defaults to today */
+            spentOn?: string;
+            tdsRateId?: string | null;
+            supplierId?: string | null;
+            billNo?: string | null;
+            note?: string | null;
+            attachmentFileId?: string | null;
+        };
+        DayReportDto: {
+            businessDate: string;
+            /** @description Before discounts */
+            grossSales: number;
+            discountTotal: number;
+            serviceCharge: number;
+            vatAmount: number;
+            deliveryCharge: number;
+            /** @description Round-off on bills, signed */
+            roundingAdjustment: number;
+            /** @description Billed totals, VAT included */
+            netSales: number;
+            billCount: number;
+            guestCount: number;
+            cancelledCount: number;
+            creditNoteTotal: number;
+            unpaidTotal: number;
+            expenseTotal: number;
+            openOrders: number;
+            openSessions: number;
+            cashExpected: number;
+            cashCounted: number;
+            byMethod: components["schemas"]["MethodTotalDto"][];
+        };
+        DayCloseDto: {
+            businessDate: string;
+            /** @description Before discounts */
+            grossSales: number;
+            discountTotal: number;
+            serviceCharge: number;
+            vatAmount: number;
+            deliveryCharge: number;
+            /** @description Round-off on bills, signed */
+            roundingAdjustment: number;
+            /** @description Billed totals, VAT included */
+            netSales: number;
+            billCount: number;
+            guestCount: number;
+            cancelledCount: number;
+            creditNoteTotal: number;
+            unpaidTotal: number;
+            expenseTotal: number;
+            openOrders: number;
+            openSessions: number;
+            cashExpected: number;
+            cashCounted: number;
+            byMethod: components["schemas"]["MethodTotalDto"][];
+            id: string;
+            closedById: string;
+            /** @description Staff name */
+            closedBy: string;
+            /** Format: date-time */
+            closedAt: string;
+        };
+        DayQueryDto: {
+            /** @description Defaults to the current business day */
+            businessDate?: string;
+        };
+        TdsRateDto: {
+            id: string;
+            name: string;
+            rateBps: number;
+            isActive: boolean;
+        };
+        SaveTdsRateDto: {
+            /** @example Rent to a company */
+            name: string;
+            /** @description Hundredths of a percent: 1000 is 10% */
+            rateBps: number;
+            isActive?: boolean;
+        };
+        /** @enum {string} */
+        ApprovalKind: "ORDER" | "EXPENSE" | "DRAWER";
+        ApprovalDto: {
+            id: string;
+            kind: components["schemas"]["ApprovalKind"];
+            refId: string;
+            /** @description Paisa; below zero for a short drawer */
+            amount: number;
+            /** @description Order and supplier, or what was spent on */
+            detail: string;
+            requestedBy: string;
+            /** Format: date-time */
+            createdAt: string;
+            approvedBy: string | null;
+            /** Format: date-time */
+            approvedAt: string | null;
+            note: string | null;
+        };
+        ApprovalPageDto: {
+            data: components["schemas"]["ApprovalDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        ApprovalLimitsViewDto: {
+            /** @description Paisa; purchase orders above it wait for a manager. Null for no limit. */
+            order: number | null;
+            /** @description Paisa; expenses above it wait for a manager. Null for no limit. */
+            expense: number | null;
+            /** @description Paisa; drawers short or over by above it wait for a manager. Null for no limit. */
+            drawer: number | null;
+            /** @description Fixed by Aangan */
+            locked: ("order" | "expense" | "drawer")[];
+        };
+        ApprovalLimitsDto: {
+            /** @description Paisa; purchase orders above it wait for a manager. Null for no limit. */
+            order: number | null;
+            /** @description Paisa; expenses above it wait for a manager. Null for no limit. */
+            expense: number | null;
+            /** @description Paisa; drawers short or over by above it wait for a manager. Null for no limit. */
+            drawer: number | null;
+        };
+        ApproveDto: {
+            note?: string;
+        };
+        OrderLineAddonDto: {
+            addonId: string;
+            name: string;
+            price: number;
+            quantity: number;
+        };
+        OrderLinePartDto: {
+            id: string;
+            name: string;
+            nameNe?: string | null;
+            quantity: number;
+            /** @enum {string} */
+            status: "PENDING" | "HELD" | "SENT" | "PREPARING" | "READY" | "SERVED" | "CANCELLED";
+            kotId?: string | null;
+        };
+        OrderLineDto: {
+            id: string;
+            clientId: string;
+            menuItemId: string;
+            variantId?: string | null;
+            name: string;
+            nameNe?: string | null;
+            unitPrice: number;
+            quantity: number;
+            /** @description Weight of one, for a dish sold by weight */
+            grams: number | null;
+            lineTotal: number;
+            note?: string | null;
+            course: number;
+            stationId?: string | null;
+            /** @enum {string} */
+            status: "PENDING" | "HELD" | "SENT" | "PREPARING" | "READY" | "SERVED" | "CANCELLED";
+            isComplimentary: boolean;
+            /** @enum {string} */
+            taxClass: "STANDARD" | "EXEMPT";
+            isServiceChargeable: boolean;
+            /** @description Ordered by a guest from the table QR */
+            isFromGuest: boolean;
+            kotId?: string | null;
+            cancelledReason?: string | null;
+            addons: components["schemas"]["OrderLineAddonDto"][];
+            /** @description Dishes in a combo */
+            parts: components["schemas"]["OrderLinePartDto"][];
+        };
+        OrderDto: {
+            id: string;
+            clientId: string;
+            /** @description Daily number in this branch */
+            number: number;
+            businessDate: string;
+            /** @enum {string} */
+            type: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            /** @enum {string} */
+            source: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
+            /** @enum {string} */
+            status: "PENDING_APPROVAL" | "OPEN" | "BILLED" | "CLOSED" | "CANCELLED";
+            tableIds: string[];
+            customerId?: string | null;
+            waiterId?: string | null;
+            guests?: number | null;
+            note?: string | null;
+            deliveryPartnerId?: string | null;
+            deliveryAddress?: string | null;
+            deliveryPhone?: string | null;
+            deliveryCharge: number;
+            partnerOrderRef?: string | null;
+            riderId?: string | null;
+            /** @enum {string|null} */
+            deliveryStatus?: "PENDING" | "ASSIGNED" | "PICKED_UP" | "DELIVERED" | "FAILED" | null;
+            contactName?: string | null;
+            contactPhone?: string | null;
+            /**
+             * Format: date-time
+             * @description When an online customer wants it; empty: as soon as possible
+             */
+            wantedFor?: string | null;
+            /** @description Empty when a guest opened it from the table QR */
+            openedById?: string | null;
+            /** Format: date-time */
+            openedAt: string;
+            /** @description Paisa, before tax and discounts */
+            subtotal: number;
+            items: components["schemas"]["OrderLineDto"][];
+        };
+        RiderDto: {
+            id: string;
+            name: string;
+            phone?: string | null;
+        };
+        DeliveryStepDto: {
+            /**
+             * @description Where the order goes next
+             * @enum {string}
+             */
+            status: "PENDING" | "ASSIGNED" | "PICKED_UP" | "DELIVERED" | "FAILED";
+            /** @description Staff member taking it out; needed unless a partner delivers */
+            riderId?: string;
+            /** @description Why a delivery failed */
+            reason?: string;
+        };
+        AddonPickDto: {
+            addonId: string;
+            /** @default 1 */
+            quantity: number;
+        };
+        OrderLineInputDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            menuItemId: string;
+            variantId?: string;
+            quantity: number;
+            /** @description Weight of one; needed for a dish sold by weight */
+            grams?: number;
+            note?: string;
+            /**
+             * @description Starters 1, mains 2, ...
+             * @default 1
+             */
+            course: number;
+            /** @description Keep back from the kitchen until fired */
+            hold?: boolean;
+            addons?: components["schemas"]["AddonPickDto"][];
+        };
+        OpenOrderDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            /** @enum {string} */
+            type?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            /** @enum {string} */
+            source?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
+            /** @description Several = merged tables */
+            tableIds?: string[];
+            customerId?: string;
+            waiterId?: string;
+            guests?: number;
+            note?: string;
+            deliveryPartnerId?: string;
+            partnerOrderRef?: string;
+            deliveryAddress?: string;
+            deliveryPhone?: string;
+            /** @description Paisa */
+            deliveryCharge?: number;
+            items?: components["schemas"]["OrderLineInputDto"][];
+        };
+        UpdateOrderDto: {
+            customerId?: string;
+            waiterId?: string;
+            guests?: number;
+            note?: string;
+            partnerOrderRef?: string;
+            deliveryAddress?: string;
+            deliveryPhone?: string;
+            /** @description Paisa */
+            deliveryCharge?: number;
+        };
+        TablesDto: {
+            /** @description The full new set of tables */
+            tableIds: string[];
+        };
+        MoveLinesDto: {
+            targetOrderId: string;
+            itemIds: string[];
+        };
+        CancelOrderDto: {
+            /** @example Guest changed mind */
+            reason?: string;
+            /** @description Lines already cooked, whose stock is written off as waste. Left out, whatever the kitchen has started on counts as made. */
+            madeItemIds?: string[];
+        };
+        MergeOrderDto: {
+            /** @description The order that takes over every line */
+            targetOrderId: string;
+        };
+        AddLinesDto: {
+            items: components["schemas"]["OrderLineInputDto"][];
+        };
+        UpdateLineDto: {
+            quantity?: number;
+            note?: string;
+            course?: number;
+        };
+        CancelLineDto: {
+            /** @example Guest changed mind */
+            reason?: string;
+            /** @description Already cooked, so its stock is written off as waste. Left out, whatever the kitchen has started on counts as made. */
+            wasMade?: boolean;
+        };
+        ComplimentaryDto: {
+            /** @example Birthday treat */
+            reason: string;
         };
         CategoryDto: {
             id: string;
@@ -12995,17 +13092,6 @@ export interface components {
         ItemPageDto: {
             data: components["schemas"]["ItemDto"][];
             meta: components["schemas"]["PageMetaDto"];
-        };
-        VariantInputDto: {
-            /** @description Keep to update; omit to add */
-            id?: string;
-            /** @example Large */
-            name: string;
-            nameNe?: string | null;
-            /** @description Paisa */
-            price: number;
-            sortOrder?: number;
-            isActive?: boolean;
         };
         SaveItemDto: {
             categoryId: string;
@@ -13759,6 +13845,156 @@ export interface components {
             /** @enum {string} */
             status: "FREE" | "CLEANING";
         };
+        PromotionRulesDto: {
+            itemIds?: string[];
+            categoryIds?: string[];
+            /** @enum {string} */
+            discountType?: "PERCENT" | "AMOUNT";
+            /** @description PERCENT in basis points; AMOUNT in paisa per unit or bill */
+            value?: number;
+            buyQty?: number;
+            getQty?: number;
+            /** @description Bill minimum, paisa */
+            minAmount?: number;
+            /** @description Cap for a percent bill discount */
+            maxDiscount?: number;
+        };
+        PromotionDto: {
+            id: string;
+            name: string;
+            /** @enum {string} */
+            type: "ITEM_DISCOUNT" | "CATEGORY_DISCOUNT" | "BILL_DISCOUNT" | "BUY_X_GET_Y";
+            rules: components["schemas"]["PromotionRulesDto"];
+            branchIds: string[];
+            daysOfWeek: number[];
+            startMinute: number | null;
+            endMinute: number | null;
+            /** Format: date-time */
+            startsAt: string | null;
+            /** Format: date-time */
+            endsAt: string | null;
+            priority: number;
+            isActive: boolean;
+        };
+        CreatePromotionDto: {
+            /** @example Happy hour */
+            name: string;
+            /** @enum {string} */
+            type: "ITEM_DISCOUNT" | "CATEGORY_DISCOUNT" | "BILL_DISCOUNT" | "BUY_X_GET_Y";
+            rules: components["schemas"]["PromotionRulesDto"];
+            /** @description Empty means all */
+            branchIds?: string[];
+            /** @description 0 = Sunday; empty = every day */
+            daysOfWeek?: number[];
+            /** @description Minutes after midnight */
+            startMinute?: number | null;
+            endMinute?: number | null;
+            startsAt?: string | null;
+            endsAt?: string | null;
+            priority?: number;
+            isActive?: boolean;
+        };
+        UpdatePromotionDto: {
+            /** @example Happy hour */
+            name?: string;
+            /** @enum {string} */
+            type?: "ITEM_DISCOUNT" | "CATEGORY_DISCOUNT" | "BILL_DISCOUNT" | "BUY_X_GET_Y";
+            rules?: components["schemas"]["PromotionRulesDto"];
+            /** @description Empty means all */
+            branchIds?: string[];
+            /** @description 0 = Sunday; empty = every day */
+            daysOfWeek?: number[];
+            /** @description Minutes after midnight */
+            startMinute?: number | null;
+            endMinute?: number | null;
+            startsAt?: string | null;
+            endsAt?: string | null;
+            priority?: number;
+            isActive?: boolean;
+        };
+        CouponDto: {
+            id: string;
+            code: string;
+            /** @enum {string} */
+            discountType: "PERCENT" | "AMOUNT";
+            value: number;
+            minOrderAmount: number;
+            maxDiscount: number | null;
+            /** Format: date-time */
+            startsAt: string | null;
+            /** Format: date-time */
+            endsAt: string | null;
+            usageLimit: number | null;
+            perCustomerLimit: number | null;
+            usedCount: number;
+            isActive: boolean;
+        };
+        CreateCouponDto: {
+            /** @example DASHAIN25 */
+            code: string;
+            /** @enum {string} */
+            discountType: "PERCENT" | "AMOUNT";
+            /** @description Basis points for PERCENT, paisa for AMOUNT */
+            value: number;
+            minOrderAmount?: number;
+            maxDiscount?: number | null;
+            startsAt?: string | null;
+            endsAt?: string | null;
+            usageLimit?: number | null;
+            perCustomerLimit?: number | null;
+            isActive?: boolean;
+        };
+        UpdateCouponDto: {
+            /** @example DASHAIN25 */
+            code?: string;
+            /** @enum {string} */
+            discountType?: "PERCENT" | "AMOUNT";
+            /** @description Basis points for PERCENT, paisa for AMOUNT */
+            value?: number;
+            minOrderAmount?: number;
+            maxDiscount?: number | null;
+            startsAt?: string | null;
+            endsAt?: string | null;
+            usageLimit?: number | null;
+            perCustomerLimit?: number | null;
+            isActive?: boolean;
+        };
+        VoucherDto: {
+            id: string;
+            code: string;
+            initialValue: number;
+            balance: number;
+            customerId: string | null;
+            /** Format: date-time */
+            expiresOn: string | null;
+            isActive: boolean;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        VoucherPageDto: {
+            data: components["schemas"]["VoucherDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        VoucherSaleDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            paymentMethodId: string;
+            reference?: string;
+        };
+        SellVoucherDto: {
+            /** @description Generated when left out */
+            code?: string;
+            /** @description Paisa */
+            value: number;
+            customerId?: string;
+            /** @example 2027-12-31 */
+            expiresOn?: string;
+            sale: components["schemas"]["VoucherSaleDto"];
+        };
+        UpdateVoucherDto: {
+            isActive?: boolean;
+            expiresOn?: string | null;
+        };
         HeldDepositDto: {
             reservationId: string;
             guestName: string;
@@ -13854,314 +14090,2150 @@ export interface components {
             /** @description Why it was cancelled; shown to a guest who booked online */
             reason?: string;
         };
-        ExpenseCategoryTotalDto: {
-            id: string;
-            name: string;
-            /** @description Paisa */
-            amount: number;
-        };
-        ExpenseStatsDto: {
-            /** @description Spent at this branch in the window, paisa */
-            spent: number;
-            /** @description Expenses entered in the window */
-            entries: number;
-            /** @description Spent today, paisa */
-            today: number;
-            topCategory?: components["schemas"]["ExpenseCategoryTotalDto"] | null;
-            windowDays: number;
-        };
-        RepeatingExpenseDto: {
-            id: string;
-            name: string;
-            categoryId: string;
-            category: string;
-            amount: number;
-            paymentMethodId: string | null;
-            supplierId: string | null;
-            /** @enum {string} */
-            every: "WEEK" | "MONTH" | "QUARTER" | "YEAR";
-            nextDueOn: string;
-            /** @description Due today or late */
-            isDue: boolean;
-            isPaused: boolean;
-        };
-        SaveRepeatingExpenseDto: {
-            /** @example Shop rent */
-            name: string;
-            categoryId: string;
-            /** @description What it usually comes to, paisa */
-            amount: number;
-            paymentMethodId?: string | null;
-            supplierId?: string | null;
-            /**
-             * @description Months, quarters and years follow the Nepali calendar
-             * @enum {string}
-             */
-            every: "WEEK" | "MONTH" | "QUARTER" | "YEAR";
-            /**
-             * @description Next day it must be paid; later dates follow from it
-             * @example 2026-12-16
-             */
-            nextDueOn: string;
-            isPaused?: boolean;
-        };
-        RepeatingDueDto: {
-            id: string;
-            /** @example 2026-12-16 */
-            dueOn: string;
-        };
-        MethodTotalDto: {
-            paymentMethodId: string;
-            name: string;
-            amount: number;
-            count: number;
-        };
-        DrawerSummaryDto: {
-            openingFloat: number;
-            cashSales: number;
-            cashTips: number;
-            cashRefunds: number;
-            cashIn: number;
-            cashOut: number;
-            cashExpenses: number;
-            supplierPayments: number;
-            expectedCash: number;
-            byMethod: components["schemas"]["MethodTotalDto"][];
-        };
-        SessionMovementDto: {
-            id: string;
-            /** @enum {string} */
-            type: "CASH_IN" | "CASH_OUT";
-            amount: number;
-            reason: string;
-            /** @description Staff name */
-            by: string;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        CashSessionDto: {
-            id: string;
-            /** @enum {string} */
-            status: "OPEN" | "CLOSED";
-            deviceId: string | null;
-            /** @description Device name */
-            device: string | null;
-            openedById: string;
-            /** @description Staff name */
-            openedBy: string;
-            closedBy: string | null;
-            /** Format: date-time */
-            openedAt: string;
-            /** Format: date-time */
-            closedAt: string | null;
-            /** @description Frozen when the drawer closes */
-            expectedCash: number | null;
-            countedCash: number | null;
-            /** @description Counted minus expected */
-            difference: number | null;
-            note: string | null;
-            summary: components["schemas"]["DrawerSummaryDto"];
-            movements: components["schemas"]["SessionMovementDto"][];
-        };
-        OpenSessionDto: {
-            /** @description Cash in the drawer at start, paisa */
-            openingFloat: number;
-            note?: string;
-        };
-        CashMovementDto: {
-            /** @enum {string} */
-            type: "CASH_IN" | "CASH_OUT";
-            amount: number;
-            /** @example Change from bank */
-            reason: string;
-        };
-        CloseSessionDto: {
-            /** @description Cash counted in the drawer, paisa */
-            countedCash: number;
-            note?: string;
-        };
-        ExpenseCategoryDto: {
-            id: string;
-            name: string;
-            accountId: string | null;
-        };
-        SaveExpenseCategoryDto: {
-            /** @example Gas cylinder */
-            name: string;
-            /** @description Expense account its expenses post to; none means other expenses */
-            accountId?: string | null;
-        };
-        ExpenseDto: {
-            id: string;
-            categoryId: string;
-            category: string;
-            amount: number;
-            vatAmount: number;
-            tdsRateId: string | null;
-            /** @description Held back; amount less this was paid out */
-            tdsAmount: number;
-            paymentMethodId: string | null;
-            cashSessionId: string | null;
-            supplierId: string | null;
-            billNo: string | null;
-            note: string | null;
-            attachmentFileId: string | null;
-            spentOn: string;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        ExpensePageDto: {
-            data: components["schemas"]["ExpenseDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        CreateExpenseDto: {
-            categoryId: string;
-            /** @description Total paid, paisa */
-            amount: number;
-            /** @description VAT inside the amount */
-            vatAmount?: number;
-            /** @description Kind of TDS held back; worked out on the amount less VAT */
-            tdsRateId?: string;
-            paymentMethodId?: string;
-            supplierId?: string;
-            billNo?: string;
-            note?: string;
-            attachmentFileId?: string;
-            /** @description Defaults to today */
-            spentOn?: string;
-            /** @description Made on the device; resending is safe */
-            clientId?: string;
-            /** @description The repeating expense this pays; moves it to its next date */
-            repeating?: components["schemas"]["RepeatingDueDto"];
-        };
-        UpdateExpenseDto: {
-            categoryId?: string;
-            /** @description Total paid, paisa */
-            amount?: number;
-            /** @description VAT inside the amount */
-            vatAmount?: number;
-            paymentMethodId?: string;
-            /** @description Defaults to today */
-            spentOn?: string;
-            tdsRateId?: string | null;
-            supplierId?: string | null;
-            billNo?: string | null;
-            note?: string | null;
-            attachmentFileId?: string | null;
-        };
-        DayReportDto: {
-            businessDate: string;
-            /** @description Before discounts */
-            grossSales: number;
-            discountTotal: number;
-            serviceCharge: number;
-            vatAmount: number;
-            deliveryCharge: number;
-            /** @description Round-off on bills, signed */
-            roundingAdjustment: number;
-            /** @description Billed totals, VAT included */
-            netSales: number;
-            billCount: number;
-            guestCount: number;
-            cancelledCount: number;
-            creditNoteTotal: number;
-            unpaidTotal: number;
-            expenseTotal: number;
-            openOrders: number;
-            openSessions: number;
-            cashExpected: number;
-            cashCounted: number;
-            byMethod: components["schemas"]["MethodTotalDto"][];
-        };
-        DayCloseDto: {
-            businessDate: string;
-            /** @description Before discounts */
-            grossSales: number;
-            discountTotal: number;
-            serviceCharge: number;
-            vatAmount: number;
-            deliveryCharge: number;
-            /** @description Round-off on bills, signed */
-            roundingAdjustment: number;
-            /** @description Billed totals, VAT included */
-            netSales: number;
-            billCount: number;
-            guestCount: number;
-            cancelledCount: number;
-            creditNoteTotal: number;
-            unpaidTotal: number;
-            expenseTotal: number;
-            openOrders: number;
-            openSessions: number;
-            cashExpected: number;
-            cashCounted: number;
-            byMethod: components["schemas"]["MethodTotalDto"][];
-            id: string;
-            closedById: string;
-            /** @description Staff name */
-            closedBy: string;
-            /** Format: date-time */
-            closedAt: string;
-        };
-        DayQueryDto: {
-            /** @description Defaults to the current business day */
-            businessDate?: string;
-        };
-        TdsRateDto: {
-            id: string;
-            name: string;
-            rateBps: number;
+        ProgramDto: {
             isActive: boolean;
+            pointsPer100: number;
+            pointValuePaisa: number;
+            minRedeemPoints: number;
+            pointsExpireDays: number | null;
         };
-        SaveTdsRateDto: {
-            /** @example Rent to a company */
-            name: string;
-            /** @description Hundredths of a percent: 1000 is 10% */
-            rateBps: number;
+        SaveProgramDto: {
             isActive?: boolean;
+            /** @description Points earned per Rs 100 billed */
+            pointsPer100?: number;
+            /** @description What one point is worth, paisa */
+            pointValuePaisa?: number;
+            minRedeemPoints?: number;
+            pointsExpireDays?: number | null;
+        };
+        TierDto: {
+            id: string;
+            name: string;
+            minPoints: number;
+            earnBonusBp: number;
+        };
+        CreateTierDto: {
+            /** @example Gold */
+            name: string;
+            /** @description Lifetime points to reach the tier */
+            minPoints: number;
+            /** @description Extra earning, basis points */
+            earnBonusBp?: number;
+        };
+        UpdateTierDto: {
+            /** @example Gold */
+            name?: string;
+            /** @description Lifetime points to reach the tier */
+            minPoints?: number;
+            /** @description Extra earning, basis points */
+            earnBonusBp?: number;
+        };
+        LoyaltyTxnDto: {
+            id: string;
+            /** @enum {string} */
+            type: "EARN" | "REDEEM" | "EXPIRE" | "ADJUST";
+            points: number;
+            billId: string | null;
+            note: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        CustomerLoyaltyDto: {
+            points: number;
+            tier: components["schemas"]["TierDto"] | null;
+            transactions: components["schemas"]["LoyaltyTxnDto"][];
+        };
+        AdjustPointsDto: {
+            /** @description Positive adds, negative removes */
+            points: number;
+            note: string;
         };
         /** @enum {string} */
-        ApprovalKind: "ORDER" | "EXPENSE" | "DRAWER";
-        ApprovalDto: {
-            id: string;
-            kind: components["schemas"]["ApprovalKind"];
-            refId: string;
-            /** @description Paisa; below zero for a short drawer */
-            amount: number;
-            /** @description Order and supplier, or what was spent on */
-            detail: string;
-            requestedBy: string;
-            /** Format: date-time */
-            createdAt: string;
-            approvedBy: string | null;
-            /** Format: date-time */
-            approvedAt: string | null;
-            note: string | null;
+        MealPlan: "EP" | "CP" | "MAP" | "AP";
+        RoomGuestDto: {
+            folioId: string;
+            /** @example 204 */
+            room: string;
+            guest: string;
+            /** @description How many sleep in the room */
+            guests: number;
+            mealPlan: components["schemas"]["MealPlan"];
+            /** @description Paisa on the room so far */
+            due: number;
+            /** @description Pay the bill with this method and the folio */
+            paymentMethodId: string;
         };
-        ApprovalPageDto: {
-            data: components["schemas"]["ApprovalDto"][];
+        OnlineSettingsDto: {
+            /** @description False until saved for the first time */
+            isSaved: boolean;
+            slug: string;
+            isTakeawayOn: boolean;
+            isDeliveryOn: boolean;
+            isBookingOn: boolean;
+            openDays: number[];
+            opensAtMinute: number;
+            closesAtMinute: number;
+            prepMinutes: number;
+            deliveryCharge: number;
+            minDeliveryOrder: number;
+            deliveryArea?: string | null;
+            maxBookingGuests: number;
+            notice?: string | null;
+        };
+        SaveOnlineSettingsDto: {
+            /**
+             * @description The end of the web address
+             * @example himalayan-cafe
+             */
+            slug: string;
+            isTakeawayOn: boolean;
+            isDeliveryOn: boolean;
+            isBookingOn: boolean;
+            /** @description 0 = Sunday */
+            openDays: number[];
+            opensAtMinute: number;
+            /** @description At or before opening: closes past midnight */
+            closesAtMinute: number;
+            prepMinutes: number;
+            /** @description Paisa */
+            deliveryCharge: number;
+            /** @description Paisa; 0 for none */
+            minDeliveryOrder: number;
+            deliveryArea?: string | null;
+            maxBookingGuests: number;
+            notice?: string | null;
+        };
+        OnlineStatusDto: {
+            /** @description Takeaway or delivery is offered online */
+            isTakingOrders: boolean;
+            /** Format: date-time */
+            pausedUntil?: string | null;
+        };
+        PauseOnlineOrdersDto: {
+            /** @description 0 starts taking orders again */
+            minutes: number;
+        };
+        ShopPlaceDto: {
+            slug: string;
+            business: string;
+            branch: string;
+            logoUrl?: string | null;
+            address?: string | null;
+            phone?: string | null;
+        };
+        ShopHoursDto: {
+            /** @description 0 = Sunday */
+            openDays: number[];
+            opensAtMinute: number;
+            closesAtMinute: number;
+        };
+        GuestImageDto: {
+            fileId: string;
+            url: string;
+        };
+        ShopDto: {
+            place: components["schemas"]["ShopPlaceDto"];
+            types: ("TAKEAWAY" | "DELIVERY")[];
+            /** @enum {string} */
+            menuFor: "TAKEAWAY" | "DELIVERY";
+            isBookingOn: boolean;
+            /** @description Hotel rooms can be booked */
+            hasRooms: boolean;
+            /** @description False for a hotel that sells no food */
+            hasMenu: boolean;
+            /**
+             * @description Whether orders are taken now; bookings do not depend on it
+             * @enum {string}
+             */
+            state: "OPEN" | "CLOSED" | "PAUSED";
+            /** Format: date-time */
+            closesAt?: string | null;
+            hours: components["schemas"]["ShopHoursDto"];
+            prepMinutes: number;
+            deliveryCharge: number;
+            minDeliveryOrder: number;
+            deliveryArea?: string | null;
+            maxBookingGuests: number;
+            notice?: string | null;
+            /** @description VAT added on top of the prices, in basis points; 0 if none */
+            addedVatBp: number;
+            menu: components["schemas"]["PosMenuDto"];
+            images: components["schemas"]["GuestImageDto"][];
+        };
+        GuestLineDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            menuItemId: string;
+            variantId?: string;
+            quantity: number;
+            note?: string;
+            addons?: components["schemas"]["AddonPickDto"][];
+        };
+        PlaceOnlineOrderDto: {
+            /** @description Made on the phone; resending is safe */
+            clientId: string;
+            items: components["schemas"]["GuestLineDto"][];
+            /** @enum {string} */
+            type: "TAKEAWAY" | "DELIVERY";
+            /** @example Sita Sharma */
+            name: string;
+            /** @example 9841000000 */
+            phone: string;
+            /** @description Needed for delivery */
+            address?: string;
+            /**
+             * Format: date-time
+             * @description Later today; as soon as possible if left out
+             */
+            wantedFor?: string;
+            note?: string;
+        };
+        FollowLinkDto: {
+            /** @description The secret part of the link to follow it */
+            token: string;
+        };
+        PlaceBookingDto: {
+            /** @description Made on the phone; resending is safe */
+            clientId: string;
+            /** @example Sita Sharma */
+            name: string;
+            /** @example 9841000000 */
+            phone: string;
+            guests: number;
+            /** Format: date-time */
+            reservedFor: string;
+            note?: string;
+        };
+        GuestOrderLineDto: {
+            id: string;
+            name: string;
+            nameNe?: string | null;
+            quantity: number;
+            addons: string[];
+            note?: string | null;
+            /** @description Paisa, add-ons included */
+            lineTotal: number;
+            /** @enum {string} */
+            status: "PENDING" | "HELD" | "SENT" | "PREPARING" | "READY" | "SERVED" | "CANCELLED";
+        };
+        OnlineOrderDto: {
+            place: components["schemas"]["ShopPlaceDto"];
+            number: number;
+            /** @enum {string} */
+            type: "TAKEAWAY" | "DELIVERY";
+            /** @enum {string} */
+            stage: "WAITING" | "PREPARING" | "READY" | "ON_THE_WAY" | "DONE" | "NOT_DELIVERED" | "CANCELLED";
+            /** @description Why the café called it off */
+            reason?: string | null;
+            /** @description Only until the café answers */
+            canCancel: boolean;
+            name: string;
+            address?: string | null;
+            /** Format: date-time */
+            wantedFor?: string | null;
+            /** Format: date-time */
+            placedAt: string;
+            subtotal: number;
+            deliveryCharge: number;
+            /** @description What the customer pays, tax included; empty once cancelled */
+            total?: number | null;
+            items: components["schemas"]["GuestOrderLineDto"][];
+        };
+        OnlineBookingDto: {
+            place: components["schemas"]["ShopPlaceDto"];
+            /** @enum {string} */
+            status: "BOOKED" | "CONFIRMED" | "SEATED" | "COMPLETED" | "CANCELLED" | "NO_SHOW";
+            /** @description Why the café called it off */
+            reason?: string | null;
+            canCancel: boolean;
+            name: string;
+            guests: number;
+            /** Format: date-time */
+            reservedFor: string;
+            note?: string | null;
+        };
+        BillLineDto: {
+            orderItemId: string;
+            quantity: number;
+        };
+        DiscountInputDto: {
+            /** @enum {string} */
+            type: "PERCENT" | "AMOUNT";
+            /** @description Basis points for PERCENT, paisa for AMOUNT */
+            value: number;
+            reason?: string;
+        };
+        LineDiscountDto: {
+            /** @enum {string} */
+            type: "PERCENT" | "AMOUNT";
+            /** @description Basis points for PERCENT, paisa for AMOUNT */
+            value: number;
+            reason?: string;
+            orderItemId: string;
+        };
+        BillPreviewDto: {
+            /** @description Split bill; default everything left */
+            items?: components["schemas"]["BillLineDto"][];
+            discount?: components["schemas"]["DiscountInputDto"];
+            lineDiscounts?: components["schemas"]["LineDiscountDto"][];
+            /** @example DASHAIN25 */
+            couponCode?: string;
+            /** @description Loyalty points to spend */
+            redeemPoints?: number;
+            /** @description Defaults to the order customer */
+            customerId?: string;
+        };
+        BillItemDto: {
+            id?: string | null;
+            orderItemId?: string | null;
+            name: string;
+            quantity: number;
+            unitPrice: number;
+            discount: number;
+            /** @description After discounts, before service charge and VAT */
+            amount: number;
+            serviceCharge: number;
+            vatAmount: number;
+            /** @enum {string} */
+            taxClass: "STANDARD" | "EXEMPT";
+            isComplimentary: boolean;
+        };
+        AppliedDiscountDto: {
+            /** @enum {string} */
+            source: "MANUAL" | "PROMOTION" | "COUPON" | "LOYALTY" | "MEMBERSHIP";
+            reason?: string | null;
+            amount: number;
+        };
+        BillPreviewResultDto: {
+            subtotal: number;
+            discountTotal: number;
+            serviceCharge: number;
+            taxableAmount: number;
+            exemptAmount: number;
+            vatAmount: number;
+            /**
+             * @description Basis points used on this bill
+             * @example 1300
+             */
+            vatRateBp: number;
+            deliveryCharge: number;
+            roundingAdjustment: number;
+            total: number;
+            /** @enum {string} */
+            invoiceType: "TAX_INVOICE" | "ABBREVIATED_INVOICE";
+            /** @description Nothing left to bill on the order after this */
+            settlesOrder: boolean;
+            items: components["schemas"]["BillItemDto"][];
+            discounts: components["schemas"]["AppliedDiscountDto"][];
+        };
+        BuyerDto: {
+            name?: string;
+            /** @example 601234567 */
+            pan?: string;
+            address?: string;
+            phone?: string;
+        };
+        OfflineBillDto: {
+            /**
+             * @description Number the device printed
+             * @example C1-7
+             */
+            number: string;
+            /** @description When the device printed it */
+            issuedAt: string;
+            /** @description Total the device printed, in paisa */
+            total?: number;
+        };
+        IssueBillDto: {
+            /** @description Split bill; default everything left */
+            items?: components["schemas"]["BillLineDto"][];
+            discount?: components["schemas"]["DiscountInputDto"];
+            lineDiscounts?: components["schemas"]["LineDiscountDto"][];
+            /** @example DASHAIN25 */
+            couponCode?: string;
+            /** @description Loyalty points to spend */
+            redeemPoints?: number;
+            /** @description Defaults to the order customer */
+            customerId?: string;
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            orderId: string;
+            buyer?: components["schemas"]["BuyerDto"];
+            /** @description Only for bills a device issued offline, sent through sync */
+            offline?: components["schemas"]["OfflineBillDto"];
+        };
+        BillStayDto: {
+            folioId: string;
+            folioNumber: number;
+            stayId?: string | null;
+            room?: string | null;
+        };
+        BillDto: {
+            subtotal: number;
+            discountTotal: number;
+            serviceCharge: number;
+            taxableAmount: number;
+            exemptAmount: number;
+            vatAmount: number;
+            /**
+             * @description Basis points used on this bill
+             * @example 1300
+             */
+            vatRateBp: number;
+            deliveryCharge: number;
+            roundingAdjustment: number;
+            total: number;
+            /** @enum {string} */
+            invoiceType: "TAX_INVOICE" | "ABBREVIATED_INVOICE";
+            /** @description Nothing left to bill on the order after this */
+            settlesOrder: boolean;
+            items: components["schemas"]["BillItemDto"][];
+            discounts: components["schemas"]["AppliedDiscountDto"][];
+            id: string;
+            clientId: string;
+            /** @example 2083/84 */
+            fiscalYear: string;
+            number: string;
+            orderId?: string | null;
+            /** @description The hotel guest it is for, instead of an order */
+            stay?: components["schemas"]["BillStayDto"] | null;
+            customerId?: string | null;
+            buyerName?: string | null;
+            buyerPan?: string | null;
+            buyerAddress?: string | null;
+            buyerPhone?: string | null;
+            paidAmount: number;
+            /** @enum {string} */
+            paymentStatus: "UNPAID" | "PARTIAL" | "PAID";
+            /** @enum {string} */
+            status: "ISSUED" | "CANCELLED";
+            cashierId: string;
+            cashierName?: string | null;
+            orderNumber?: number | null;
+            /** @enum {string|null} */
+            orderType?: "DINE_IN" | "TAKEAWAY" | "DELIVERY" | null;
+            /** @description Table names, when dine-in */
+            tables: string[];
+            /** @description Paisa taken back by credit notes so far */
+            creditedTotal: number;
+            businessDate: string;
+            /** Format: date-time */
+            issuedAt: string;
+            printCount: number;
+        };
+        BillPageDto: {
+            data: components["schemas"]["BillDto"][];
             meta: components["schemas"]["PageMetaDto"];
         };
-        ApprovalLimitsViewDto: {
-            /** @description Paisa; purchase orders above it wait for a manager. Null for no limit. */
-            order: number | null;
-            /** @description Paisa; expenses above it wait for a manager. Null for no limit. */
-            expense: number | null;
-            /** @description Paisa; drawers short or over by above it wait for a manager. Null for no limit. */
-            drawer: number | null;
-            /** @description Fixed by Aangan */
-            locked: ("order" | "expense" | "drawer")[];
+        BillStatsDto: {
+            /** @description Bills issued in the range, cancelled ones too */
+            count: number;
+            /** @description Total of bills still standing, in paisa */
+            sales: number;
+            vat: number;
+            /** @description Still owed on standing bills, in paisa */
+            unpaid: number;
+            unpaidCount: number;
+            /** @description Credit notes raised on these bills, in paisa */
+            credited: number;
+            cancelledCount: number;
         };
-        ApprovalLimitsDto: {
-            /** @description Paisa; purchase orders above it wait for a manager. Null for no limit. */
-            order: number | null;
-            /** @description Paisa; expenses above it wait for a manager. Null for no limit. */
-            expense: number | null;
-            /** @description Paisa; drawers short or over by above it wait for a manager. Null for no limit. */
-            drawer: number | null;
+        RefundLineDto: {
+            id: string;
+            amount: number;
+            methodName: string;
+            /** @enum {string} */
+            methodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
+            reference?: string | null;
+            /** Format: date-time */
+            createdAt: string;
         };
-        ApproveDto: {
+        CreditNoteDto: {
+            id: string;
+            number: string;
+            billId: string;
+            reason: string;
+            subtotal: number;
+            vatAmount: number;
+            total: number;
+            isFullCancel: boolean;
+            /** Format: date-time */
+            issuedAt: string;
+            /** @description Paisa already given back on this note */
+            refunded: number;
+            /** @description Paisa that can still be given back: capped by what was paid */
+            refundable: number;
+            refunds: components["schemas"]["RefundLineDto"][];
+        };
+        CreditLineDto: {
+            billItemId: string;
+            quantity: number;
+            /** @description Put the stock back */
+            returnToStock?: boolean;
+        };
+        CreditNoteInputDto: {
+            clientId: string;
+            /** @example Wrong buyer PAN */
+            reason: string;
+            /** @description Omit to cancel the whole bill */
+            items?: components["schemas"]["CreditLineDto"][];
+        };
+        TicketSellerDto: {
+            name?: string | null;
+            pan?: string | null;
+            address?: string | null;
+            phone?: string | null;
+            branch: string;
+        };
+        TicketReferenceDto: {
+            billNumber: string;
+            billDateAd: string;
+            billDateBs: string;
+            reason: string;
+        };
+        TicketPartyDto: {
+            name?: string | null;
+            pan?: string | null;
+            address?: string | null;
+            phone?: string | null;
+        };
+        TicketLineDto: {
+            name: string;
+            quantity: number;
+            unitPrice: number;
+            discount: number;
+            amount: number;
+        };
+        TicketTotalsDto: {
+            subtotal: number;
+            discount: number;
+            serviceCharge: number;
+            taxable: number;
+            exempt: number;
+            vat: number;
+            /**
+             * @description Basis points, for the label
+             * @example 1300
+             */
+            vatRateBp: number;
+            delivery: number;
+            rounding: number;
+            total: number;
+        };
+        TicketPaymentDto: {
+            method: string;
+            amount: number;
+            /**
+             * @description The hotel room it was put on; the guest signs for it
+             * @example 204, Emma Wilson
+             */
+            room?: string | null;
+        };
+        PrintedTicketDto: {
+            /** @enum {string} */
+            kind: "BILL" | "CREDIT_NOTE";
+            /** @example TAX INVOICE */
+            heading: string;
+            copyLabel?: string | null;
+            seller: components["schemas"]["TicketSellerDto"];
+            header?: string | null;
+            footer?: string | null;
+            language: string;
+            paperWidthMm: number;
+            number: string;
+            fiscalYear: string;
+            dateAd: string;
+            dateBs: string;
+            reference?: components["schemas"]["TicketReferenceDto"] | null;
+            buyer: components["schemas"]["TicketPartyDto"];
+            items: components["schemas"]["TicketLineDto"][];
+            totals: components["schemas"]["TicketTotalsDto"];
+            /** @example Rupees One Hundred Only */
+            totalInWords: string;
+            payments: components["schemas"]["TicketPaymentDto"][];
+            cashier?: string | null;
+            printedBy: string;
+            printedAt: string;
+            /** @description True when a print bridge printer took the job; else the device prints it */
+            queued: boolean;
+        };
+        MembershipPlanDto: {
+            id: string;
+            name: string;
+            menuItemId: string;
+            dish: string;
+            /** @description Before VAT unless the menu includes it */
+            price: number;
+            months: number;
+            discountBp: number;
+            maxDiscount: number | null;
+            usesPerDay: number;
+            isCombinable: boolean;
+            isActive: boolean;
+            /** @description People on it today */
+            members: number;
+        };
+        CreateMembershipPlanDto: {
+            name: string;
+            /** @description The dish that sells it; its price is the fee */
+            menuItemId: string;
+            months: number;
+            /** @description Off the bill, in basis points */
+            discountBp: number;
+            /** @description The most it takes off one bill, paisa */
+            maxDiscount?: number | null;
+            usesPerDay: number;
+            /** @description On top of promotions and coupons */
+            isCombinable: boolean;
+            isActive?: boolean;
+        };
+        UpdateMembershipPlanDto: {
+            name?: string;
+            months?: number;
+            /** @description Off the bill, in basis points */
+            discountBp?: number;
+            /** @description The most it takes off one bill, paisa */
+            maxDiscount?: number | null;
+            usesPerDay?: number;
+            /** @description On top of promotions and coupons */
+            isCombinable?: boolean;
+            isActive?: boolean;
+        };
+        MembershipDto: {
+            id: string;
+            plan: string;
+            customerId: string;
+            customerName: string;
+            customerPhone: string | null;
+            billId: string;
+            /** @example 2027-01-01 */
+            startsOn: string;
+            /** @example 2027-12-31 */
+            endsOn: string;
+            discountBp: number;
+            /** Format: date-time */
+            cancelledAt: string | null;
+            cancelReason: string | null;
+            uses: number;
+            /** @description Taken off their bills so far, paisa */
+            saved: number;
+        };
+        MembershipPageDto: {
+            data: components["schemas"]["MembershipDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        MembershipSummaryDto: {
+            /** @description People with one today */
+            members: number;
+            endingSoon: number;
+            sold: number;
+            /** @description From selling them, before VAT, paisa */
+            income: number;
+            /** @description Given to members, paisa */
+            discount: number;
+            /** @description Bills members used it on, paisa */
+            memberSales: number;
+        };
+        CancelMembershipDto: {
+            reason: string;
+        };
+        GuestPlaceDto: {
+            business: string;
+            logoUrl?: string | null;
+            branch: string;
+            table: string;
+        };
+        GuestTableDto: {
+            place: components["schemas"]["GuestPlaceDto"];
+            /** @enum {string} */
+            ordering: "MENU_ONLY" | "APPROVAL" | "AUTO";
+            /** @description False in menu-only mode and once the business day closes */
+            isTakingOrders: boolean;
+            menu: components["schemas"]["PosMenuDto"];
+            images: components["schemas"]["GuestImageDto"][];
+        };
+        GuestOrderDto: {
+            number: number;
+            /** @enum {string} */
+            status: "PENDING_APPROVAL" | "OPEN" | "BILLED" | "CLOSED" | "CANCELLED";
+            /** @description Paisa, before tax and service charge */
+            subtotal: number;
+            items: components["schemas"]["GuestOrderLineDto"][];
+        };
+        GuestCancelledDto: {
+            number: number;
+            reason?: string | null;
+        };
+        GuestStatusDto: {
+            order?: components["schemas"]["GuestOrderDto"] | null;
+            /** @description A QR order staff called off lately, while nothing is active */
+            cancelled?: components["schemas"]["GuestCancelledDto"] | null;
+            /** @description Open calls */
+            calls: ("WAITER" | "BILL")[];
+            /** @description The billed order this table may still rate */
+            rateOrderId?: string | null;
+        };
+        PlaceGuestOrderDto: {
+            /** @description Made on the phone; resending is safe */
+            clientId: string;
+            items: components["schemas"]["GuestLineDto"][];
+        };
+        GuestCallDto: {
+            /** @enum {string} */
+            kind: "WAITER" | "BILL";
+        };
+        GiveFeedbackDto: {
+            /** @description rateOrderId from the table status */
+            orderId: string;
+            rating: number;
+            comment?: string;
+        };
+        RejectOrderDto: {
+            reason: string;
+        };
+        TableCallDto: {
+            id: string;
+            tableId: string;
+            tableName: string;
+            /** @enum {string} */
+            kind: "WAITER" | "BILL";
+            /** Format: date-time */
+            createdAt: string;
+        };
+        KotLineDto: {
+            id: string;
+            name: string;
+            nameNe?: string | null;
+            quantity: number;
+            note?: string | null;
+            course: number;
+            /** @enum {string} */
+            status: "PENDING" | "HELD" | "SENT" | "PREPARING" | "READY" | "SERVED" | "CANCELLED";
+            addons: string[];
+            /** @description The combo this dish belongs to */
+            combo?: string | null;
+        };
+        KotDto: {
+            id: string;
+            /** @description Daily ticket number */
+            number: number;
+            orderId: string;
+            orderNumber: number;
+            /** @enum {string} */
+            orderType: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            tables: string[];
+            orderNote?: string | null;
+            /**
+             * Format: date-time
+             * @description When an online customer wants the food
+             */
+            wantedFor?: string | null;
+            /** @description Delivery partner the order came through */
+            partner?: string | null;
+            stationId?: string | null;
+            /** @enum {string} */
+            status: "OPEN" | "DONE" | "CANCELLED";
+            printCount: number;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            bumpedAt?: string | null;
+            items: components["schemas"]["KotLineDto"][];
+        };
+        LineStatusDto: {
+            /** @enum {string} */
+            status: "PREPARING" | "READY" | "SERVED";
+        };
+        FireDto: {
+            /** @description Fire held lines of this course too */
+            course?: number;
+        };
+        FeedbackCustomerDto: {
+            id: string;
+            name: string;
+            phone?: string | null;
+        };
+        FeedbackDto: {
+            id: string;
+            rating: number;
+            comment?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            orderNumber: number;
+            tables: string[];
+            billId?: string | null;
+            waiterName?: string | null;
+            customer?: components["schemas"]["FeedbackCustomerDto"] | null;
+            /** @description A low rating nobody followed up on yet */
+            isOpen: boolean;
+            /** Format: date-time */
+            resolvedAt?: string | null;
+            resolvedBy?: string | null;
+        };
+        FeedbackPageDto: {
+            data: components["schemas"]["FeedbackDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        RatingCountDto: {
+            rating: number;
+            count: number;
+        };
+        FeedbackSummaryDto: {
+            count: number;
+            /** @example 4.3 */
+            average?: number | null;
+            /** @description 5 down to 1 */
+            ratings: components["schemas"]["RatingCountDto"][];
+            /** @description Low ratings in the range nobody followed up */
+            open: number;
+            /** @description Dine-in orders billed in the range */
+            visits: number;
+        };
+        ResolveFeedbackDto: {
+            /** @description False puts it back on the list */
+            isResolved: boolean;
+        };
+        PaymentMethodDto: {
+            id: string;
+            name: string;
+            /** @enum {string} */
+            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
+            sortOrder: number;
+            isActive: boolean;
+            /** @description Offered in the current branch */
+            enabled: boolean;
+        };
+        CreatePaymentMethodDto: {
+            /** @example Fonepay QR */
+            name: string;
+            /** @enum {string} */
+            type: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
+            sortOrder?: number;
+        };
+        UpdatePaymentMethodDto: {
+            /** @example Fonepay QR */
+            name?: string;
+            /** @enum {string} */
+            type?: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
+            sortOrder?: number;
+            /** @description Hide everywhere; history is kept */
+            isActive?: boolean;
+        };
+        BranchToggleDto: {
+            /** @description Offer this method in the current branch */
+            enabled: boolean;
+        };
+        QrSettingsDto: {
+            isEnabled: boolean;
+            isTest: boolean;
+            merchantCode: string | null;
+            username: string | null;
+            hasPassword: boolean;
+            hasSecretKey: boolean;
+            paymentMethodId: string | null;
+        };
+        SaveQrSettingsDto: {
+            /** @description Show an automatic QR at the till */
+            isEnabled: boolean;
+            /** @description On Fonepay's test server; no real money moves */
+            isTest: boolean;
+            /** @example NBQM */
+            merchantCode: string;
+            username: string;
+            /** @description Leave out to keep the saved one */
+            password?: string;
+            /** @description Leave out to keep the saved one */
+            secretKey?: string;
+            /** @description Payments are recorded under this method */
+            paymentMethodId: string;
+            /** @description Needed after CODE_REQUIRED, when someone with sign-in codes changes where the money goes */
+            code?: string;
+        };
+        QrConnectionDto: {
+            /** @description Fonepay accepted the saved details */
+            isWorking: boolean;
+        };
+        QrMethodDto: {
+            paymentMethodId: string;
+            isTest: boolean;
+        };
+        QrPaymentDto: {
+            id: string;
+            /** @enum {string} */
+            provider: "FONEPAY" | "ESEWA" | "KHALTI";
+            isTest: boolean;
+            billId: string | null;
+            billNumber: string | null;
+            /** @description What the guest pays, tip included */
+            amount: number;
+            tip: number;
+            /** @description What was paid, when Fonepay says so */
+            paidAmount: number | null;
+            /** @enum {string} */
+            status: "INITIATED" | "SUCCESS" | "FAILED" | "EXPIRED" | "CANCELLED" | "NEEDS_REVIEW";
+            /** @enum {string|null} */
+            reviewReason: "BILL_SETTLED" | "AMOUNT_DIFFERS" | "NOT_RECORDED" | "UNCONFIRMED" | null;
+            /** @description Text to draw as a QR; only while it can be paid */
+            qrPayload: string | null;
+            /** @description Fonepay number */
+            providerRef: string | null;
+            startedByName: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            expiresAt: string;
+            /** @description Seconds left, by the server clock */
+            secondsLeft: number;
+            /** Format: date-time */
+            scannedAt: string | null;
+            /** Format: date-time */
+            paidAt: string | null;
+            /** Format: date-time */
+            resolvedAt: string | null;
+            resolutionNote: string | null;
+        };
+        QrPaymentPageDto: {
+            data: components["schemas"]["QrPaymentDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        QrPaymentStatsDto: {
+            /** @description Paisa recorded on bills */
+            received: number;
+            receivedCount: number;
+            /** @description QRs that ended without a payment */
+            unpaidCount: number;
+            /** @description Still to be looked at, on any day */
+            reviewCount: number;
+        };
+        StartQrPaymentDto: {
+            /** @description Made on the device; resending is safe */
+            clientId: string;
+            billId: string;
+            /** @description Paisa, up to what is left on the bill */
+            amount: number;
+            /** @description Paisa for the staff, on top of amount */
+            tip?: number;
+        };
+        ResolveQrPaymentDto: {
+            /**
+             * @description RECORD puts the money on the bill; HANDLED notes it was dealt with elsewhere
+             * @enum {string}
+             */
+            action: "RECORD" | "HANDLED";
+            /** @description Required for HANDLED */
             note?: string;
+        };
+        /** @enum {string} */
+        SettingLevel: "PLATFORM" | "PLAN" | "BUSINESS" | "BRANCH";
+        DeskSettingDto: {
+            /** @enum {string} */
+            key: "plan.trialDays" | "plan.invoiceDueDays" | "plan.graceDays" | "plan.whenUnpaid" | "plan.closingDays" | "business.creditDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
+            /** @enum {string} */
+            unit: "days" | "hours" | "minutes" | "count" | "percent" | "money" | "choice";
+            builtIn: number;
+            min: number;
+            max: number;
+            /** @description The value in use here */
+            value: number;
+            /** @description Where the value comes from; null for the built-in one */
+            source?: components["schemas"]["SettingLevel"] | null;
+            lockedAt?: components["schemas"]["SettingLevel"] | null;
+            /** @description Places below that set their own value */
+            changedBelow: number;
+        };
+        SaveDeskSettingDto: {
+            level: components["schemas"]["SettingLevel"];
+            id?: string;
+            value: number;
+            /** @description Nobody below may choose another value */
+            isLocked: boolean;
+            reason?: string;
+        };
+        SettingDto: {
+            /** @enum {string} */
+            key: "plan.trialDays" | "plan.invoiceDueDays" | "plan.graceDays" | "plan.whenUnpaid" | "plan.closingDays" | "business.creditDays" | "booking.tableMinutes" | "booking.unansweredMinutes" | "online.requestsPerPhone" | "online.heldRooms" | "kiosk.waitingOrders" | "limit.discountPercent" | "limit.orderApproval" | "limit.expenseApproval" | "limit.drawerApproval" | "signin.passwordLength" | "signin.passwordMix" | "signin.codeFor" | "signin.trustDays" | "signin.sessionDays" | "signin.keptSessionDays" | "signin.phoneLockMinutes" | "signin.wrongTries" | "signin.lockMinutes" | "signin.forgetDeviceDays" | "signin.consoleHours" | "signin.passwordLinkMinutes" | "signin.welcomeLinkDays" | "signin.emailLinkHours" | "signin.emailLinksPerDay";
+            /** @enum {string} */
+            unit: "days" | "hours" | "minutes" | "count" | "percent" | "money" | "choice";
+            builtIn: number;
+            min: number;
+            max: number;
+            /** @description The value in use here */
+            value: number;
+            /** @description Where the value comes from; null for the built-in one */
+            source?: components["schemas"]["SettingLevel"] | null;
+            lockedAt?: components["schemas"]["SettingLevel"] | null;
+        };
+        SaveOwnSettingDto: {
+            /** @enum {string} */
+            level: "BUSINESS" | "BRANCH";
+            value: number;
+        };
+        /** @enum {string} */
+        LegalKind: "vat" | "fullInvoice" | "irdSending" | "serviceCharge" | "luxuryFee" | "tds" | "taxDueDay" | "bookYears" | "socialSecurity" | "salaryTax";
+        LegalFieldDto: {
+            key: string;
+            /** @enum {string} */
+            unit: "percentBp" | "money" | "count" | "choice";
+            min: number;
+            max: number;
+        };
+        LegalYearDto: {
+            /** @example 2084/85 */
+            label: string;
+            /** Format: date */
+            startsOn: string;
+        };
+        LegalRateDto: {
+            /** @description None for what is built in */
+            id: string | null;
+            /** Format: date */
+            startsOn: string | null;
+            /** @description Percentages in hundredths, amounts in paisa */
+            value: {
+                [key: string]: unknown;
+            };
+            source: string | null;
+            adminName: string | null;
+            isInForce: boolean;
+            /** @description It has not started yet */
+            canRemove: boolean;
+        };
+        LegalKindDto: {
+            kind: components["schemas"]["LegalKind"];
+            fields: components["schemas"]["LegalFieldDto"][];
+            /**
+             * Format: date
+             * @description A new one can start from here
+             */
+            earliest: string;
+            /** @description It starts with one of these fiscal years; empty for any day */
+            years: components["schemas"]["LegalYearDto"][];
+            /** @description Newest first */
+            rates: components["schemas"]["LegalRateDto"][];
+        };
+        OwnVatBranchDto: {
+            businessId: string;
+            businessName: string;
+            branchName: string;
+            vatRateBp: number;
+        };
+        VatBranchesDto: {
+            /** @description Branches that move with the national rate */
+            following: number;
+            /** @description They stay as they are */
+            own: components["schemas"]["OwnVatBranchDto"][];
+        };
+        SaveLegalRateDto: {
+            kind: components["schemas"]["LegalKind"];
+            /** Format: date */
+            startsOn: string;
+            /** @description Percentages in hundredths, amounts in paisa */
+            value: {
+                [key: string]: unknown;
+            };
+            /** @description The law or notice it comes from */
+            source: string;
+        };
+        VatFromDto: {
+            /** Format: date */
+            startsOn: string | null;
+            bp: number;
+        };
+        TaxStepDto: {
+            /** @description None for the last */
+            upTo: number | null;
+            bp: number;
+        };
+        SalaryTaxNowDto: {
+            bands: components["schemas"]["TaxStepDto"][];
+            womensRebateBp: number;
+        };
+        LawNowDto: {
+            /** @description Oldest first */
+            vat: components["schemas"]["VatFromDto"][];
+            serviceChargeBp: number;
+            luxuryFeeBp: number;
+            ssfEmployeeBp: number;
+            ssfEmployerBp: number;
+            salaryTax: components["schemas"]["SalaryTaxNowDto"];
+            taxDueDay: number;
+            bookYears: number;
+        };
+        /** @enum {string} */
+        StarterList: "PAYMENT_METHODS" | "STATIONS" | "MENU_CATEGORIES" | "UNITS" | "EXPENSE_CATEGORIES" | "DELIVERY_PARTNERS" | "CHART" | "ASSET_GROUPS" | "CURRENCIES" | "HOLIDAYS" | "RECIPES";
+        StarterFieldDto: {
+            key: string;
+            /** @enum {string} */
+            kind: "choice" | "number" | "percent" | "text" | "per" | "flag" | "words" | "ingredients";
+            options?: string[];
+        };
+        StarterItemDto: {
+            nameEn: string;
+            nameNe: string;
+            /** @description What the list says about it, by the fields of the list */
+            details: {
+                [key: string]: unknown;
+            };
+            sortOrder: number;
+            isActive: boolean;
+            code: string;
+            /** @enum {string|null} */
+            package: "RESTAURANT" | "HOTEL" | null;
+            /** @description Only its name and place can change */
+            isNeeded: boolean;
+            /** @description Comes with Aangan */
+            isBuiltIn: boolean;
+            /** @description Differs from how it came */
+            isChanged: boolean;
+        };
+        StarterListDto: {
+            list: components["schemas"]["StarterList"];
+            fields: components["schemas"]["StarterFieldDto"][];
+            /** @description A new one needs a code typed by hand */
+            hasCode: boolean;
+            /**
+             * @description Copied into new businesses, or offered to every one
+             * @enum {string}
+             */
+            reaches: "NEW" | "EVERYONE";
+            items: components["schemas"]["StarterItemDto"][];
+        };
+        AddStarterItemDto: {
+            nameEn: string;
+            nameNe: string;
+            /** @description What the list says about it, by the fields of the list */
+            details: {
+                [key: string]: unknown;
+            };
+            /**
+             * @description Only for businesses that run this side
+             * @enum {string|null}
+             */
+            package?: "RESTAURANT" | "HOTEL" | null;
+            sortOrder: number;
+            isActive: boolean;
+            /** @description Where the code means something: accounts and currencies */
+            code?: string;
+        };
+        SaveStarterItemDto: {
+            nameEn: string;
+            nameNe: string;
+            /** @description What the list says about it, by the fields of the list */
+            details: {
+                [key: string]: unknown;
+            };
+            /**
+             * @description Only for businesses that run this side
+             * @enum {string|null}
+             */
+            package?: "RESTAURANT" | "HOTEL" | null;
+            sortOrder: number;
+            isActive: boolean;
+        };
+        ProductShadesDto: {
+            brand: string;
+            brandPressed: string;
+            brandTint: string;
+            onBrand: string;
+            marigold: string;
+            marigoldTint: string;
+            onMarigold: string;
+        };
+        ProductColorsDto: {
+            day: components["schemas"]["ProductShadesDto"];
+            night: components["schemas"]["ProductShadesDto"];
+        };
+        LegalLinkDto: {
+            code: string;
+            titleEn: string;
+            titleNe: string;
+        };
+        ProductDto: {
+            nameEn: string;
+            nameNe: string;
+            logoUrl: string | null;
+            /** @description Null while the product has the colours it came with */
+            colors: components["schemas"]["ProductColorsDto"] | null;
+            supportPhone: string | null;
+            supportEmail: string | null;
+            supportWhatsapp: string | null;
+            /** @description Businesses' websites are names under this domain */
+            siteDomain: string | null;
+            tillUrl: string | null;
+            legalPages: components["schemas"]["LegalLinkDto"][];
+        };
+        ProductDeskDto: {
+            nameEn: string | null;
+            nameNe: string | null;
+            mainColor: string | null;
+            accentColor: string | null;
+            supportPhone: string | null;
+            supportEmail: string | null;
+            supportWhatsapp: string | null;
+            invoiceWordsEn: string | null;
+            invoiceWordsNe: string | null;
+            logoUrl: string | null;
+        };
+        SaveProductDto: {
+            /** @example Aangan */
+            nameEn?: string;
+            /** @example आँगन */
+            nameNe?: string;
+            /** @example #145a5e */
+            mainColor?: string;
+            /** @example #f0a81c */
+            accentColor?: string;
+            supportPhone?: string;
+            supportEmail?: string;
+            supportWhatsapp?: string;
+            /** @description Printed under each new plan invoice */
+            invoiceWordsEn?: string;
+            invoiceWordsNe?: string;
+        };
+        SaveLogoDto: {
+            /** @description A PNG, JPEG or WebP image, in base64 */
+            image: string;
+        };
+        HelpGuideDto: {
+            code: string;
+            titleEn: string;
+            titleNe: string;
+            /** @description One step a line; a legal page has paragraphs */
+            textEn: string;
+            textNe: string;
+            /** @description The page of the back office it is about */
+            page: string | null;
+            /** @description What a person on the till must be allowed to do to need it */
+            permission: string | null;
+            /** @description Parts a branch must all have */
+            modules: components["schemas"]["ModuleCode"][];
+        };
+        /** @enum {string} */
+        HelpPlace: "BACK_OFFICE" | "TILL" | "LEGAL";
+        HelpDeskGuideDto: {
+            code: string;
+            titleEn: string;
+            titleNe: string;
+            /** @description One step a line; a legal page has paragraphs */
+            textEn: string;
+            textNe: string;
+            /** @description The page of the back office it is about */
+            page: string | null;
+            /** @description What a person on the till must be allowed to do to need it */
+            permission: string | null;
+            /** @description Parts a branch must all have */
+            modules: components["schemas"]["ModuleCode"][];
+            place: components["schemas"]["HelpPlace"];
+            sortOrder: number;
+            isPublished: boolean;
+            /** @description The product came with it */
+            isBuiltIn: boolean;
+            isChanged: boolean;
+        };
+        SaveGuideDto: {
+            titleEn: string;
+            titleNe: string;
+            textEn: string;
+            textNe: string;
+            /** @example /menu/items */
+            page?: string;
+            modules?: components["schemas"]["ModuleCode"][];
+            sortOrder: number;
+            isPublished: boolean;
+        };
+        /** @enum {string} */
+        MessageKey: "kot.new" | "kot.ready" | "order.kiosk" | "order.guest" | "order.online" | "table.call" | "table.bill" | "booking.asked" | "booking.cancelled" | "feedback.low" | "feedback.lowSilent" | "print.failed" | "cash.over" | "cash.short" | "expense.due" | "approval.order" | "approval.expense" | "approval.drawer" | "cheque.received" | "cheque.given" | "qrPayment.unplaced" | "qrPayment.unsure" | "bill.mismatch" | "bill.renumbered" | "cbms.failed" | "report.daily" | "stock.low" | "stock.expiring" | "stock.counted" | "stock.requested" | "stock.sent" | "stock.declined" | "purchase.dearer" | "hotel.sold" | "hotel.soldChanged" | "hotel.oversold" | "hotel.soldCancelled" | "hotel.calendarFailed" | "hotel.toClean" | "hotel.roomReady" | "hotel.repair" | "hotel.repairPlain" | "hotel.repairYours" | "hotel.auditDue" | "hotel.askedService" | "hotel.askedCleaning" | "hotel.askedLate" | "hotel.askedOut" | "hotel.askedOther" | "hotel.webAsked" | "hotel.webBooked" | "hotel.webCancelled" | "hotel.connectorFailed" | "attendance.newPhone" | "document.ended" | "document.ending" | "account.newDevice" | "auth.confirmEmail" | "auth.resetPassword" | "auth.welcome" | "report.dailyEmail" | "support.reply" | "account.closing" | "account.closingByUs" | "account.staysOpen" | "account.suspended" | "account.reopened" | "visit.started" | "visit.asked" | "visit.changes" | "vat.changed" | "bill.header" | "bill.footer" | "team.testMail" | "team.invite" | "team.request" | "team.problem" | "team.problemOver";
+        /** @enum {string} */
+        MessageGroup: "selling" | "money" | "stock" | "hotel" | "staff" | "account" | "bills" | "team";
+        MessagePartDto: {
+            /** @description Stands between braces in the text */
+            name: string;
+            /** @description An example, in English */
+            en: string;
+            /** @description An example, in Nepali */
+            ne: string;
+            /** @description The text cannot do without it */
+            isNeeded: boolean;
+        };
+        MessageWordsDto: {
+            title: string;
+            body: string;
+        };
+        MessageTemplateDto: {
+            message: components["schemas"]["MessageKey"];
+            group: components["schemas"]["MessageGroup"];
+            /** @enum {string} */
+            channel: "ALERT" | "EMAIL" | "BOTH" | "TEAM" | "BILL";
+            parts: components["schemas"]["MessagePartDto"][];
+            en: components["schemas"]["MessageWordsDto"];
+            ne: components["schemas"]["MessageWordsDto"];
+            /** @description Written here, for everyone or for the business asked for */
+            isChanged: boolean;
+        };
+        SaveMessageDto: {
+            en: components["schemas"]["MessageWordsDto"];
+            ne: components["schemas"]["MessageWordsDto"];
+        };
+        /** @enum {string} */
+        AccountType: "ASSET" | "LIABILITY" | "EQUITY" | "INCOME" | "EXPENSE";
+        /** @enum {string} */
+        BalanceNature: "DEBIT" | "CREDIT";
+        /**
+         * @description Set on the account itself; null takes its group�s
+         * @enum {string}
+         */
+        StatementSection: "CASH" | "CURRENT_ASSET" | "NON_CURRENT_ASSET" | "CURRENT_LIABILITY" | "NON_CURRENT_LIABILITY" | "EQUITY" | "REVENUE" | "OTHER_INCOME" | "COST_OF_SALES" | "OPERATING_EXPENSE";
+        AccountDto: {
+            id: string;
+            code: string;
+            name: string;
+            description: string | null;
+            type: components["schemas"]["AccountType"];
+            nature: components["schemas"]["BalanceNature"];
+            parentId: string | null;
+            isGroup: boolean;
+            isControl: boolean;
+            systemKey: string | null;
+            /** @description Set on the account itself; null takes its group�s */
+            section: components["schemas"]["StatementSection"] | null;
+            /** @description Where it appears in the financial statements */
+            statementSection: components["schemas"]["StatementSection"];
+            isActive: boolean;
+            /** @description Posted balance on the account’s own side, paisa; groups include sub-accounts */
+            balance: number;
+            /** @description Has posted transactions */
+            isUsed: boolean;
+        };
+        CreateAccountDto: {
+            /** @example 1132 */
+            code: string;
+            /** @example Nabil Bank current account */
+            name: string;
+            description?: string;
+            /** @description The group it sits under; sets its type */
+            parentId: string;
+            /** @description Holds other accounts instead of postings */
+            isGroup?: boolean;
+            /** @description Defaults to the usual side of its type */
+            nature?: components["schemas"]["BalanceNature"];
+            /** @description Where it and the accounts under it go in the statements */
+            section?: components["schemas"]["StatementSection"] | null;
+        };
+        UpdateAccountDto: {
+            /** @example 1132 */
+            code?: string;
+            /** @example Nabil Bank current account */
+            name?: string;
+            description?: string;
+            /** @description The group it sits under; sets its type */
+            parentId?: string;
+            /** @description Defaults to the usual side of its type */
+            nature?: components["schemas"]["BalanceNature"];
+            /** @description Where it and the accounts under it go in the statements */
+            section?: components["schemas"]["StatementSection"] | null;
+        };
+        AccountStatusDto: {
+            isActive: boolean;
+        };
+        /** @enum {string} */
+        JournalStatus: "DRAFT" | "APPROVED" | "POSTED" | "REVERSED";
+        /** @enum {string} */
+        VoucherType: "JOURNAL" | "RECEIPT" | "PAYMENT" | "CONTRA" | "SALES" | "PURCHASE" | "CREDIT_NOTE" | "DEBIT_NOTE" | "OPENING" | "CLOSING";
+        /** @enum {string} */
+        PartyType: "CUSTOMER" | "SUPPLIER";
+        JournalLineDto: {
+            accountId: string;
+            accountCode: string;
+            accountName: string;
+            branchId: string;
+            debit: number;
+            credit: number;
+            description: string | null;
+            partyType: components["schemas"]["PartyType"] | null;
+            partyId: string | null;
+        };
+        JournalDto: {
+            id: string;
+            number: string | null;
+            voucherType: components["schemas"]["VoucherType"];
+            status: components["schemas"]["JournalStatus"];
+            date: string;
+            narration: string;
+            branchId: string;
+            totalDebit: number;
+            totalCredit: number;
+            /** @example Rupees One Hundred Only */
+            totalInWords: string;
+            sourceType: string | null;
+            sourceId: string | null;
+            reversalOfId: string | null;
+            reversedById: string | null;
+            attachmentFileId: string | null;
+            createdById: string;
+            approvedById: string | null;
+            postedById: string | null;
+            postedAt: string | null;
+            /** Format: date-time */
+            createdAt: string;
+            lines: components["schemas"]["JournalLineDto"][];
+        };
+        JournalPageDto: {
+            data: components["schemas"]["JournalDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        JournalLineInputDto: {
+            accountId: string;
+            /** @description Paisa */
+            debit?: number;
+            /** @description Paisa */
+            credit?: number;
+            description?: string;
+        };
+        SaveJournalDto: {
+            /** @default JOURNAL */
+            voucherType: components["schemas"]["VoucherType"];
+            /** @example 2026-12-19 */
+            date: string;
+            narration: string;
+            /** @description Defaults to the signed-in branch */
+            branchId?: string;
+            attachmentFileId?: string;
+            lines: components["schemas"]["JournalLineInputDto"][];
+        };
+        ReverseJournalDto: {
+            reason: string;
+            /** @description Defaults to today */
+            date?: string;
+        };
+        OpeningBalancesDto: {
+            /**
+             * @description Usually the first day of the fiscal year
+             * @example 2026-07-17
+             */
+            date: string;
+            branchId?: string;
+            /** @description Any difference between debits and credits goes to opening balance equity */
+            lines: components["schemas"]["JournalLineInputDto"][];
+        };
+        HistoryResultDto: {
+            bills: number;
+            creditNotes: number;
+            payments: number;
+            refunds: number;
+            customerEntries: number;
+            goodsReceipts: number;
+            purchases: number;
+            purchaseReturns: number;
+            supplierPayments: number;
+            supplierEntries: number;
+            expenses: number;
+            drawerDifferences: number;
+            stockDocuments: number;
+            stockTransfers: number;
+            salaryMonths: number;
+        };
+        LedgerRowDto: {
+            lineId: string;
+            entryId: string;
+            number: string;
+            date: string;
+            voucherType: components["schemas"]["VoucherType"];
+            narration: string;
+            description: string | null;
+            accountId: string;
+            branchId: string;
+            partyType: components["schemas"]["PartyType"] | null;
+            partyId: string | null;
+            debit: number;
+            credit: number;
+            /** @description On the account’s own side, after this line */
+            balance: number;
+        };
+        LedgerDto: {
+            accountId: string;
+            code: string;
+            name: string;
+            nature: components["schemas"]["BalanceNature"];
+            from: string;
+            to: string;
+            opening: number;
+            totalDebit: number;
+            totalCredit: number;
+            closing: number;
+            data: components["schemas"]["LedgerRowDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        TrialBalanceRowDto: {
+            accountId: string;
+            code: string;
+            name: string;
+            type: components["schemas"]["AccountType"];
+            parentId: string | null;
+            openingDebit: number;
+            openingCredit: number;
+            debit: number;
+            credit: number;
+            closingDebit: number;
+            closingCredit: number;
+        };
+        TrialBalanceTotalsDto: {
+            openingDebit: number;
+            openingCredit: number;
+            debit: number;
+            credit: number;
+            closingDebit: number;
+            closingCredit: number;
+        };
+        TrialBalanceDto: {
+            from: string;
+            to: string;
+            rows: components["schemas"]["TrialBalanceRowDto"][];
+            totals: components["schemas"]["TrialBalanceTotalsDto"];
+            /** @description Debits equal credits in every column */
+            balanced: boolean;
+        };
+        /** @enum {string} */
+        PeriodStatus: "OPEN" | "CLOSED";
+        PeriodDto: {
+            id: string;
+            fiscalYearId: string;
+            /** @example Shrawan */
+            name: string;
+            /** Format: date-time */
+            startsOn: string;
+            /** Format: date-time */
+            endsOn: string;
+            status: components["schemas"]["PeriodStatus"];
+            closedById: string | null;
+            /** Format: date-time */
+            closedAt: string | null;
+        };
+        ReopenPeriodDto: {
+            reason: string;
+        };
+        InventoryBranchDto: {
+            branchId: string;
+            name: string;
+            /** @description Paisa, from stock levels at average cost */
+            stockValue: number;
+            /** @description Paisa, the inventory account balance */
+            bookValue: number;
+            /** @description Stock value minus book value */
+            difference: number;
+        };
+        InventoryCheckDto: {
+            branches: components["schemas"]["InventoryBranchDto"][];
+            stockValue: number;
+            bookValue: number;
+            difference: number;
+            /** @description Stock documents not yet in the books; post earlier documents first */
+            unposted: number;
+        };
+        InventoryAdjustmentDto: {
+            branches: components["schemas"]["InventoryBranchDto"][];
+            stockValue: number;
+            bookValue: number;
+            difference: number;
+            /** @description Stock documents not yet in the books; post earlier documents first */
+            unposted: number;
+            /** @description The adjusting journal, or null when nothing differed */
+            journalId: string | null;
+        };
+        OverviewMonthDto: {
+            /** @example Poush 2083 */
+            name: string;
+            startsOn: string;
+            income: number;
+            expense: number;
+        };
+        OverviewAccountDto: {
+            accountId: string;
+            name: string;
+            amount: number;
+        };
+        BooksOverviewDto: {
+            /** @description Cash and bank together */
+            cash: number;
+            /** @description Customers still owe this */
+            receivable: number;
+            /** @description Owed to suppliers */
+            payable: number;
+            /** @description This fiscal year so far */
+            yearProfit: number;
+            /** @description The last twelve Nepali months, oldest first */
+            months: components["schemas"]["OverviewMonthDto"][];
+            /** @description Cash and bank accounts that hold anything */
+            accounts: components["schemas"]["OverviewAccountDto"][];
+            /** @description Where most money went this month */
+            topExpenses: components["schemas"]["OverviewAccountDto"][];
+            /** @description Journals waiting to be posted */
+            drafts: number;
+            /** @description Debits equal credits across the books */
+            isBalanced: boolean;
+        };
+        StatementLineDto: {
+            accountId: string;
+            code: string;
+            name: string;
+            /** @description Levels below the top group of its section */
+            depth: number;
+            /** @description A group: its amount is its accounts’ total */
+            isGroup: boolean;
+            /** @description Paisa; negative for contra accounts */
+            amount: number;
+        };
+        StatementPartDto: {
+            section: components["schemas"]["StatementSection"];
+            lines: components["schemas"]["StatementLineDto"][];
+            total: number;
+        };
+        ProfitLossStatementDto: {
+            from: string;
+            to: string;
+            branchId: string | null;
+            revenue: components["schemas"]["StatementPartDto"];
+            costOfSales: components["schemas"]["StatementPartDto"];
+            grossProfit: number;
+            operatingExpenses: components["schemas"]["StatementPartDto"];
+            operatingProfit: number;
+            otherIncome: components["schemas"]["StatementPartDto"];
+            netProfit: number;
+            /** @description Basis points of revenue; none without revenue */
+            grossMarginBp: number | null;
+            /** @description Basis points of revenue; none without revenue */
+            operatingMarginBp: number | null;
+            /** @description Basis points of revenue; none without revenue */
+            netMarginBp: number | null;
+        };
+        BalanceSheetDto: {
+            date: string;
+            branchId: string | null;
+            cash: components["schemas"]["StatementPartDto"];
+            currentAssets: components["schemas"]["StatementPartDto"];
+            nonCurrentAssets: components["schemas"]["StatementPartDto"];
+            totalAssets: number;
+            currentLiabilities: components["schemas"]["StatementPartDto"];
+            nonCurrentLiabilities: components["schemas"]["StatementPartDto"];
+            totalLiabilities: number;
+            equity: components["schemas"]["StatementPartDto"];
+            /** @description Earlier years, until closed into equity */
+            earlierProfit: number;
+            /** @description This fiscal year up to the date */
+            currentProfit: number;
+            totalEquity: number;
+            /** @description One branch only: what it owes the others, negative when they owe it */
+            interBranch: number;
+            totalLiabilitiesAndEquity: number;
+            /** @description Assets less liabilities and equity */
+            difference: number;
+            balanced: boolean;
+        };
+        CashFlowDto: {
+            from: string;
+            to: string;
+            branchId: string | null;
+            /** @description With balances opened inside the range */
+            openingCash: number;
+            netProfit: number;
+            /** @description Depreciation and other write-downs; each line is what it did to cash */
+            nonCashItems: components["schemas"]["StatementPartDto"];
+            /** @description Receivables, stock and other current assets; each line is what it did to cash */
+            currentAssets: components["schemas"]["StatementPartDto"];
+            /** @description Payables, taxes and other current liabilities; each line is what it did to cash */
+            currentLiabilities: components["schemas"]["StatementPartDto"];
+            operating: number;
+            /** @description Fixed assets bought and sold; each line is what it did to cash */
+            investing: components["schemas"]["StatementPartDto"];
+            /** @description Loans; each line is what it did to cash */
+            nonCurrentLiabilities: components["schemas"]["StatementPartDto"];
+            /** @description Capital and drawings; each line is what it did to cash */
+            equity: components["schemas"]["StatementPartDto"];
+            financing: number;
+            /** @description One branch only: what it owes the others, negative when they owe it */
+            interBranch: number;
+            netChange: number;
+            closingCash: number;
+            /** @description Cash moved less the change explained */
+            difference: number;
+            balanced: boolean;
+        };
+        BooksRangeDto: {
+            /** @description Defaults the range to this year */
+            fiscalYearId?: string;
+            /** @description Defaults to the fiscal year start */
+            from?: string;
+            /** @description Defaults to today */
+            to?: string;
+        };
+        /** @enum {string} */
+        PermissionArea: "business" | "branch" | "tax_setup" | "payment_setup" | "selling_setup" | "website" | "support" | "subscription" | "device" | "printer" | "audit" | "menu" | "table" | "order" | "kitchen" | "delivery" | "reservation" | "waiting_list" | "quotation" | "bill" | "payment" | "gift_voucher" | "customer" | "promotion" | "loyalty" | "membership" | "membership_plan" | "campaign" | "complaint" | "feedback" | "stock" | "recipe" | "stock_count" | "waste" | "production" | "transfer" | "purchase" | "supplier" | "cash" | "day" | "expense" | "spend" | "report" | "tax_book" | "accounting" | "journal" | "books_setup" | "statement" | "bank" | "cheque" | "tax" | "asset" | "budget" | "department" | "currency" | "staff" | "role" | "attendance" | "staff_document" | "salary" | "incentive" | "hotel" | "booking" | "guest" | "folio" | "stay_request" | "room" | "rate" | "hall_event" | "hall" | "housekeeping" | "repair" | "lost_item" | "night_audit" | "travel_account" | "connection";
+        /** @enum {string} */
+        PermissionSection: "BUSINESS" | "MENU" | "SALES" | "GUESTS" | "STOCK" | "MONEY" | "BOOKS" | "STAFF" | "HOTEL";
+        PermissionAreaDto: {
+            area: components["schemas"]["PermissionArea"];
+            section: components["schemas"]["PermissionSection"];
+            label: string;
+            module: components["schemas"]["ModuleCode"] | null;
+            actions: string[];
+        };
+        /** @enum {string} */
+        RolePermission: "business.view" | "business.edit" | "branch.add" | "branch.edit" | "branch.delete" | "tax_setup.view" | "tax_setup.edit" | "payment_setup.view" | "payment_setup.add" | "payment_setup.edit" | "selling_setup.add" | "selling_setup.edit" | "website.view" | "website.edit" | "website.approve" | "support.view" | "support.edit" | "subscription.view" | "subscription.edit" | "subscription.close" | "device.view" | "device.add" | "device.edit" | "device.approve" | "printer.add" | "printer.edit" | "audit.view" | "menu.view" | "menu.add" | "menu.edit" | "menu.delete" | "menu.export" | "table.add" | "table.edit" | "table.delete" | "order.view" | "order.add" | "order.edit" | "order.cancel_item" | "order.complimentary" | "kitchen.view" | "kitchen.edit" | "delivery.ride" | "reservation.view" | "reservation.add" | "reservation.edit" | "waiting_list.view" | "waiting_list.add" | "waiting_list.edit" | "quotation.view" | "quotation.add" | "quotation.edit" | "bill.view" | "bill.create" | "bill.discount" | "bill.reprint" | "bill.cancel" | "payment.view" | "payment.take" | "payment.refund" | "gift_voucher.view" | "gift_voucher.add" | "gift_voucher.edit" | "customer.view" | "customer.add" | "customer.edit" | "customer.delete" | "promotion.view" | "promotion.add" | "promotion.edit" | "loyalty.add" | "loyalty.edit" | "loyalty.delete" | "membership.view" | "membership.edit" | "membership_plan.view" | "membership_plan.add" | "membership_plan.edit" | "campaign.view" | "campaign.add" | "campaign.edit" | "complaint.view" | "complaint.add" | "complaint.edit" | "feedback.view" | "feedback.edit" | "stock.view" | "stock.add" | "stock.edit" | "stock.delete" | "stock.shelf" | "recipe.view" | "recipe.edit" | "recipe.delete" | "stock_count.add" | "stock_count.edit" | "stock_count.delete" | "stock_count.approve" | "waste.add" | "production.add" | "transfer.add" | "transfer.edit" | "purchase.view" | "purchase.add" | "purchase.edit" | "purchase.delete" | "purchase.export" | "supplier.view" | "supplier.add" | "supplier.edit" | "supplier.delete" | "supplier.pay" | "cash.view" | "cash.manage" | "day.view" | "day.close" | "expense.view" | "expense.add" | "expense.edit" | "expense.delete" | "spend.view" | "spend.approve" | "report.view" | "report.export" | "tax_book.view" | "tax_book.export" | "accounting.view" | "accounting.approve" | "accounting.export" | "accounting.period" | "journal.add" | "journal.edit" | "journal.delete" | "books_setup.add" | "books_setup.edit" | "books_setup.delete" | "statement.export" | "bank.view" | "bank.add" | "bank.edit" | "bank.delete" | "bank.approve" | "cheque.view" | "cheque.add" | "cheque.edit" | "tax.view" | "tax.add" | "tax.approve" | "tax.export" | "asset.view" | "asset.add" | "asset.edit" | "asset.approve" | "budget.view" | "budget.add" | "budget.edit" | "budget.delete" | "department.view" | "department.add" | "department.edit" | "department.delete" | "currency.view" | "currency.add" | "currency.edit" | "currency.delete" | "staff.view" | "staff.add" | "staff.edit" | "staff.delete" | "role.view" | "role.add" | "role.edit" | "role.delete" | "attendance.view" | "attendance.add" | "attendance.edit" | "attendance.delete" | "attendance.approve" | "staff_document.view" | "staff_document.add" | "staff_document.edit" | "staff_document.delete" | "salary.view" | "salary.add" | "salary.edit" | "salary.delete" | "salary.approve" | "incentive.view" | "incentive.add" | "incentive.edit" | "incentive.delete" | "incentive.approve" | "hotel.view" | "hotel.edit" | "booking.view" | "booking.add" | "booking.edit" | "guest.view" | "guest.add" | "guest.edit" | "guest.delete" | "folio.view" | "folio.add" | "folio.edit" | "folio.refund" | "stay_request.edit" | "room.add" | "room.edit" | "room.delete" | "rate.add" | "rate.edit" | "rate.delete" | "hall_event.add" | "hall_event.edit" | "hall.add" | "hall.edit" | "hall.delete" | "housekeeping.view" | "housekeeping.edit" | "repair.view" | "repair.add" | "repair.edit" | "lost_item.view" | "lost_item.add" | "lost_item.edit" | "night_audit.view" | "night_audit.run" | "travel_account.view" | "travel_account.add" | "travel_account.edit" | "travel_account.pay" | "connection.view" | "connection.add" | "connection.edit" | "connection.delete";
+        RoleDto: {
+            id: string;
+            name: string;
+            nameNe: string | null;
+            description?: string | null;
+            isSystem: boolean;
+            permissions: components["schemas"]["RolePermission"][];
+            staffCount: number;
+        };
+        CreateRoleDto: {
+            /** @example Head waiter */
+            name: string;
+            description?: string;
+            permissions: components["schemas"]["RolePermission"][];
+        };
+        UpdateRoleDto: {
+            /** @example Head waiter */
+            name?: string;
+            permissions?: components["schemas"]["RolePermission"][];
+            description?: string | null;
+        };
+        DeskPermissionAreaDto: {
+            area: components["schemas"]["PermissionArea"];
+            section: components["schemas"]["PermissionSection"];
+            label: string;
+            module: components["schemas"]["ModuleCode"] | null;
+            actions: string[];
+            /** @description Actions no plan or business can be kept from */
+            fixed: string[];
+        };
+        /** @enum {string} */
+        LimitLevel: "PLAN" | "BUSINESS";
+        PermissionLimitsDto: {
+            name: string;
+            blocked: components["schemas"]["RolePermission"][];
+            /** @description For a business: what its plan leaves out */
+            planBlocked: components["schemas"]["RolePermission"][];
+        };
+        CheckLimitsDto: {
+            level: components["schemas"]["LimitLevel"];
+            scopeId: string;
+            /** @description Everything that may not be used, not only what is new */
+            blocked: components["schemas"]["RolePermission"][];
+        };
+        LimitEffectDto: {
+            /** @description Whose people lose something */
+            businesses: number;
+            roles: number;
+            staff: number;
+        };
+        SavePermissionLimitsDto: {
+            level: components["schemas"]["LimitLevel"];
+            scopeId: string;
+            /** @description Everything that may not be used, not only what is new */
+            blocked: components["schemas"]["RolePermission"][];
+            reason: string;
+        };
+        RoleTemplateDto: {
+            id: string;
+            name: string;
+            nameNe: string | null;
+            /** @description Its name is fixed */
+            isBuiltIn: boolean;
+            side: components["schemas"]["RoleTemplateFor"];
+            permissions: components["schemas"]["RolePermission"][];
+            version: number;
+            /** @description New businesses get it */
+            isActive: boolean;
+            /** @description Businesses with this role */
+            roles: number;
+            /** @description Of those, made from an older version */
+            behind: number;
+        };
+        CreateRoleTemplateDto: {
+            name: string;
+            nameNe: string;
+            side: components["schemas"]["RoleTemplateFor"];
+            permissions: components["schemas"]["RolePermission"][];
+            reason: string;
+        };
+        UpdateRoleTemplateDto: {
+            name?: string;
+            nameNe?: string;
+            side?: components["schemas"]["RoleTemplateFor"];
+            permissions?: components["schemas"]["RolePermission"][];
+            isActive?: boolean;
+            reason: string;
+        };
+        TemplateEffectDto: {
+            businessId: string;
+            businessName: string;
+            /** @description It has no such role yet and would get one */
+            isNew: boolean;
+            /** @description The business chose its permissions itself */
+            isCustomized: boolean;
+            /** @description People with this role */
+            staff: number;
+            gains: components["schemas"]["RolePermission"][];
+            loses: components["schemas"]["RolePermission"][];
+        };
+        TemplateCheckDto: {
+            /** @description Send it back with what to apply */
+            version: number;
+            businesses: components["schemas"]["TemplateEffectDto"][];
+        };
+        ApplyTemplateDto: {
+            version: number;
+            businessIds: string[];
+            reason: string;
+        };
+        BusinessRoleDto: {
+            id: string;
+            name: string;
+            nameNe: string | null;
+            description?: string | null;
+            isSystem: boolean;
+            permissions: components["schemas"]["RolePermission"][];
+            staffCount: number;
+            isCustomized: boolean;
+            /** @description Its template has changed since */
+            isBehind: boolean;
+        };
+        StaffStatsDto: {
+            total: number;
+            /** @description Not disabled */
+            active: number;
+            /** @description Active people with a till PIN */
+            withPin: number;
+            /** @description Active people who signed in during the window */
+            signedIn: number;
+            /** @description Roles held by active people */
+            roles: number;
+            windowDays: number;
+        };
+        RefDto: {
+            id: string;
+            name: string;
+        };
+        StaffDto: {
+            id: string;
+            name: string;
+            email?: string | null;
+            phone?: string | null;
+            role: components["schemas"]["RefDto"];
+            branchIds: string[];
+            maxDiscountBp: number;
+            hasPassword: boolean;
+            hasPin: boolean;
+            /** @description Signs in with a code after the password */
+            hasSignInCode: boolean;
+            isActive: boolean;
+            /** Format: date-time */
+            lastLoginAt?: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        StaffPageDto: {
+            data: components["schemas"]["StaffDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        CreateStaffDto: {
+            /** @example Sita Thapa */
+            name: string;
+            /** @example sita@example.com */
+            email?: string;
+            /** @example 9800000001 */
+            phone?: string;
+            /** @description For admin sign-in; needs email */
+            password?: string;
+            /**
+             * @description For POS sign-in
+             * @example 1234
+             */
+            pin?: string;
+            roleId: string;
+            /** @description Branches this person works in */
+            branchIds: string[];
+            /**
+             * @description Basis points: 1000 = 10%
+             * @default 0
+             */
+            maxDiscountBp: number;
+        };
+        UpdateStaffDto: {
+            /** @example Sita Thapa */
+            name?: string;
+            roleId?: string;
+            /** @description Branches this person works in */
+            branchIds?: string[];
+            /**
+             * @description Basis points: 1000 = 10%
+             * @default 0
+             */
+            maxDiscountBp: number;
+            /** @description Null removes the email and the password with it */
+            email?: string | null;
+            phone?: string | null;
+            isActive?: boolean;
+        };
+        SetPinDto: {
+            /** @example 1234 */
+            pin: string;
+        };
+        SetPasswordDto: {
+            password: string;
+        };
+        StaffDocumentDto: {
+            id: string;
+            staffId: string;
+            staff: string;
+            /** @enum {string} */
+            kind: "IDENTITY" | "CONTRACT" | "PAN" | "BANK" | "HEALTH" | "LICENCE" | "TRAINING" | "EDUCATION" | "OTHER";
+            title: string;
+            fileIds: string[];
+            expiresOn: string | null;
+            /** @enum {string} */
+            ending: "NONE" | "SOON" | "ENDED";
+            note: string | null;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        StaffDocumentPageDto: {
+            data: components["schemas"]["StaffDocumentDto"][];
+            meta: components["schemas"]["PageMetaDto"];
+        };
+        AddStaffDocumentDto: {
+            /** @enum {string} */
+            kind: "IDENTITY" | "CONTRACT" | "PAN" | "BANK" | "HEALTH" | "LICENCE" | "TRAINING" | "EDUCATION" | "OTHER";
+            title: string;
+            /** @description Private uploads of the same business, in page order */
+            fileIds: string[];
+            expiresOn?: string;
+            note?: string;
+            /** @description Made by the client, so a retry adds nothing */
+            clientId: string;
+            staffId: string;
+        };
+        SaveStaffDocumentDto: {
+            /** @enum {string} */
+            kind: "IDENTITY" | "CONTRACT" | "PAN" | "BANK" | "HEALTH" | "LICENCE" | "TRAINING" | "EDUCATION" | "OTHER";
+            title: string;
+            /** @description Private uploads of the same business, in page order */
+            fileIds: string[];
+            expiresOn?: string;
+            note?: string;
+        };
+        DeviceDto: {
+            id: string;
+            branchId: string;
+            name: string;
+            /** @enum {string} */
+            type: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE" | "KIOSK";
+            /** @example C2 */
+            code: string;
+            /** @enum {string} */
+            status: "PENDING" | "ACTIVE" | "REVOKED";
+            appVersion?: string | null;
+            /** Format: date-time */
+            lastSeenAt?: string | null;
+            /** @description Print bridges: signed in with a secret */
+            paired: boolean;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        RegisterDeviceDto: {
+            /** @example Counter 2 */
+            name: string;
+            /**
+             * @default POS
+             * @enum {string}
+             */
+            type: "POS" | "KITCHEN_DISPLAY" | "WAITER_APP" | "PRINT_BRIDGE" | "KIOSK";
+            /** @description Defaults to the current branch */
+            branchId?: string;
+            /** @example 0.1.0 */
+            appVersion?: string;
+        };
+        RenameDeviceDto: {
+            /** @example Bar counter */
+            name: string;
+        };
+        PairingCodeDto: {
+            /** @example K7QM-3XRD */
+            code: string;
+            /** Format: date-time */
+            expiresAt: string;
+        };
+        PairBridgeDto: {
+            /** @example K7QM-3XRD */
+            code: string;
+        };
+        BridgePairedDto: {
+            deviceId: string;
+            name: string;
+            /** @description Shown once; the bridge keeps it to sign in */
+            secret: string;
+        };
+        BridgeSignInDto: {
+            deviceId: string;
+            secret: string;
+        };
+        BridgeTokenDto: {
+            accessToken: string;
+            /** @example 15m */
+            expiresIn: string;
+        };
+        EditBusinessDto: {
+            name?: string;
+            legalName?: string | null;
+            /** @enum {string} */
+            type?: "CAFE" | "RESTAURANT" | "BAR" | "BAKERY" | "CLOUD_KITCHEN" | "HOTEL";
+            /** @example 601234567 */
+            panNumber?: string | null;
+            isVatRegistered?: boolean;
+            email?: string | null;
+            phone?: string | null;
+            /** @enum {string} */
+            defaultLanguage?: "en" | "ne";
+            /** @description Shown to the business in its activity log */
+            reason: string;
+        };
+        DeskReasonDto: {
+            /** @description Shown to the business in its activity log */
+            reason: string;
+        };
+        SaveLimitsDto: {
+            /** @description Shown to the business in its activity log */
+            reason: string;
+            /** @description Null for the plan's own */
+            maxBranches: number | null;
+            /** @description Null for the plan's own */
+            maxDevices: number | null;
+            /** @description Null for the plan's own */
+            maxUsers: number | null;
+            /** @description Null for the plan's own */
+            maxRooms: number | null;
+            /** @description Null for the plan's own */
+            maxStorageMb: number | null;
+            /**
+             * Format: date-time
+             * @description Then the plan's own limits come back; null for as long as it takes
+             */
+            until: string | null;
+        };
+        SignOutEveryoneDto: {
+            /** @description Shown to the business in its activity log */
+            reason: string;
+            /** @description Tills and print bridges too: each has to be registered again */
+            forgetTills?: boolean;
+        };
+        SignedOutDto: {
+            sessions: number;
+            tills: number;
+        };
+        StationDto: {
+            id: string;
+            name: string;
+            sortOrder: number;
+            isActive: boolean;
+            /** @description In the current branch */
+            printerIds: string[];
+        };
+        CreateStationDto: {
+            /** @example Bar */
+            name: string;
+            sortOrder?: number;
+        };
+        UpdateStationDto: {
+            /** @example Bar */
+            name?: string;
+            sortOrder?: number;
+            isActive?: boolean;
+        };
+        StationPrintersDto: {
+            /** @description Printers of this branch */
+            printerIds: string[];
+        };
+        PrinterDto: {
+            id: string;
+            name: string;
+            /** @enum {string} */
+            connection: "NETWORK" | "USB" | "BLUETOOTH";
+            address?: string | null;
+            paperWidthMm: number;
+            isBillPrinter: boolean;
+            isActive: boolean;
+        };
+        CreatePrinterDto: {
+            /** @example Kitchen printer */
+            name: string;
+            /** @enum {string} */
+            connection?: "NETWORK" | "USB" | "BLUETOOTH";
+            /**
+             * @description IP and port, USB path or Bluetooth address
+             * @example 192.168.1.50:9100
+             */
+            address?: string;
+            /** @enum {number} */
+            paperWidthMm?: 58 | 80;
+            /** @description Prints bills; one per branch */
+            isBillPrinter?: boolean;
+        };
+        UpdatePrinterDto: {
+            /** @example Kitchen printer */
+            name?: string;
+            /** @enum {string} */
+            connection?: "NETWORK" | "USB" | "BLUETOOTH";
+            /**
+             * @description IP and port, USB path or Bluetooth address
+             * @example 192.168.1.50:9100
+             */
+            address?: string;
+            /** @enum {number} */
+            paperWidthMm?: 58 | 80;
+            /** @description Prints bills; one per branch */
+            isBillPrinter?: boolean;
+            isActive?: boolean;
+        };
+        JobPrinterDto: {
+            id: string;
+            name: string;
+            /** @enum {string} */
+            connection: "NETWORK" | "USB" | "BLUETOOTH";
+            address: string | null;
+            paperWidthMm: number;
+        };
+        PrintJobDto: {
+            id: string;
+            /** @enum {string} */
+            documentType: "TAX_INVOICE" | "ABBREVIATED_INVOICE" | "CREDIT_NOTE" | "ORDER" | "KOT" | "PURCHASE_ORDER" | "STOCK_TRANSFER";
+            documentId: string;
+            /** @description Ticket content to render */
+            payload: {
+                [key: string]: unknown;
+            };
+            /** @enum {string} */
+            status: "QUEUED" | "SENT" | "PRINTED" | "FAILED";
+            attempts: number;
+            error: string | null;
+            printer: components["schemas"]["JobPrinterDto"];
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            printedAt: string | null;
+        };
+        ClaimJobsDto: {
+            /** @description Printers this bridge can reach; default all */
+            printerIds?: string[];
+            /** @description Printers to leave alone for now, such as one out of paper */
+            exceptPrinterIds?: string[];
+            /** @default 10 */
+            limit: number;
+        };
+        JobResultDto: {
+            printed: boolean;
+            error?: string;
         };
         WaitingPartyDto: {
             id: string;
@@ -14208,197 +16280,6 @@ export interface components {
             /** @description Parties before them */
             ahead: number;
             waitMinutes?: number | null;
-        };
-        OrderLineAddonDto: {
-            addonId: string;
-            name: string;
-            price: number;
-            quantity: number;
-        };
-        OrderLinePartDto: {
-            id: string;
-            name: string;
-            nameNe?: string | null;
-            quantity: number;
-            /** @enum {string} */
-            status: "PENDING" | "HELD" | "SENT" | "PREPARING" | "READY" | "SERVED" | "CANCELLED";
-            kotId?: string | null;
-        };
-        OrderLineDto: {
-            id: string;
-            clientId: string;
-            menuItemId: string;
-            variantId?: string | null;
-            name: string;
-            nameNe?: string | null;
-            unitPrice: number;
-            quantity: number;
-            /** @description Weight of one, for a dish sold by weight */
-            grams: number | null;
-            lineTotal: number;
-            note?: string | null;
-            course: number;
-            stationId?: string | null;
-            /** @enum {string} */
-            status: "PENDING" | "HELD" | "SENT" | "PREPARING" | "READY" | "SERVED" | "CANCELLED";
-            isComplimentary: boolean;
-            /** @enum {string} */
-            taxClass: "STANDARD" | "EXEMPT";
-            isServiceChargeable: boolean;
-            /** @description Ordered by a guest from the table QR */
-            isFromGuest: boolean;
-            kotId?: string | null;
-            cancelledReason?: string | null;
-            addons: components["schemas"]["OrderLineAddonDto"][];
-            /** @description Dishes in a combo */
-            parts: components["schemas"]["OrderLinePartDto"][];
-        };
-        OrderDto: {
-            id: string;
-            clientId: string;
-            /** @description Daily number in this branch */
-            number: number;
-            businessDate: string;
-            /** @enum {string} */
-            type: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
-            /** @enum {string} */
-            source: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
-            /** @enum {string} */
-            status: "PENDING_APPROVAL" | "OPEN" | "BILLED" | "CLOSED" | "CANCELLED";
-            tableIds: string[];
-            customerId?: string | null;
-            waiterId?: string | null;
-            guests?: number | null;
-            note?: string | null;
-            deliveryPartnerId?: string | null;
-            deliveryAddress?: string | null;
-            deliveryPhone?: string | null;
-            deliveryCharge: number;
-            partnerOrderRef?: string | null;
-            riderId?: string | null;
-            /** @enum {string|null} */
-            deliveryStatus?: "PENDING" | "ASSIGNED" | "PICKED_UP" | "DELIVERED" | "FAILED" | null;
-            contactName?: string | null;
-            contactPhone?: string | null;
-            /**
-             * Format: date-time
-             * @description When an online customer wants it; empty: as soon as possible
-             */
-            wantedFor?: string | null;
-            /** @description Empty when a guest opened it from the table QR */
-            openedById?: string | null;
-            /** Format: date-time */
-            openedAt: string;
-            /** @description Paisa, before tax and discounts */
-            subtotal: number;
-            items: components["schemas"]["OrderLineDto"][];
-        };
-        RiderDto: {
-            id: string;
-            name: string;
-            phone?: string | null;
-        };
-        DeliveryStepDto: {
-            /**
-             * @description Where the order goes next
-             * @enum {string}
-             */
-            status: "PENDING" | "ASSIGNED" | "PICKED_UP" | "DELIVERED" | "FAILED";
-            /** @description Staff member taking it out; needed unless a partner delivers */
-            riderId?: string;
-            /** @description Why a delivery failed */
-            reason?: string;
-        };
-        AddonPickDto: {
-            addonId: string;
-            /** @default 1 */
-            quantity: number;
-        };
-        OrderLineInputDto: {
-            /** @description Made on the device; resending is safe */
-            clientId: string;
-            menuItemId: string;
-            variantId?: string;
-            quantity: number;
-            /** @description Weight of one; needed for a dish sold by weight */
-            grams?: number;
-            note?: string;
-            /**
-             * @description Starters 1, mains 2, ...
-             * @default 1
-             */
-            course: number;
-            /** @description Keep back from the kitchen until fired */
-            hold?: boolean;
-            addons?: components["schemas"]["AddonPickDto"][];
-        };
-        OpenOrderDto: {
-            /** @description Made on the device; resending is safe */
-            clientId: string;
-            /** @enum {string} */
-            type?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
-            /** @enum {string} */
-            source?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
-            /** @description Several = merged tables */
-            tableIds?: string[];
-            customerId?: string;
-            waiterId?: string;
-            guests?: number;
-            note?: string;
-            deliveryPartnerId?: string;
-            partnerOrderRef?: string;
-            deliveryAddress?: string;
-            deliveryPhone?: string;
-            /** @description Paisa */
-            deliveryCharge?: number;
-            items?: components["schemas"]["OrderLineInputDto"][];
-        };
-        UpdateOrderDto: {
-            customerId?: string;
-            waiterId?: string;
-            guests?: number;
-            note?: string;
-            partnerOrderRef?: string;
-            deliveryAddress?: string;
-            deliveryPhone?: string;
-            /** @description Paisa */
-            deliveryCharge?: number;
-        };
-        TablesDto: {
-            /** @description The full new set of tables */
-            tableIds: string[];
-        };
-        MoveLinesDto: {
-            targetOrderId: string;
-            itemIds: string[];
-        };
-        CancelOrderDto: {
-            /** @example Guest changed mind */
-            reason?: string;
-            /** @description Lines already cooked, whose stock is written off as waste. Left out, whatever the kitchen has started on counts as made. */
-            madeItemIds?: string[];
-        };
-        MergeOrderDto: {
-            /** @description The order that takes over every line */
-            targetOrderId: string;
-        };
-        AddLinesDto: {
-            items: components["schemas"]["OrderLineInputDto"][];
-        };
-        UpdateLineDto: {
-            quantity?: number;
-            note?: string;
-            course?: number;
-        };
-        CancelLineDto: {
-            /** @example Guest changed mind */
-            reason?: string;
-            /** @description Already cooked, so its stock is written off as waste. Left out, whatever the kitchen has started on counts as made. */
-            wasMade?: boolean;
-        };
-        ComplimentaryDto: {
-            /** @example Birthday treat */
-            reason: string;
         };
         ComplaintStepDto: {
             id: string;
@@ -14824,103 +16705,6 @@ export interface components {
         OrderQuotationDto: {
             /** @description For guests at a table */
             tableIds?: string[];
-        };
-        MembershipPlanDto: {
-            id: string;
-            name: string;
-            menuItemId: string;
-            dish: string;
-            /** @description Before VAT unless the menu includes it */
-            price: number;
-            months: number;
-            discountBp: number;
-            maxDiscount: number | null;
-            usesPerDay: number;
-            isCombinable: boolean;
-            isActive: boolean;
-            /** @description People on it today */
-            members: number;
-        };
-        CreateMembershipPlanDto: {
-            name: string;
-            /** @description The dish that sells it; its price is the fee */
-            menuItemId: string;
-            months: number;
-            /** @description Off the bill, in basis points */
-            discountBp: number;
-            /** @description The most it takes off one bill, paisa */
-            maxDiscount?: number | null;
-            usesPerDay: number;
-            /** @description On top of promotions and coupons */
-            isCombinable: boolean;
-            isActive?: boolean;
-        };
-        UpdateMembershipPlanDto: {
-            name?: string;
-            months?: number;
-            /** @description Off the bill, in basis points */
-            discountBp?: number;
-            /** @description The most it takes off one bill, paisa */
-            maxDiscount?: number | null;
-            usesPerDay?: number;
-            /** @description On top of promotions and coupons */
-            isCombinable?: boolean;
-            isActive?: boolean;
-        };
-        MembershipDto: {
-            id: string;
-            plan: string;
-            customerId: string;
-            customerName: string;
-            customerPhone: string | null;
-            billId: string;
-            /** @example 2027-01-01 */
-            startsOn: string;
-            /** @example 2027-12-31 */
-            endsOn: string;
-            discountBp: number;
-            /** Format: date-time */
-            cancelledAt: string | null;
-            cancelReason: string | null;
-            uses: number;
-            /** @description Taken off their bills so far, paisa */
-            saved: number;
-        };
-        MembershipPageDto: {
-            data: components["schemas"]["MembershipDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        MembershipSummaryDto: {
-            /** @description People with one today */
-            members: number;
-            endingSoon: number;
-            sold: number;
-            /** @description From selling them, before VAT, paisa */
-            income: number;
-            /** @description Given to members, paisa */
-            discount: number;
-            /** @description Bills members used it on, paisa */
-            memberSales: number;
-        };
-        CancelMembershipDto: {
-            reason: string;
-        };
-        CouponDto: {
-            id: string;
-            code: string;
-            /** @enum {string} */
-            discountType: "PERCENT" | "AMOUNT";
-            value: number;
-            minOrderAmount: number;
-            maxDiscount: number | null;
-            /** Format: date-time */
-            startsAt: string | null;
-            /** Format: date-time */
-            endsAt: string | null;
-            usageLimit: number | null;
-            perCustomerLimit: number | null;
-            usedCount: number;
-            isActive: boolean;
         };
         CampaignDto: {
             id: string;
@@ -15634,267 +17418,6 @@ export interface components {
         CancelChequeDto: {
             reason: string;
         };
-        PaymentDto: {
-            id: string;
-            clientId: string;
-            billId?: string | null;
-            customerId?: string | null;
-            paymentMethodId: string;
-            /** @enum {string} */
-            methodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
-            amount: number;
-            tendered?: number | null;
-            change?: number | null;
-            tip: number;
-            reference?: string | null;
-            /** Format: date-time */
-            receivedAt: string;
-        };
-        TenderDto: {
-            /** @description Made on the device; resending is safe */
-            clientId: string;
-            paymentMethodId: string;
-            /** @description Paisa applied to the bill */
-            amount: number;
-            /** @description Cash handed over, for change */
-            tendered?: number;
-            /** @description Paisa for the staff, on top of the bill */
-            tip?: number;
-            /** @description Card slip, bank or wallet reference */
-            reference?: string;
-            /** @description Booking whose deposit pays this part */
-            reservationId?: string;
-            /** @description Hotel guest whose room it goes on */
-            folioId?: string;
-        };
-        TakePaymentDto: {
-            /** @description Several = split tender */
-            tenders: components["schemas"]["TenderDto"][];
-            /** @description For credit sales when the bill has no customer */
-            customerId?: string;
-        };
-        RefundDto: {
-            /** @description Made on the device; resending is safe */
-            clientId: string;
-            paymentMethodId: string;
-            amount: number;
-            reference?: string;
-        };
-        RefundResultDto: {
-            id: string;
-            creditNoteId: string | null;
-            paymentMethodId: string;
-            amount: number;
-            reference?: string | null;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        PromotionRulesDto: {
-            itemIds?: string[];
-            categoryIds?: string[];
-            /** @enum {string} */
-            discountType?: "PERCENT" | "AMOUNT";
-            /** @description PERCENT in basis points; AMOUNT in paisa per unit or bill */
-            value?: number;
-            buyQty?: number;
-            getQty?: number;
-            /** @description Bill minimum, paisa */
-            minAmount?: number;
-            /** @description Cap for a percent bill discount */
-            maxDiscount?: number;
-        };
-        PromotionDto: {
-            id: string;
-            name: string;
-            /** @enum {string} */
-            type: "ITEM_DISCOUNT" | "CATEGORY_DISCOUNT" | "BILL_DISCOUNT" | "BUY_X_GET_Y";
-            rules: components["schemas"]["PromotionRulesDto"];
-            branchIds: string[];
-            daysOfWeek: number[];
-            startMinute: number | null;
-            endMinute: number | null;
-            /** Format: date-time */
-            startsAt: string | null;
-            /** Format: date-time */
-            endsAt: string | null;
-            priority: number;
-            isActive: boolean;
-        };
-        CreatePromotionDto: {
-            /** @example Happy hour */
-            name: string;
-            /** @enum {string} */
-            type: "ITEM_DISCOUNT" | "CATEGORY_DISCOUNT" | "BILL_DISCOUNT" | "BUY_X_GET_Y";
-            rules: components["schemas"]["PromotionRulesDto"];
-            /** @description Empty means all */
-            branchIds?: string[];
-            /** @description 0 = Sunday; empty = every day */
-            daysOfWeek?: number[];
-            /** @description Minutes after midnight */
-            startMinute?: number | null;
-            endMinute?: number | null;
-            startsAt?: string | null;
-            endsAt?: string | null;
-            priority?: number;
-            isActive?: boolean;
-        };
-        UpdatePromotionDto: {
-            /** @example Happy hour */
-            name?: string;
-            /** @enum {string} */
-            type?: "ITEM_DISCOUNT" | "CATEGORY_DISCOUNT" | "BILL_DISCOUNT" | "BUY_X_GET_Y";
-            rules?: components["schemas"]["PromotionRulesDto"];
-            /** @description Empty means all */
-            branchIds?: string[];
-            /** @description 0 = Sunday; empty = every day */
-            daysOfWeek?: number[];
-            /** @description Minutes after midnight */
-            startMinute?: number | null;
-            endMinute?: number | null;
-            startsAt?: string | null;
-            endsAt?: string | null;
-            priority?: number;
-            isActive?: boolean;
-        };
-        CreateCouponDto: {
-            /** @example DASHAIN25 */
-            code: string;
-            /** @enum {string} */
-            discountType: "PERCENT" | "AMOUNT";
-            /** @description Basis points for PERCENT, paisa for AMOUNT */
-            value: number;
-            minOrderAmount?: number;
-            maxDiscount?: number | null;
-            startsAt?: string | null;
-            endsAt?: string | null;
-            usageLimit?: number | null;
-            perCustomerLimit?: number | null;
-            isActive?: boolean;
-        };
-        UpdateCouponDto: {
-            /** @example DASHAIN25 */
-            code?: string;
-            /** @enum {string} */
-            discountType?: "PERCENT" | "AMOUNT";
-            /** @description Basis points for PERCENT, paisa for AMOUNT */
-            value?: number;
-            minOrderAmount?: number;
-            maxDiscount?: number | null;
-            startsAt?: string | null;
-            endsAt?: string | null;
-            usageLimit?: number | null;
-            perCustomerLimit?: number | null;
-            isActive?: boolean;
-        };
-        VoucherDto: {
-            id: string;
-            code: string;
-            initialValue: number;
-            balance: number;
-            customerId: string | null;
-            /** Format: date-time */
-            expiresOn: string | null;
-            isActive: boolean;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        VoucherPageDto: {
-            data: components["schemas"]["VoucherDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        VoucherSaleDto: {
-            /** @description Made on the device; resending is safe */
-            clientId: string;
-            paymentMethodId: string;
-            reference?: string;
-        };
-        SellVoucherDto: {
-            /** @description Generated when left out */
-            code?: string;
-            /** @description Paisa */
-            value: number;
-            customerId?: string;
-            /** @example 2027-12-31 */
-            expiresOn?: string;
-            sale: components["schemas"]["VoucherSaleDto"];
-        };
-        UpdateVoucherDto: {
-            isActive?: boolean;
-            expiresOn?: string | null;
-        };
-        ProgramDto: {
-            isActive: boolean;
-            pointsPer100: number;
-            pointValuePaisa: number;
-            minRedeemPoints: number;
-            pointsExpireDays: number | null;
-        };
-        SaveProgramDto: {
-            isActive?: boolean;
-            /** @description Points earned per Rs 100 billed */
-            pointsPer100?: number;
-            /** @description What one point is worth, paisa */
-            pointValuePaisa?: number;
-            minRedeemPoints?: number;
-            pointsExpireDays?: number | null;
-        };
-        TierDto: {
-            id: string;
-            name: string;
-            minPoints: number;
-            earnBonusBp: number;
-        };
-        CreateTierDto: {
-            /** @example Gold */
-            name: string;
-            /** @description Lifetime points to reach the tier */
-            minPoints: number;
-            /** @description Extra earning, basis points */
-            earnBonusBp?: number;
-        };
-        UpdateTierDto: {
-            /** @example Gold */
-            name?: string;
-            /** @description Lifetime points to reach the tier */
-            minPoints?: number;
-            /** @description Extra earning, basis points */
-            earnBonusBp?: number;
-        };
-        LoyaltyTxnDto: {
-            id: string;
-            /** @enum {string} */
-            type: "EARN" | "REDEEM" | "EXPIRE" | "ADJUST";
-            points: number;
-            billId: string | null;
-            note: string | null;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        CustomerLoyaltyDto: {
-            points: number;
-            tier: components["schemas"]["TierDto"] | null;
-            transactions: components["schemas"]["LoyaltyTxnDto"][];
-        };
-        AdjustPointsDto: {
-            /** @description Positive adds, negative removes */
-            points: number;
-            note: string;
-        };
-        /** @enum {string} */
-        MealPlan: "EP" | "CP" | "MAP" | "AP";
-        RoomGuestDto: {
-            folioId: string;
-            /** @example 204 */
-            room: string;
-            guest: string;
-            /** @description How many sleep in the room */
-            guests: number;
-            mealPlan: components["schemas"]["MealPlan"];
-            /** @description Paisa on the room so far */
-            due: number;
-            /** @description Pay the bill with this method and the folio */
-            paymentMethodId: string;
-        };
         PurchaseStatsDto: {
             /** @description Bills dated in the window, paisa */
             spent: number;
@@ -15908,17 +17431,6 @@ export interface components {
             /** @description Orders at this branch still waiting for goods */
             openOrders: number;
             windowDays: number;
-        };
-        AgingBucketsDto: {
-            /** @description Not due yet */
-            current: number;
-            days1to30: number;
-            days31to60: number;
-            days61to90: number;
-            over90: number;
-            /** @description Everything late */
-            overdue: number;
-            total: number;
         };
         SupplierAgingRowDto: {
             /** @description Not due yet */
@@ -16605,99 +18117,6 @@ export interface components {
             /** @description Waiting-list numbers whose table is ready */
             tables: number[];
         };
-        KotLineDto: {
-            id: string;
-            name: string;
-            nameNe?: string | null;
-            quantity: number;
-            note?: string | null;
-            course: number;
-            /** @enum {string} */
-            status: "PENDING" | "HELD" | "SENT" | "PREPARING" | "READY" | "SERVED" | "CANCELLED";
-            addons: string[];
-            /** @description The combo this dish belongs to */
-            combo?: string | null;
-        };
-        KotDto: {
-            id: string;
-            /** @description Daily ticket number */
-            number: number;
-            orderId: string;
-            orderNumber: number;
-            /** @enum {string} */
-            orderType: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
-            tables: string[];
-            orderNote?: string | null;
-            /**
-             * Format: date-time
-             * @description When an online customer wants the food
-             */
-            wantedFor?: string | null;
-            /** @description Delivery partner the order came through */
-            partner?: string | null;
-            stationId?: string | null;
-            /** @enum {string} */
-            status: "OPEN" | "DONE" | "CANCELLED";
-            printCount: number;
-            /** Format: date-time */
-            createdAt: string;
-            /** Format: date-time */
-            bumpedAt?: string | null;
-            items: components["schemas"]["KotLineDto"][];
-        };
-        LineStatusDto: {
-            /** @enum {string} */
-            status: "PREPARING" | "READY" | "SERVED";
-        };
-        FireDto: {
-            /** @description Fire held lines of this course too */
-            course?: number;
-        };
-        FeedbackCustomerDto: {
-            id: string;
-            name: string;
-            phone?: string | null;
-        };
-        FeedbackDto: {
-            id: string;
-            rating: number;
-            comment?: string | null;
-            /** Format: date-time */
-            createdAt: string;
-            orderNumber: number;
-            tables: string[];
-            billId?: string | null;
-            waiterName?: string | null;
-            customer?: components["schemas"]["FeedbackCustomerDto"] | null;
-            /** @description A low rating nobody followed up on yet */
-            isOpen: boolean;
-            /** Format: date-time */
-            resolvedAt?: string | null;
-            resolvedBy?: string | null;
-        };
-        FeedbackPageDto: {
-            data: components["schemas"]["FeedbackDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        RatingCountDto: {
-            rating: number;
-            count: number;
-        };
-        FeedbackSummaryDto: {
-            count: number;
-            /** @example 4.3 */
-            average?: number | null;
-            /** @description 5 down to 1 */
-            ratings: components["schemas"]["RatingCountDto"][];
-            /** @description Low ratings in the range nobody followed up */
-            open: number;
-            /** @description Dine-in orders billed in the range */
-            visits: number;
-        };
-        ResolveFeedbackDto: {
-            /** @description False puts it back on the list */
-            isResolved: boolean;
-        };
         DayShiftDto: {
             name: string;
             startsAtMinute: number;
@@ -17335,94 +18754,6 @@ export interface components {
             /** @description The payable total shown on the sheet, paisa */
             payable: number;
         };
-        GuestPlaceDto: {
-            business: string;
-            logoUrl?: string | null;
-            branch: string;
-            table: string;
-        };
-        GuestImageDto: {
-            fileId: string;
-            url: string;
-        };
-        GuestTableDto: {
-            place: components["schemas"]["GuestPlaceDto"];
-            /** @enum {string} */
-            ordering: "MENU_ONLY" | "APPROVAL" | "AUTO";
-            /** @description False in menu-only mode and once the business day closes */
-            isTakingOrders: boolean;
-            menu: components["schemas"]["PosMenuDto"];
-            images: components["schemas"]["GuestImageDto"][];
-        };
-        GuestOrderLineDto: {
-            id: string;
-            name: string;
-            nameNe?: string | null;
-            quantity: number;
-            addons: string[];
-            note?: string | null;
-            /** @description Paisa, add-ons included */
-            lineTotal: number;
-            /** @enum {string} */
-            status: "PENDING" | "HELD" | "SENT" | "PREPARING" | "READY" | "SERVED" | "CANCELLED";
-        };
-        GuestOrderDto: {
-            number: number;
-            /** @enum {string} */
-            status: "PENDING_APPROVAL" | "OPEN" | "BILLED" | "CLOSED" | "CANCELLED";
-            /** @description Paisa, before tax and service charge */
-            subtotal: number;
-            items: components["schemas"]["GuestOrderLineDto"][];
-        };
-        GuestCancelledDto: {
-            number: number;
-            reason?: string | null;
-        };
-        GuestStatusDto: {
-            order?: components["schemas"]["GuestOrderDto"] | null;
-            /** @description A QR order staff called off lately, while nothing is active */
-            cancelled?: components["schemas"]["GuestCancelledDto"] | null;
-            /** @description Open calls */
-            calls: ("WAITER" | "BILL")[];
-            /** @description The billed order this table may still rate */
-            rateOrderId?: string | null;
-        };
-        GuestLineDto: {
-            /** @description Made on the device; resending is safe */
-            clientId: string;
-            menuItemId: string;
-            variantId?: string;
-            quantity: number;
-            note?: string;
-            addons?: components["schemas"]["AddonPickDto"][];
-        };
-        PlaceGuestOrderDto: {
-            /** @description Made on the phone; resending is safe */
-            clientId: string;
-            items: components["schemas"]["GuestLineDto"][];
-        };
-        GuestCallDto: {
-            /** @enum {string} */
-            kind: "WAITER" | "BILL";
-        };
-        GiveFeedbackDto: {
-            /** @description rateOrderId from the table status */
-            orderId: string;
-            rating: number;
-            comment?: string;
-        };
-        RejectOrderDto: {
-            reason: string;
-        };
-        TableCallDto: {
-            id: string;
-            tableId: string;
-            tableName: string;
-            /** @enum {string} */
-            kind: "WAITER" | "BILL";
-            /** Format: date-time */
-            createdAt: string;
-        };
         PairKioskDto: {
             /** @example K7QM-3XRD */
             code: string;
@@ -17458,506 +18789,6 @@ export interface components {
         KioskOrderDto: {
             /** @description What the guest says at the counter */
             number: number;
-        };
-        OnlineSettingsDto: {
-            /** @description False until saved for the first time */
-            isSaved: boolean;
-            slug: string;
-            isTakeawayOn: boolean;
-            isDeliveryOn: boolean;
-            isBookingOn: boolean;
-            openDays: number[];
-            opensAtMinute: number;
-            closesAtMinute: number;
-            prepMinutes: number;
-            deliveryCharge: number;
-            minDeliveryOrder: number;
-            deliveryArea?: string | null;
-            maxBookingGuests: number;
-            notice?: string | null;
-        };
-        SaveOnlineSettingsDto: {
-            /**
-             * @description The end of the web address
-             * @example himalayan-cafe
-             */
-            slug: string;
-            isTakeawayOn: boolean;
-            isDeliveryOn: boolean;
-            isBookingOn: boolean;
-            /** @description 0 = Sunday */
-            openDays: number[];
-            opensAtMinute: number;
-            /** @description At or before opening: closes past midnight */
-            closesAtMinute: number;
-            prepMinutes: number;
-            /** @description Paisa */
-            deliveryCharge: number;
-            /** @description Paisa; 0 for none */
-            minDeliveryOrder: number;
-            deliveryArea?: string | null;
-            maxBookingGuests: number;
-            notice?: string | null;
-        };
-        OnlineStatusDto: {
-            /** @description Takeaway or delivery is offered online */
-            isTakingOrders: boolean;
-            /** Format: date-time */
-            pausedUntil?: string | null;
-        };
-        PauseOnlineOrdersDto: {
-            /** @description 0 starts taking orders again */
-            minutes: number;
-        };
-        ShopPlaceDto: {
-            slug: string;
-            business: string;
-            branch: string;
-            logoUrl?: string | null;
-            address?: string | null;
-            phone?: string | null;
-        };
-        ShopHoursDto: {
-            /** @description 0 = Sunday */
-            openDays: number[];
-            opensAtMinute: number;
-            closesAtMinute: number;
-        };
-        ShopDto: {
-            place: components["schemas"]["ShopPlaceDto"];
-            types: ("TAKEAWAY" | "DELIVERY")[];
-            /** @enum {string} */
-            menuFor: "TAKEAWAY" | "DELIVERY";
-            isBookingOn: boolean;
-            /** @description Hotel rooms can be booked */
-            hasRooms: boolean;
-            /** @description False for a hotel that sells no food */
-            hasMenu: boolean;
-            /**
-             * @description Whether orders are taken now; bookings do not depend on it
-             * @enum {string}
-             */
-            state: "OPEN" | "CLOSED" | "PAUSED";
-            /** Format: date-time */
-            closesAt?: string | null;
-            hours: components["schemas"]["ShopHoursDto"];
-            prepMinutes: number;
-            deliveryCharge: number;
-            minDeliveryOrder: number;
-            deliveryArea?: string | null;
-            maxBookingGuests: number;
-            notice?: string | null;
-            /** @description VAT added on top of the prices, in basis points; 0 if none */
-            addedVatBp: number;
-            menu: components["schemas"]["PosMenuDto"];
-            images: components["schemas"]["GuestImageDto"][];
-        };
-        PlaceOnlineOrderDto: {
-            /** @description Made on the phone; resending is safe */
-            clientId: string;
-            items: components["schemas"]["GuestLineDto"][];
-            /** @enum {string} */
-            type: "TAKEAWAY" | "DELIVERY";
-            /** @example Sita Sharma */
-            name: string;
-            /** @example 9841000000 */
-            phone: string;
-            /** @description Needed for delivery */
-            address?: string;
-            /**
-             * Format: date-time
-             * @description Later today; as soon as possible if left out
-             */
-            wantedFor?: string;
-            note?: string;
-        };
-        FollowLinkDto: {
-            /** @description The secret part of the link to follow it */
-            token: string;
-        };
-        PlaceBookingDto: {
-            /** @description Made on the phone; resending is safe */
-            clientId: string;
-            /** @example Sita Sharma */
-            name: string;
-            /** @example 9841000000 */
-            phone: string;
-            guests: number;
-            /** Format: date-time */
-            reservedFor: string;
-            note?: string;
-        };
-        OnlineOrderDto: {
-            place: components["schemas"]["ShopPlaceDto"];
-            number: number;
-            /** @enum {string} */
-            type: "TAKEAWAY" | "DELIVERY";
-            /** @enum {string} */
-            stage: "WAITING" | "PREPARING" | "READY" | "ON_THE_WAY" | "DONE" | "NOT_DELIVERED" | "CANCELLED";
-            /** @description Why the café called it off */
-            reason?: string | null;
-            /** @description Only until the café answers */
-            canCancel: boolean;
-            name: string;
-            address?: string | null;
-            /** Format: date-time */
-            wantedFor?: string | null;
-            /** Format: date-time */
-            placedAt: string;
-            subtotal: number;
-            deliveryCharge: number;
-            /** @description What the customer pays, tax included; empty once cancelled */
-            total?: number | null;
-            items: components["schemas"]["GuestOrderLineDto"][];
-        };
-        OnlineBookingDto: {
-            place: components["schemas"]["ShopPlaceDto"];
-            /** @enum {string} */
-            status: "BOOKED" | "CONFIRMED" | "SEATED" | "COMPLETED" | "CANCELLED" | "NO_SHOW";
-            /** @description Why the café called it off */
-            reason?: string | null;
-            canCancel: boolean;
-            name: string;
-            guests: number;
-            /** Format: date-time */
-            reservedFor: string;
-            note?: string | null;
-        };
-        BillLineDto: {
-            orderItemId: string;
-            quantity: number;
-        };
-        DiscountInputDto: {
-            /** @enum {string} */
-            type: "PERCENT" | "AMOUNT";
-            /** @description Basis points for PERCENT, paisa for AMOUNT */
-            value: number;
-            reason?: string;
-        };
-        LineDiscountDto: {
-            /** @enum {string} */
-            type: "PERCENT" | "AMOUNT";
-            /** @description Basis points for PERCENT, paisa for AMOUNT */
-            value: number;
-            reason?: string;
-            orderItemId: string;
-        };
-        BillPreviewDto: {
-            /** @description Split bill; default everything left */
-            items?: components["schemas"]["BillLineDto"][];
-            discount?: components["schemas"]["DiscountInputDto"];
-            lineDiscounts?: components["schemas"]["LineDiscountDto"][];
-            /** @example DASHAIN25 */
-            couponCode?: string;
-            /** @description Loyalty points to spend */
-            redeemPoints?: number;
-            /** @description Defaults to the order customer */
-            customerId?: string;
-        };
-        BillItemDto: {
-            id?: string | null;
-            orderItemId?: string | null;
-            name: string;
-            quantity: number;
-            unitPrice: number;
-            discount: number;
-            /** @description After discounts, before service charge and VAT */
-            amount: number;
-            serviceCharge: number;
-            vatAmount: number;
-            /** @enum {string} */
-            taxClass: "STANDARD" | "EXEMPT";
-            isComplimentary: boolean;
-        };
-        AppliedDiscountDto: {
-            /** @enum {string} */
-            source: "MANUAL" | "PROMOTION" | "COUPON" | "LOYALTY" | "MEMBERSHIP";
-            reason?: string | null;
-            amount: number;
-        };
-        BillPreviewResultDto: {
-            subtotal: number;
-            discountTotal: number;
-            serviceCharge: number;
-            taxableAmount: number;
-            exemptAmount: number;
-            vatAmount: number;
-            /**
-             * @description Basis points used on this bill
-             * @example 1300
-             */
-            vatRateBp: number;
-            deliveryCharge: number;
-            roundingAdjustment: number;
-            total: number;
-            /** @enum {string} */
-            invoiceType: "TAX_INVOICE" | "ABBREVIATED_INVOICE";
-            /** @description Nothing left to bill on the order after this */
-            settlesOrder: boolean;
-            items: components["schemas"]["BillItemDto"][];
-            discounts: components["schemas"]["AppliedDiscountDto"][];
-        };
-        BuyerDto: {
-            name?: string;
-            /** @example 601234567 */
-            pan?: string;
-            address?: string;
-            phone?: string;
-        };
-        OfflineBillDto: {
-            /**
-             * @description Number the device printed
-             * @example C1-7
-             */
-            number: string;
-            /** @description When the device printed it */
-            issuedAt: string;
-            /** @description Total the device printed, in paisa */
-            total?: number;
-        };
-        IssueBillDto: {
-            /** @description Split bill; default everything left */
-            items?: components["schemas"]["BillLineDto"][];
-            discount?: components["schemas"]["DiscountInputDto"];
-            lineDiscounts?: components["schemas"]["LineDiscountDto"][];
-            /** @example DASHAIN25 */
-            couponCode?: string;
-            /** @description Loyalty points to spend */
-            redeemPoints?: number;
-            /** @description Defaults to the order customer */
-            customerId?: string;
-            /** @description Made on the device; resending is safe */
-            clientId: string;
-            orderId: string;
-            buyer?: components["schemas"]["BuyerDto"];
-            /** @description Only for bills a device issued offline, sent through sync */
-            offline?: components["schemas"]["OfflineBillDto"];
-        };
-        BillStayDto: {
-            folioId: string;
-            folioNumber: number;
-            stayId?: string | null;
-            room?: string | null;
-        };
-        BillDto: {
-            subtotal: number;
-            discountTotal: number;
-            serviceCharge: number;
-            taxableAmount: number;
-            exemptAmount: number;
-            vatAmount: number;
-            /**
-             * @description Basis points used on this bill
-             * @example 1300
-             */
-            vatRateBp: number;
-            deliveryCharge: number;
-            roundingAdjustment: number;
-            total: number;
-            /** @enum {string} */
-            invoiceType: "TAX_INVOICE" | "ABBREVIATED_INVOICE";
-            /** @description Nothing left to bill on the order after this */
-            settlesOrder: boolean;
-            items: components["schemas"]["BillItemDto"][];
-            discounts: components["schemas"]["AppliedDiscountDto"][];
-            id: string;
-            clientId: string;
-            /** @example 2083/84 */
-            fiscalYear: string;
-            number: string;
-            orderId?: string | null;
-            /** @description The hotel guest it is for, instead of an order */
-            stay?: components["schemas"]["BillStayDto"] | null;
-            customerId?: string | null;
-            buyerName?: string | null;
-            buyerPan?: string | null;
-            buyerAddress?: string | null;
-            buyerPhone?: string | null;
-            paidAmount: number;
-            /** @enum {string} */
-            paymentStatus: "UNPAID" | "PARTIAL" | "PAID";
-            /** @enum {string} */
-            status: "ISSUED" | "CANCELLED";
-            cashierId: string;
-            cashierName?: string | null;
-            orderNumber?: number | null;
-            /** @enum {string|null} */
-            orderType?: "DINE_IN" | "TAKEAWAY" | "DELIVERY" | null;
-            /** @description Table names, when dine-in */
-            tables: string[];
-            /** @description Paisa taken back by credit notes so far */
-            creditedTotal: number;
-            businessDate: string;
-            /** Format: date-time */
-            issuedAt: string;
-            printCount: number;
-        };
-        BillPageDto: {
-            data: components["schemas"]["BillDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        BillStatsDto: {
-            /** @description Bills issued in the range, cancelled ones too */
-            count: number;
-            /** @description Total of bills still standing, in paisa */
-            sales: number;
-            vat: number;
-            /** @description Still owed on standing bills, in paisa */
-            unpaid: number;
-            unpaidCount: number;
-            /** @description Credit notes raised on these bills, in paisa */
-            credited: number;
-            cancelledCount: number;
-        };
-        RefundLineDto: {
-            id: string;
-            amount: number;
-            methodName: string;
-            /** @enum {string} */
-            methodType: "CASH" | "CARD" | "BANK" | "FONEPAY" | "ESEWA" | "KHALTI" | "CUSTOMER_CREDIT" | "GIFT_VOUCHER" | "ROOM" | "DEPOSIT" | "OTHER";
-            reference?: string | null;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        CreditNoteDto: {
-            id: string;
-            number: string;
-            billId: string;
-            reason: string;
-            subtotal: number;
-            vatAmount: number;
-            total: number;
-            isFullCancel: boolean;
-            /** Format: date-time */
-            issuedAt: string;
-            /** @description Paisa already given back on this note */
-            refunded: number;
-            /** @description Paisa that can still be given back: capped by what was paid */
-            refundable: number;
-            refunds: components["schemas"]["RefundLineDto"][];
-        };
-        CreditLineDto: {
-            billItemId: string;
-            quantity: number;
-            /** @description Put the stock back */
-            returnToStock?: boolean;
-        };
-        CreditNoteInputDto: {
-            clientId: string;
-            /** @example Wrong buyer PAN */
-            reason: string;
-            /** @description Omit to cancel the whole bill */
-            items?: components["schemas"]["CreditLineDto"][];
-        };
-        TicketSellerDto: {
-            name?: string | null;
-            pan?: string | null;
-            address?: string | null;
-            phone?: string | null;
-            branch: string;
-        };
-        TicketReferenceDto: {
-            billNumber: string;
-            billDateAd: string;
-            billDateBs: string;
-            reason: string;
-        };
-        TicketPartyDto: {
-            name?: string | null;
-            pan?: string | null;
-            address?: string | null;
-            phone?: string | null;
-        };
-        TicketLineDto: {
-            name: string;
-            quantity: number;
-            unitPrice: number;
-            discount: number;
-            amount: number;
-        };
-        TicketTotalsDto: {
-            subtotal: number;
-            discount: number;
-            serviceCharge: number;
-            taxable: number;
-            exempt: number;
-            vat: number;
-            /**
-             * @description Basis points, for the label
-             * @example 1300
-             */
-            vatRateBp: number;
-            delivery: number;
-            rounding: number;
-            total: number;
-        };
-        TicketPaymentDto: {
-            method: string;
-            amount: number;
-            /**
-             * @description The hotel room it was put on; the guest signs for it
-             * @example 204, Emma Wilson
-             */
-            room?: string | null;
-        };
-        PrintedTicketDto: {
-            /** @enum {string} */
-            kind: "BILL" | "CREDIT_NOTE";
-            /** @example TAX INVOICE */
-            heading: string;
-            copyLabel?: string | null;
-            seller: components["schemas"]["TicketSellerDto"];
-            header?: string | null;
-            footer?: string | null;
-            language: string;
-            paperWidthMm: number;
-            number: string;
-            fiscalYear: string;
-            dateAd: string;
-            dateBs: string;
-            reference?: components["schemas"]["TicketReferenceDto"] | null;
-            buyer: components["schemas"]["TicketPartyDto"];
-            items: components["schemas"]["TicketLineDto"][];
-            totals: components["schemas"]["TicketTotalsDto"];
-            /** @example Rupees One Hundred Only */
-            totalInWords: string;
-            payments: components["schemas"]["TicketPaymentDto"][];
-            cashier?: string | null;
-            printedBy: string;
-            printedAt: string;
-            /** @description True when a print bridge printer took the job; else the device prints it */
-            queued: boolean;
-        };
-        NotificationDto: {
-            /** @example stock.low */
-            type: string;
-            id: string;
-            title: string;
-            body: string;
-            data: {
-                [key: string]: unknown;
-            } | null;
-            /** Format: date-time */
-            readAt: string | null;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        NotificationPageDto: {
-            data: components["schemas"]["NotificationDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        UnreadCountDto: {
-            unread: number;
-        };
-        RegisterPhoneDto: {
-            /** @description The Firebase token of this phone */
-            token: string;
-            /** @description What this phone should not be told while the app is closed */
-            muted?: ("tables" | "food" | "kitchen" | "online" | "money" | "stock" | "hotel" | "other")[];
-        };
-        PhoneDto: {
-            /** @description The Firebase token of this phone */
-            token: string;
         };
         WebsiteContentDto: {
             /** @example #145a5e */
@@ -19985,328 +20816,6 @@ export interface components {
             isAskable?: boolean;
             isActive?: boolean;
         };
-        CustomerStatsDto: {
-            total: number;
-            /** @description Added in the window */
-            added: number;
-            /** @description Customers with money owing */
-            owing: number;
-            /** @description What customers owe on credit, paisa */
-            owed: number;
-            /** @description Loyalty points not yet redeemed */
-            points: number;
-            windowDays: number;
-        };
-        AgingRowDto: {
-            /** @description Not due yet */
-            current: number;
-            days1to30: number;
-            days31to60: number;
-            days61to90: number;
-            over90: number;
-            /** @description Everything late */
-            overdue: number;
-            total: number;
-            customerId: string;
-            name: string;
-            phone: string | null;
-            creditLimit: number;
-            /** @description The customer’s own terms, else the business’s */
-            creditDays: number;
-            /** @description The oldest due not paid */
-            oldestDueOn: string;
-            /** @description Days the oldest due is late; 0 if not due */
-            daysLate: number;
-        };
-        AgingDto: {
-            date: string;
-            /** @description All matching customers */
-            totals: components["schemas"]["AgingBucketsDto"];
-            data: components["schemas"]["AgingRowDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        AddressDto: {
-            /** @example Home */
-            label: string;
-            address: string;
-            landmark?: string;
-            latitude?: number;
-            longitude?: number;
-            isDefault?: boolean;
-        };
-        CustomerDto: {
-            id: string;
-            name: string;
-            phone?: string | null;
-            email?: string | null;
-            panNumber?: string | null;
-            birthday?: string | null;
-            note?: string | null;
-            creditLimit: number;
-            creditDays: number | null;
-            wantsOffers: boolean;
-            /** @description Paisa owed; negative = in credit */
-            balance: number;
-            loyaltyPoints: number;
-            loyaltyTierId?: string | null;
-            addresses: components["schemas"]["AddressDto"][];
-            /** Format: date-time */
-            createdAt: string;
-        };
-        CustomerPageDto: {
-            data: components["schemas"]["CustomerDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        CreateCustomerDto: {
-            /** @example Sita Sharma */
-            name: string;
-            /** @example 9841000000 */
-            phone?: string;
-            email?: string;
-            panNumber?: string;
-            /** Format: date-time */
-            birthday?: string;
-            note?: string;
-            /** @description Paisa the customer may owe */
-            creditLimit?: number;
-            /** @description Days to pay; null follows the business terms */
-            creditDays?: number | null;
-            /** @description Off: left out of campaigns */
-            wantsOffers?: boolean;
-            /** @description Replaces the saved addresses */
-            addresses?: components["schemas"]["AddressDto"][];
-            /** @description Paisa already owed, carried over */
-            openingBalance?: number;
-        };
-        UpdateCustomerDto: {
-            /** @example Sita Sharma */
-            name?: string;
-            /** @description Paisa the customer may owe */
-            creditLimit?: number;
-            /** @description Days to pay; null follows the business terms */
-            creditDays?: number | null;
-            /** @description Off: left out of campaigns */
-            wantsOffers?: boolean;
-            /** @description Replaces the saved addresses */
-            addresses?: components["schemas"]["AddressDto"][];
-            phone?: string | null;
-            email?: string | null;
-            panNumber?: string | null;
-            /** Format: date-time */
-            birthday?: string | null;
-            note?: string | null;
-        };
-        LedgerEntryDto: {
-            id: string;
-            /** @enum {string} */
-            type: "OPENING" | "SALE" | "PAYMENT" | "ADJUSTMENT";
-            amount: number;
-            /** @description Owed after this entry */
-            balanceAfter: number;
-            billId?: string | null;
-            /** @example THM-0042 */
-            billNumber?: string | null;
-            paymentId?: string | null;
-            note?: string | null;
-            /** @description When a charge falls due */
-            dueOn: string | null;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        SettleCreditDto: {
-            clientId: string;
-            paymentMethodId: string;
-            amount: number;
-            reference?: string;
-        };
-        AdjustBalanceDto: {
-            /** @description Positive adds to what they owe; negative writes off */
-            amount: number;
-            /** @example Write-off approved by owner */
-            reason: string;
-        };
-        QrSettingsDto: {
-            isEnabled: boolean;
-            isTest: boolean;
-            merchantCode: string | null;
-            username: string | null;
-            hasPassword: boolean;
-            hasSecretKey: boolean;
-            paymentMethodId: string | null;
-        };
-        SaveQrSettingsDto: {
-            /** @description Show an automatic QR at the till */
-            isEnabled: boolean;
-            /** @description On Fonepay's test server; no real money moves */
-            isTest: boolean;
-            /** @example NBQM */
-            merchantCode: string;
-            username: string;
-            /** @description Leave out to keep the saved one */
-            password?: string;
-            /** @description Leave out to keep the saved one */
-            secretKey?: string;
-            /** @description Payments are recorded under this method */
-            paymentMethodId: string;
-            /** @description Needed after CODE_REQUIRED, when someone with sign-in codes changes where the money goes */
-            code?: string;
-        };
-        QrConnectionDto: {
-            /** @description Fonepay accepted the saved details */
-            isWorking: boolean;
-        };
-        QrMethodDto: {
-            paymentMethodId: string;
-            isTest: boolean;
-        };
-        QrPaymentDto: {
-            id: string;
-            /** @enum {string} */
-            provider: "FONEPAY" | "ESEWA" | "KHALTI";
-            isTest: boolean;
-            billId: string | null;
-            billNumber: string | null;
-            /** @description What the guest pays, tip included */
-            amount: number;
-            tip: number;
-            /** @description What was paid, when Fonepay says so */
-            paidAmount: number | null;
-            /** @enum {string} */
-            status: "INITIATED" | "SUCCESS" | "FAILED" | "EXPIRED" | "CANCELLED" | "NEEDS_REVIEW";
-            /** @enum {string|null} */
-            reviewReason: "BILL_SETTLED" | "AMOUNT_DIFFERS" | "NOT_RECORDED" | "UNCONFIRMED" | null;
-            /** @description Text to draw as a QR; only while it can be paid */
-            qrPayload: string | null;
-            /** @description Fonepay number */
-            providerRef: string | null;
-            startedByName: string | null;
-            /** Format: date-time */
-            createdAt: string;
-            /** Format: date-time */
-            expiresAt: string;
-            /** @description Seconds left, by the server clock */
-            secondsLeft: number;
-            /** Format: date-time */
-            scannedAt: string | null;
-            /** Format: date-time */
-            paidAt: string | null;
-            /** Format: date-time */
-            resolvedAt: string | null;
-            resolutionNote: string | null;
-        };
-        QrPaymentPageDto: {
-            data: components["schemas"]["QrPaymentDto"][];
-            meta: components["schemas"]["PageMetaDto"];
-        };
-        QrPaymentStatsDto: {
-            /** @description Paisa recorded on bills */
-            received: number;
-            receivedCount: number;
-            /** @description QRs that ended without a payment */
-            unpaidCount: number;
-            /** @description Still to be looked at, on any day */
-            reviewCount: number;
-        };
-        StartQrPaymentDto: {
-            /** @description Made on the device; resending is safe */
-            clientId: string;
-            billId: string;
-            /** @description Paisa, up to what is left on the bill */
-            amount: number;
-            /** @description Paisa for the staff, on top of amount */
-            tip?: number;
-        };
-        ResolveQrPaymentDto: {
-            /**
-             * @description RECORD puts the money on the bill; HANDLED notes it was dealt with elsewhere
-             * @enum {string}
-             */
-            action: "RECORD" | "HANDLED";
-            /** @description Required for HANDLED */
-            note?: string;
-        };
-        MenuRowDto: {
-            /** @example Masala tea */
-            name: string;
-            nameNe?: string | null;
-            /** @example T01 */
-            code?: string | null;
-            barcode?: string | null;
-            description?: string | null;
-            /** @description Paisa */
-            basePrice: number;
-            /** @enum {string} */
-            taxClass?: "STANDARD" | "EXEMPT";
-            /** @enum {string|null} */
-            dietType?: "VEG" | "NON_VEG" | "EGG" | "VEGAN" | null;
-            variants?: components["schemas"]["VariantInputDto"][];
-            /**
-             * @description Added if it is new
-             * @example Hot drinks
-             */
-            category: string;
-        };
-        ImportMenuDto: {
-            /** @description Say what would happen without saving */
-            isCheck: boolean;
-            rows: components["schemas"]["MenuRowDto"][];
-        };
-        ImportProblemDto: {
-            /** @description Place in the rows sent, from 0 */
-            index: number;
-            /** @enum {string} */
-            code: "CODE_TAKEN";
-        };
-        ImportResultDto: {
-            /** @description Rows added, or that would be */
-            added: number;
-            /** @description Rows already here, from 0 */
-            existing: number[];
-            problems: components["schemas"]["ImportProblemDto"][];
-            newCategories: string[];
-            newUnits: string[];
-        };
-        StockRowDto: {
-            /** @example Chicken */
-            name: string;
-            code?: string;
-            /** @description Warn below this, thousandths */
-            reorderLevel?: number;
-            /**
-             * @description Added if new
-             * @example Vegetables
-             */
-            category?: string;
-            /**
-             * @description Added if it is new
-             * @example kg
-             */
-            unit: string;
-        };
-        ImportStockDto: {
-            /** @description Say what would happen without saving */
-            isCheck: boolean;
-            rows: components["schemas"]["StockRowDto"][];
-        };
-        CustomerRowDto: {
-            /** @example Sita Sharma */
-            name: string;
-            /** @example 9841000000 */
-            phone?: string;
-            email?: string;
-            panNumber?: string;
-            note?: string;
-            /** @description Paisa the customer may owe */
-            creditLimit?: number;
-            /** @description Off: left out of campaigns */
-            wantsOffers?: boolean;
-            address?: string;
-        };
-        ImportCustomersDto: {
-            /** @description Say what would happen without saving */
-            isCheck: boolean;
-            rows: components["schemas"]["CustomerRowDto"][];
-        };
         ShelfStoreDto: {
             id: string;
             name: string;
@@ -21300,36 +21809,6 @@ export interface components {
             /** @enum {string} */
             status: "PROCESSED" | "FAILED";
             results: components["schemas"]["SyncItemResultDto"][];
-        };
-        CbmsSettingsDto: {
-            enabled: boolean;
-            username: string | null;
-            hasPassword: boolean;
-        };
-        SaveCbmsSettingsDto: {
-            enabled: boolean;
-            username?: string;
-            /** @description Leave out to keep the saved one */
-            password?: string;
-        };
-        CbmsAttemptDto: {
-            id: string;
-            billId: string | null;
-            creditNoteId: string | null;
-            attempt: number;
-            statusCode: number | null;
-            isSuccess: boolean;
-            /** @description What IRD answered, as sent */
-            responseBody: Record<string, never>;
-            /** Format: date-time */
-            createdAt: string;
-        };
-        CbmsStatusDto: {
-            pending: number;
-            failed: number;
-            synced: number;
-            /** @description Latest attempts, newest first */
-            recent: components["schemas"]["CbmsAttemptDto"][];
         };
         PlanDto: {
             id: string;
@@ -22801,7 +23280,7 @@ export interface operations {
                 search?: string;
                 adminId?: string;
                 businessId?: string;
-                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "subscription_offer" | "setting" | "legal_rate" | "starter_list" | "message" | "product" | "help" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "subscription_offer" | "setting" | "service" | "legal_rate" | "starter_list" | "message" | "product" | "help" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
                 /** @description First day */
                 from?: string;
                 /** @description Last day */
@@ -22819,6 +23298,5842 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["PlatformLogPageDto"];
+                };
+            };
+        };
+    };
+    PlatformServicesController_all: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceDto"][];
+                };
+            };
+        };
+    };
+    PlatformServicesController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                service: "company" | "email" | "push" | "payee" | "storage" | "domains" | "alerts" | "advanced";
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveServiceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceDto"];
+                };
+            };
+        };
+    };
+    PlatformServicesController_test: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                service: "company" | "email" | "push" | "payee" | "storage" | "domains" | "alerts" | "advanced";
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceDto"];
+                };
+            };
+        };
+    };
+    PlatformServicesController_useFile: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                service: "company" | "email" | "push" | "payee" | "storage" | "domains" | "alerts" | "advanced";
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ServiceCodeDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceDto"];
+                };
+            };
+        };
+    };
+    MailAccountController_view: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceDto"];
+                };
+            };
+        };
+    };
+    MailAccountController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveServiceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceDto"];
+                };
+            };
+        };
+    };
+    MailAccountController_test: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceDto"];
+                };
+            };
+        };
+    };
+    MailAccountController_clear: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ServiceCodeDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceDto"];
+                };
+            };
+        };
+    };
+    NotificationsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                unread?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotificationPageDto"];
+                };
+            };
+        };
+    };
+    NotificationsController_unread: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnreadCountDto"];
+                };
+            };
+        };
+    };
+    NotificationsController_readAll: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnreadCountDto"];
+                };
+            };
+        };
+    };
+    NotificationsController_registerPhone: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RegisterPhoneDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    NotificationsController_removePhone: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PhoneDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    NotificationsController_read: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnreadCountDto"];
+                };
+            };
+        };
+    };
+    ClientSetupController_view: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ClientSetupDto"];
+                };
+            };
+        };
+    };
+    ClientSetupController_branch: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetupBranchDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupPartDto"];
+                };
+            };
+        };
+    };
+    ClientSetupController_tax: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetupTaxDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupPartDto"];
+                };
+            };
+        };
+    };
+    ClientSetupController_logo: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetupLogoDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupPartDto"];
+                };
+            };
+        };
+    };
+    ClientSetupController_payments: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetupPaymentsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupPartDto"];
+                };
+            };
+        };
+    };
+    ClientSetupController_website: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetupWebsiteDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupPartDto"];
+                };
+            };
+        };
+    };
+    ClientSetupController_roles: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetupRolesDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupPartDto"];
+                };
+            };
+        };
+    };
+    ClientKeysController_fonepay: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetupFonepayDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupPartDto"];
+                };
+            };
+        };
+    };
+    ClientKeysController_ird: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SetupIrdDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupPartDto"];
+                };
+            };
+        };
+    };
+    ClientKeysController_mail: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveServiceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupPartDto"];
+                };
+            };
+        };
+    };
+    ClientImportsController_menu: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ImportMenuDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ImportResultDto"];
+                };
+            };
+        };
+    };
+    ClientImportsController_stock: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ImportStockDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ImportResultDto"];
+                };
+            };
+        };
+    };
+    ClientImportsController_customers: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ImportCustomersDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ImportResultDto"];
+                };
+            };
+        };
+    };
+    SetupChoicesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SetupChoicesDto"];
+                };
+            };
+        };
+    };
+    BranchesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchDto"][];
+                };
+            };
+        };
+    };
+    BranchesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateBranchDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchDto"];
+                };
+            };
+        };
+    };
+    BranchesController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchDto"];
+                };
+            };
+        };
+    };
+    BranchesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    BranchesController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateBranchDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchDto"];
+                };
+            };
+        };
+    };
+    BusinessController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BusinessDto"];
+                };
+            };
+        };
+    };
+    BusinessController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateBusinessDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BusinessDto"];
+                };
+            };
+        };
+    };
+    CbmsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CbmsSettingsDto"];
+                };
+            };
+        };
+    };
+    CbmsController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveCbmsSettingsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CbmsSettingsDto"];
+                };
+            };
+        };
+    };
+    CbmsController_status: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CbmsStatusDto"];
+                };
+            };
+        };
+    };
+    CbmsController_retry: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CbmsStatusDto"];
+                };
+            };
+        };
+    };
+    ImportsController_importMenu: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ImportMenuDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ImportResultDto"];
+                };
+            };
+        };
+    };
+    ImportsController_importStock: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ImportStockDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ImportResultDto"];
+                };
+            };
+        };
+    };
+    ImportsController_importCustomers: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ImportCustomersDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ImportResultDto"];
+                };
+            };
+        };
+    };
+    CustomerStatsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerStatsDto"];
+                };
+            };
+        };
+    };
+    CustomerAgingController_get: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description At the end of this day; today */
+                date?: string;
+                /** @description Only those with a due paid late */
+                overdue?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AgingDto"];
+                };
+            };
+        };
+    };
+    CustomersController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description Only customers who owe money */
+                owing?: boolean;
+                /** @description Birthday today or within this many days; 0 is today only */
+                birthdayWithin?: number;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerPageDto"];
+                };
+            };
+        };
+    };
+    CustomersController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateCustomerDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
+    CustomersController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
+    CustomersController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    CustomersController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateCustomerDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
+    CustomersController_statement: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LedgerEntryDto"][];
+                };
+            };
+        };
+    };
+    CustomersController_settle: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SettleCreditDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
+    CustomersController_adjust: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AdjustBalanceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerDto"];
+                };
+            };
+        };
+    };
+    PaymentsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PaymentDto"][];
+                };
+            };
+        };
+    };
+    PaymentsController_take: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TakePaymentDto"];
+            };
+        };
+        responses: {
+            /** @description All payments on the bill */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PaymentDto"][];
+                };
+            };
+        };
+    };
+    PaymentsController_refund: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RefundDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RefundResultDto"];
+                };
+            };
+        };
+    };
+    ExpenseStatsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExpenseStatsDto"];
+                };
+            };
+        };
+    };
+    RepeatingExpensesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RepeatingExpenseDto"][];
+                };
+            };
+        };
+    };
+    RepeatingExpensesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveRepeatingExpenseDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RepeatingExpenseDto"];
+                };
+            };
+        };
+    };
+    RepeatingExpensesController_skip: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RepeatingDueDto"];
+            };
+        };
+        responses: {
+            /** @description Moves one on to its next date without an expense */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RepeatingExpenseDto"][];
+                };
+            };
+        };
+    };
+    RepeatingExpensesController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveRepeatingExpenseDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RepeatingExpenseDto"];
+                };
+            };
+        };
+    };
+    RepeatingExpensesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    CashController_current: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CashSessionDto"];
+                };
+            };
+        };
+    };
+    CashController_sessionList: {
+        parameters: {
+            query?: {
+                date?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CashSessionDto"][];
+                };
+            };
+        };
+    };
+    CashController_open: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OpenSessionDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CashSessionDto"];
+                };
+            };
+        };
+    };
+    CashController_session: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CashSessionDto"];
+                };
+            };
+        };
+    };
+    CashController_move: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CashMovementDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CashSessionDto"];
+                };
+            };
+        };
+    };
+    CashController_close: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CloseSessionDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CashSessionDto"];
+                };
+            };
+        };
+    };
+    CashController_categories: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExpenseCategoryDto"][];
+                };
+            };
+        };
+    };
+    CashController_createCategory: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveExpenseCategoryDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExpenseCategoryDto"];
+                };
+            };
+        };
+    };
+    CashController_renameCategory: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveExpenseCategoryDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExpenseCategoryDto"];
+                };
+            };
+        };
+    };
+    CashController_expenseList: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                from?: string;
+                to?: string;
+                categoryId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExpensePageDto"];
+                };
+            };
+        };
+    };
+    CashController_createExpense: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateExpenseDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExpenseDto"];
+                };
+            };
+        };
+    };
+    CashController_removeExpense: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    CashController_updateExpense: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateExpenseDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExpenseDto"];
+                };
+            };
+        };
+    };
+    CashController_preview: {
+        parameters: {
+            query?: {
+                /** @description Defaults to the current business day */
+                businessDate?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DayReportDto"];
+                };
+            };
+        };
+    };
+    CashController_history: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DayCloseDto"][];
+                };
+            };
+        };
+    };
+    CashController_closeDay: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DayQueryDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DayCloseDto"];
+                };
+            };
+        };
+    };
+    TdsRatesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TdsRateDto"][];
+                };
+            };
+        };
+    };
+    TdsRatesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveTdsRateDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TdsRateDto"];
+                };
+            };
+        };
+    };
+    TdsRatesController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveTdsRateDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TdsRateDto"];
+                };
+            };
+        };
+    };
+    ApprovalsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description The approved ones instead */
+                approved?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ApprovalPageDto"];
+                };
+            };
+        };
+    };
+    ApprovalsController_limits: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ApprovalLimitsViewDto"];
+                };
+            };
+        };
+    };
+    ApprovalsController_saveLimits: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ApprovalLimitsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ApprovalLimitsViewDto"];
+                };
+            };
+        };
+    };
+    ApprovalsController_approve: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ApproveDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    PickupController_waiting: {
+        parameters: {
+            query?: {
+                type?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Today's orders, paid or not, with food still to hand over */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"][];
+                };
+            };
+        };
+    };
+    PickupController_handOver: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    DeliveryController_board: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Unsettled deliveries, and paid ones still on the way */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"][];
+                };
+            };
+        };
+    };
+    DeliveryController_riders: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Staff who can deliver */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RiderDto"][];
+                };
+            };
+        };
+    };
+    DeliveryController_step: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DeliveryStepDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrdersController_list: {
+        parameters: {
+            query?: {
+                /** @description Default: open orders */
+                status?: "PENDING_APPROVAL" | "OPEN" | "BILLED" | "CLOSED" | "CANCELLED";
+                tableId?: string;
+                type?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+                /** @description Only the current business day */
+                today?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"][];
+                };
+            };
+        };
+    };
+    OrdersController_open: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["OpenOrderDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrdersController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrdersController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateOrderDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrdersController_tables: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TablesDto"];
+            };
+        };
+        responses: {
+            /** @description Move or merge tables */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrdersController_move: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["MoveLinesDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrdersController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelOrderDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrdersController_merge: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["MergeOrderDto"];
+            };
+        };
+        responses: {
+            /** @description The order it was merged into */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrderItemsController_add: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                orderId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddLinesDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrderItemsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                orderId: string;
+                itemId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateLineDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrderItemsController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                orderId: string;
+                itemId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelLineDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrderItemsController_complimentary: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                orderId: string;
+                itemId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ComplimentaryDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    CategoriesController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CategoryDto"][];
+                };
+            };
+        };
+    };
+    CategoriesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateCategoryDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CategoryDto"];
+                };
+            };
+        };
+    };
+    CategoriesController_reorder: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReorderDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    CategoriesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    CategoriesController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateCategoryDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CategoryDto"];
+                };
+            };
+        };
+    };
+    ItemsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                categoryId?: string;
+                isActive?: boolean;
+                isCombo?: boolean;
+                dietType?: "VEG" | "NON_VEG" | "EGG" | "VEGAN";
+                stationId?: string;
+                subMenuId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ItemPageDto"];
+                };
+            };
+        };
+    };
+    ItemsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveItemDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ItemDto"];
+                };
+            };
+        };
+    };
+    ItemsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ItemDto"];
+                };
+            };
+        };
+    };
+    ItemsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ItemsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateItemDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ItemDto"];
+                };
+            };
+        };
+    };
+    AddonGroupsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AddonGroupDto"][];
+                };
+            };
+        };
+    };
+    AddonGroupsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveAddonGroupDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AddonGroupDto"];
+                };
+            };
+        };
+    };
+    AddonGroupsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveAddonGroupDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AddonGroupDto"];
+                };
+            };
+        };
+    };
+    AddonGroupsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    NotePresetsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotePresetDto"][];
+                };
+            };
+        };
+    };
+    NotePresetsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveNotePresetDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotePresetDto"];
+                };
+            };
+        };
+    };
+    NotePresetsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    NotePresetsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateNotePresetDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotePresetDto"];
+                };
+            };
+        };
+    };
+    BranchItemsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchItemStateDto"][];
+                };
+            };
+        };
+    };
+    BranchItemsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                itemId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["BranchItemDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchItemStateDto"];
+                };
+            };
+        };
+    };
+    BranchItemsController_soldOut: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                itemId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SoldOutDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchItemStateDto"];
+                };
+            };
+        };
+    };
+    BranchItemsController_left: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                itemId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PortionsLeftDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BranchItemStateDto"];
+                };
+            };
+        };
+    };
+    PriceListsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceListDto"][];
+                };
+            };
+        };
+    };
+    PriceListsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreatePriceListDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceListDto"];
+                };
+            };
+        };
+    };
+    PriceListsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    PriceListsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdatePriceListDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceListDto"];
+                };
+            };
+        };
+    };
+    PriceListsController_setItems: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PriceListItemsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PriceListDto"];
+                };
+            };
+        };
+    };
+    PosMenuController_get: {
+        parameters: {
+            query?: {
+                orderType?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
+                channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PosMenuDto"];
+                };
+            };
+        };
+    };
+    MenuStatsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuStatsDto"];
+                };
+            };
+        };
+    };
+    SubMenusController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SubMenuDto"][];
+                };
+            };
+        };
+    };
+    SubMenusController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveSubMenuDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SubMenuDto"];
+                };
+            };
+        };
+    };
+    SubMenusController_reorder: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReorderSubMenusDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    SubMenusController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    SubMenusController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateSubMenuDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SubMenuDto"];
+                };
+            };
+        };
+    };
+    MenuSetsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuSetDto"][];
+                };
+            };
+        };
+    };
+    MenuSetsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveMenuSetDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuSetDto"];
+                };
+            };
+        };
+    };
+    MenuSetsController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    MenuSetsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMenuSetDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MenuSetDto"];
+                };
+            };
+        };
+    };
+    StockStatsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockStatsDto"];
+                };
+            };
+        };
+    };
+    InventorySetupController_units: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnitDto"][];
+                };
+            };
+        };
+    };
+    InventorySetupController_createUnit: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveUnitDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnitDto"];
+                };
+            };
+        };
+    };
+    InventorySetupController_updateUnit: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateUnitDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnitDto"];
+                };
+            };
+        };
+    };
+    InventorySetupController_categories: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockCategoryDto"][];
+                };
+            };
+        };
+    };
+    InventorySetupController_createCategory: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveCategoryDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockCategoryDto"];
+                };
+            };
+        };
+    };
+    InventorySetupController_updateCategory: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveCategoryDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockCategoryDto"];
+                };
+            };
+        };
+    };
+    InventorySetupController_stores: {
+        parameters: {
+            query?: {
+                /** @description Every branch, for picking where a transfer goes */
+                allBranches?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StoreDto"][];
+                };
+            };
+        };
+    };
+    InventorySetupController_createStore: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateStoreDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StoreDto"];
+                };
+            };
+        };
+    };
+    InventorySetupController_updateStore: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateStoreDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StoreDto"];
+                };
+            };
+        };
+    };
+    StockController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                categoryId?: string;
+                /** @description Only items below their reorder level */
+                lowStock?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockItemPageDto"];
+                };
+            };
+        };
+    };
+    StockController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateStockItemDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockItemDto"];
+                };
+            };
+        };
+    };
+    StockController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockItemDto"];
+                };
+            };
+        };
+    };
+    StockController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    StockController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateStockItemDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockItemDto"];
+                };
+            };
+        };
+    };
+    StockController_listRecipes: {
+        parameters: {
+            query?: {
+                menuItemId?: string;
+                preparedItemId?: string;
+                /** @description Recipes of the add-ons in this group */
+                addonGroupId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RecipeDto"][];
+                };
+            };
+        };
+    };
+    StockController_saveRecipe: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveRecipeDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RecipeDto"];
+                };
+            };
+        };
+    };
+    StockController_removeRecipe: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    StockController_moves: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                stockItemId?: string;
+                storeId?: string;
+                type?: "OPENING" | "SALE" | "SALE_REVERSAL" | "PURCHASE" | "PURCHASE_RETURN" | "TRANSFER_OUT" | "TRANSFER_IN" | "WASTE" | "COUNT_ADJUSTMENT" | "PRODUCTION_IN" | "PRODUCTION_OUT";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StockMovePageDto"];
+                };
+            };
+        };
+    };
+    StockController_waste: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RecordWasteDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    StockController_produce: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ProduceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProductionResultDto"];
+                };
+            };
+        };
+    };
+    ReorderController_suggest: {
+        parameters: {
+            query?: {
+                /** @description Days the new stock should last */
+                days?: number;
+                /** @description Busier than usual by this percent, for a festival or booking */
+                extraPercent?: number;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReorderSuggestionDto"][];
+                };
+            };
+        };
+    };
+    ExpiryController_list: {
+        parameters: {
+            query?: {
+                /** @description Batches good for no more than this many days */
+                days?: number;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExpiringBatchDto"][];
+                };
+            };
+        };
+    };
+    AreasController_floor: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Areas with their tables and live status */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AreaDto"][];
+                };
+            };
+        };
+    };
+    AreasController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateAreaDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AreaSummaryDto"];
+                };
+            };
+        };
+    };
+    AreasController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    AreasController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateAreaDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["AreaSummaryDto"];
+                };
+            };
+        };
+    };
+    TablesController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateTableDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TableDto"];
+                };
+            };
+        };
+    };
+    TablesController_layout: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["FloorLayoutDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TablesController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    TablesController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateTableDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TableDto"];
+                };
+            };
+        };
+    };
+    TablesController_status: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["TableStatusDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TableDto"];
+                };
+            };
+        };
+    };
+    TablesController_rotateQr: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TableDto"];
+                };
+            };
+        };
+    };
+    PromotionsController_listPromotions: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PromotionDto"][];
+                };
+            };
+        };
+    };
+    PromotionsController_createPromotion: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreatePromotionDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PromotionDto"];
+                };
+            };
+        };
+    };
+    PromotionsController_updatePromotion: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdatePromotionDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PromotionDto"];
+                };
+            };
+        };
+    };
+    PromotionsController_listCoupons: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CouponDto"][];
+                };
+            };
+        };
+    };
+    PromotionsController_createCoupon: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateCouponDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CouponDto"];
+                };
+            };
+        };
+    };
+    PromotionsController_updateCoupon: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateCouponDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CouponDto"];
+                };
+            };
+        };
+    };
+    PromotionsController_listVouchers: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                code?: string;
+                customerId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["VoucherPageDto"];
+                };
+            };
+        };
+    };
+    PromotionsController_sellVoucher: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SellVoucherDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["VoucherDto"];
+                };
+            };
+        };
+    };
+    PromotionsController_updateVoucher: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateVoucherDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["VoucherDto"];
+                };
+            };
+        };
+    };
+    DepositsController_held: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Deposits a guest can still spend on a bill */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HeldDepositDto"][];
+                };
+            };
+        };
+    };
+    DepositsController_take: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DepositMoneyDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReservationDto"];
+                };
+            };
+        };
+    };
+    DepositsController_giveBack: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DepositMoneyDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReservationDto"];
+                };
+            };
+        };
+    };
+    DepositsController_keep: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["KeepDepositDto"];
+            };
+        };
+        responses: {
+            /** @description What is left becomes income of the business */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReservationDto"];
+                };
+            };
+        };
+    };
+    ReservationsController_list: {
+        parameters: {
+            query?: {
+                /** @description Kathmandu date; default today */
+                date?: string;
+                status?: "BOOKED" | "CONFIRMED" | "SEATED" | "COMPLETED" | "CANCELLED" | "NO_SHOW";
+                /** @description Every booking still holding a deposit, whatever its day */
+                hasDeposit?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReservationDto"][];
+                };
+            };
+        };
+    };
+    ReservationsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateReservationDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReservationDto"];
+                };
+            };
+        };
+    };
+    ReservationsController_requests: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Online bookings nobody has answered yet */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReservationDto"][];
+                };
+            };
+        };
+    };
+    ReservationsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateReservationDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReservationDto"];
+                };
+            };
+        };
+    };
+    ReservationsController_status: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ReservationStatusDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReservationDto"];
+                };
+            };
+        };
+    };
+    LoyaltyController_program: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProgramDto"];
+                };
+            };
+        };
+    };
+    LoyaltyController_saveProgram: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveProgramDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ProgramDto"];
+                };
+            };
+        };
+    };
+    LoyaltyController_tiers: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TierDto"][];
+                };
+            };
+        };
+    };
+    LoyaltyController_createTier: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateTierDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TierDto"];
+                };
+            };
+        };
+    };
+    LoyaltyController_removeTier: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LoyaltyController_updateTier: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateTierDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TierDto"];
+                };
+            };
+        };
+    };
+    LoyaltyController_customer: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerLoyaltyDto"];
+                };
+            };
+        };
+    };
+    LoyaltyController_adjust: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AdjustPointsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CustomerLoyaltyDto"];
+                };
+            };
+        };
+    };
+    RoomChargesController_guests: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["RoomGuestDto"][];
+                };
+            };
+        };
+    };
+    OnlineSettingsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OnlineSettingsDto"];
+                };
+            };
+        };
+    };
+    OnlineSettingsController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveOnlineSettingsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OnlineSettingsDto"];
+                };
+            };
+        };
+    };
+    OnlineSettingsController_status: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OnlineStatusDto"];
+                };
+            };
+        };
+    };
+    OnlineSettingsController_pause: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PauseOnlineOrdersDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OnlineStatusDto"];
+                };
+            };
+        };
+    };
+    ShopController_shop: {
+        parameters: {
+            query?: {
+                /** @description Prices can differ between the two */
+                type?: "TAKEAWAY" | "DELIVERY";
+            };
+            header?: never;
+            path: {
+                slug: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ShopDto"];
+                };
+            };
+        };
+    };
+    ShopController_order: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                slug: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlaceOnlineOrderDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FollowLinkDto"];
+                };
+            };
+        };
+    };
+    ShopController_book: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                slug: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlaceBookingDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FollowLinkDto"];
+                };
+            };
+        };
+    };
+    ShopController_followOrder: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OnlineOrderDto"];
+                };
+            };
+        };
+    };
+    ShopController_cancelOrder: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OnlineOrderDto"];
+                };
+            };
+        };
+    };
+    ShopController_followBooking: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OnlineBookingDto"];
+                };
+            };
+        };
+    };
+    ShopController_cancelBooking: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OnlineBookingDto"];
+                };
+            };
+        };
+    };
+    BillsController_preview: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["BillPreviewDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BillPreviewResultDto"];
+                };
+            };
+        };
+    };
+    BillsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                businessDate?: string;
+                /** @description First day */
+                from?: string;
+                /** @description Last day */
+                to?: string;
+                status?: "ISSUED" | "CANCELLED";
+                paymentStatus?: "UNPAID" | "PARTIAL" | "PAID";
+                orderId?: string;
+                customerId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BillPageDto"];
+                };
+            };
+        };
+    };
+    BillsController_issue: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["IssueBillDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BillDto"];
+                };
+            };
+        };
+    };
+    BillsController_stats: {
+        parameters: {
+            query?: {
+                from?: string;
+                to?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BillStatsDto"];
+                };
+            };
+        };
+    };
+    BillsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BillDto"];
+                };
+            };
+        };
+    };
+    BillsController_credits: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CreditNoteDto"][];
+                };
+            };
+        };
+    };
+    BillsController_credit: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreditNoteInputDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CreditNoteDto"];
+                };
+            };
+        };
+    };
+    PrintController_printBill: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description The printable invoice; also queued for the bill printer */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PrintedTicketDto"];
+                };
+            };
+        };
+    };
+    PrintController_printCreditNote: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description The printable credit note; also queued for the bill printer */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PrintedTicketDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_listPlans: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipPlanDto"][];
+                };
+            };
+        };
+    };
+    MembershipsController_createPlan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateMembershipPlanDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipPlanDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_updatePlan: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdateMembershipPlanDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipPlanDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description ENDING: active, and over within 14 days */
+                state?: "ACTIVE" | "ENDING" | "ENDED";
+                customerId?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipPageDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_summary: {
+        parameters: {
+            query?: {
+                /** @description Business date, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                format?: "json" | "csv";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipSummaryDto"];
+                };
+            };
+        };
+    };
+    MembershipsController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CancelMembershipDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MembershipDto"];
+                };
+            };
+        };
+    };
+    GuestController_view: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestTableDto"];
+                };
+            };
+        };
+    };
+    GuestController_status: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestStatusDto"];
+                };
+            };
+        };
+    };
+    GuestController_place: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PlaceGuestOrderDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestStatusDto"];
+                };
+            };
+        };
+    };
+    GuestController_call: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["GuestCallDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestStatusDto"];
+                };
+            };
+        };
+    };
+    GuestController_rate: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                token: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["GiveFeedbackDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GuestStatusDto"];
+                };
+            };
+        };
+    };
+    OrderApprovalController_accept: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Opened and sent to the kitchen */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    OrderApprovalController_reject: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["RejectOrderDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["OrderDto"];
+                };
+            };
+        };
+    };
+    TableCallsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Open calls, oldest first */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TableCallDto"][];
+                };
+            };
+        };
+    };
+    TableCallsController_done: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    KitchenController_list: {
+        parameters: {
+            query?: {
+                stationId?: string;
+                /** @description DONE lists the current business day, latest first */
+                status?: "OPEN" | "DONE" | "CANCELLED";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["KotDto"][];
+                };
+            };
+        };
+    };
+    KitchenController_bump: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["KotDto"];
+                };
+            };
+        };
+    };
+    KitchenController_recall: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["KotDto"];
+                };
+            };
+        };
+    };
+    KitchenController_lineStatus: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["LineStatusDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["KotDto"];
+                };
+            };
+        };
+    };
+    FireController_send: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["FireDto"];
+            };
+        };
+        responses: {
+            /** @description New tickets; empty if nothing was waiting */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["KotDto"][];
+                };
+            };
+        };
+    };
+    FireController_reprint: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["KotDto"];
+                };
+            };
+        };
+    };
+    FeedbackController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                /** @description Business date of the visit, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+                rating?: number;
+                /** @description Only low ratings nobody followed up on yet */
+                open?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FeedbackPageDto"];
+                };
+            };
+        };
+    };
+    FeedbackController_summary: {
+        parameters: {
+            query?: {
+                /** @description Business date of the visit, default today */
+                from?: string;
+                /** @description Inclusive, default from */
+                to?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FeedbackSummaryDto"];
+                };
+            };
+        };
+    };
+    FeedbackController_resolve: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ResolveFeedbackDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FeedbackDto"];
+                };
+            };
+        };
+    };
+    PaymentMethodsController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PaymentMethodDto"][];
+                };
+            };
+        };
+    };
+    PaymentMethodsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreatePaymentMethodDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PaymentMethodDto"];
+                };
+            };
+        };
+    };
+    PaymentMethodsController_update: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["UpdatePaymentMethodDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PaymentMethodDto"];
+                };
+            };
+        };
+    };
+    PaymentMethodsController_toggle: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["BranchToggleDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PaymentMethodDto"];
+                };
+            };
+        };
+    };
+    QrSettingsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrSettingsDto"];
+                };
+            };
+        };
+    };
+    QrSettingsController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveQrSettingsDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrSettingsDto"];
+                };
+            };
+        };
+    };
+    QrSettingsController_check: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrConnectionDto"];
+                };
+            };
+        };
+    };
+    QrPaymentsController_methods: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrMethodDto"][];
+                };
+            };
+        };
+    };
+    QrPaymentsController_list: {
+        parameters: {
+            query?: {
+                page?: number;
+                limit?: number;
+                search?: string;
+                from?: string;
+                to?: string;
+                /** @description Only the running business day */
+                today?: boolean;
+                /** @description NEEDS_REVIEW lists only what nobody has dealt with yet */
+                status?: "INITIATED" | "SUCCESS" | "FAILED" | "EXPIRED" | "CANCELLED" | "NEEDS_REVIEW";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrPaymentPageDto"];
+                };
+            };
+        };
+    };
+    QrPaymentsController_start: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["StartQrPaymentDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrPaymentDto"];
+                };
+            };
+        };
+    };
+    QrPaymentsController_stats: {
+        parameters: {
+            query?: {
+                /** @description First day */
+                from?: string;
+                /** @description Last day */
+                to?: string;
+                /** @description Only the running business day */
+                today?: boolean;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrPaymentStatsDto"];
+                };
+            };
+        };
+    };
+    QrPaymentsController_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrPaymentDto"];
+                };
+            };
+        };
+    };
+    QrPaymentsController_check: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrPaymentDto"];
+                };
+            };
+        };
+    };
+    QrPaymentsController_cancel: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description SUCCESS if the guest had already paid */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrPaymentDto"];
+                };
+            };
+        };
+    };
+    QrPaymentsController_resolve: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ResolveQrPaymentDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["QrPaymentDto"];
                 };
             };
         };
@@ -24997,48 +31312,6 @@ export interface operations {
             };
         };
     };
-    BusinessController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BusinessDto"];
-                };
-            };
-        };
-    };
-    BusinessController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateBusinessDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BusinessDto"];
-                };
-            };
-        };
-    };
     PlatformController_get: {
         parameters: {
             query?: never;
@@ -25173,205 +31446,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["SignedOutDto"];
-                };
-            };
-        };
-    };
-    BranchesController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BranchDto"][];
-                };
-            };
-        };
-    };
-    BranchesController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateBranchDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BranchDto"];
-                };
-            };
-        };
-    };
-    BranchesController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BranchDto"];
-                };
-            };
-        };
-    };
-    BranchesController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    BranchesController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateBranchDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BranchDto"];
-                };
-            };
-        };
-    };
-    PaymentMethodsController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PaymentMethodDto"][];
-                };
-            };
-        };
-    };
-    PaymentMethodsController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreatePaymentMethodDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PaymentMethodDto"];
-                };
-            };
-        };
-    };
-    PaymentMethodsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdatePaymentMethodDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PaymentMethodDto"];
-                };
-            };
-        };
-    };
-    PaymentMethodsController_toggle: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["BranchToggleDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PaymentMethodDto"];
                 };
             };
         };
@@ -25627,2437 +31701,6 @@ export interface operations {
             };
         };
     };
-    CategoriesController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CategoryDto"][];
-                };
-            };
-        };
-    };
-    CategoriesController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateCategoryDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CategoryDto"];
-                };
-            };
-        };
-    };
-    CategoriesController_reorder: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ReorderDto"];
-            };
-        };
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    CategoriesController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    CategoriesController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateCategoryDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CategoryDto"];
-                };
-            };
-        };
-    };
-    ItemsController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                categoryId?: string;
-                isActive?: boolean;
-                isCombo?: boolean;
-                dietType?: "VEG" | "NON_VEG" | "EGG" | "VEGAN";
-                stationId?: string;
-                subMenuId?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ItemPageDto"];
-                };
-            };
-        };
-    };
-    ItemsController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveItemDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ItemDto"];
-                };
-            };
-        };
-    };
-    ItemsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ItemDto"];
-                };
-            };
-        };
-    };
-    ItemsController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    ItemsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateItemDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ItemDto"];
-                };
-            };
-        };
-    };
-    AddonGroupsController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["AddonGroupDto"][];
-                };
-            };
-        };
-    };
-    AddonGroupsController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveAddonGroupDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["AddonGroupDto"];
-                };
-            };
-        };
-    };
-    AddonGroupsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveAddonGroupDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["AddonGroupDto"];
-                };
-            };
-        };
-    };
-    AddonGroupsController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    NotePresetsController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotePresetDto"][];
-                };
-            };
-        };
-    };
-    NotePresetsController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveNotePresetDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotePresetDto"];
-                };
-            };
-        };
-    };
-    NotePresetsController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    NotePresetsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateNotePresetDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotePresetDto"];
-                };
-            };
-        };
-    };
-    BranchItemsController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BranchItemStateDto"][];
-                };
-            };
-        };
-    };
-    BranchItemsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                itemId: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["BranchItemDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BranchItemStateDto"];
-                };
-            };
-        };
-    };
-    BranchItemsController_soldOut: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                itemId: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SoldOutDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BranchItemStateDto"];
-                };
-            };
-        };
-    };
-    BranchItemsController_left: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                itemId: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["PortionsLeftDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BranchItemStateDto"];
-                };
-            };
-        };
-    };
-    PriceListsController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PriceListDto"][];
-                };
-            };
-        };
-    };
-    PriceListsController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreatePriceListDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PriceListDto"];
-                };
-            };
-        };
-    };
-    PriceListsController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    PriceListsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdatePriceListDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PriceListDto"];
-                };
-            };
-        };
-    };
-    PriceListsController_setItems: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["PriceListItemsDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PriceListDto"];
-                };
-            };
-        };
-    };
-    PosMenuController_get: {
-        parameters: {
-            query?: {
-                orderType?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
-                channel?: "POS" | "WAITER_APP" | "QR" | "WEBSITE" | "PARTNER" | "KIOSK";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PosMenuDto"];
-                };
-            };
-        };
-    };
-    MenuStatsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuStatsDto"];
-                };
-            };
-        };
-    };
-    SubMenusController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SubMenuDto"][];
-                };
-            };
-        };
-    };
-    SubMenusController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveSubMenuDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SubMenuDto"];
-                };
-            };
-        };
-    };
-    SubMenusController_reorder: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ReorderSubMenusDto"];
-            };
-        };
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    SubMenusController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    SubMenusController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateSubMenuDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SubMenuDto"];
-                };
-            };
-        };
-    };
-    MenuSetsController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuSetDto"][];
-                };
-            };
-        };
-    };
-    MenuSetsController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveMenuSetDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuSetDto"];
-                };
-            };
-        };
-    };
-    MenuSetsController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    MenuSetsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateMenuSetDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MenuSetDto"];
-                };
-            };
-        };
-    };
-    StockStatsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockStatsDto"];
-                };
-            };
-        };
-    };
-    InventorySetupController_units: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnitDto"][];
-                };
-            };
-        };
-    };
-    InventorySetupController_createUnit: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveUnitDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnitDto"];
-                };
-            };
-        };
-    };
-    InventorySetupController_updateUnit: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateUnitDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnitDto"];
-                };
-            };
-        };
-    };
-    InventorySetupController_categories: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockCategoryDto"][];
-                };
-            };
-        };
-    };
-    InventorySetupController_createCategory: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveCategoryDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockCategoryDto"];
-                };
-            };
-        };
-    };
-    InventorySetupController_updateCategory: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveCategoryDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockCategoryDto"];
-                };
-            };
-        };
-    };
-    InventorySetupController_stores: {
-        parameters: {
-            query?: {
-                /** @description Every branch, for picking where a transfer goes */
-                allBranches?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StoreDto"][];
-                };
-            };
-        };
-    };
-    InventorySetupController_createStore: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateStoreDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StoreDto"];
-                };
-            };
-        };
-    };
-    InventorySetupController_updateStore: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateStoreDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StoreDto"];
-                };
-            };
-        };
-    };
-    StockController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                categoryId?: string;
-                /** @description Only items below their reorder level */
-                lowStock?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockItemPageDto"];
-                };
-            };
-        };
-    };
-    StockController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateStockItemDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockItemDto"];
-                };
-            };
-        };
-    };
-    StockController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockItemDto"];
-                };
-            };
-        };
-    };
-    StockController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    StockController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateStockItemDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockItemDto"];
-                };
-            };
-        };
-    };
-    StockController_listRecipes: {
-        parameters: {
-            query?: {
-                menuItemId?: string;
-                preparedItemId?: string;
-                /** @description Recipes of the add-ons in this group */
-                addonGroupId?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RecipeDto"][];
-                };
-            };
-        };
-    };
-    StockController_saveRecipe: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveRecipeDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RecipeDto"];
-                };
-            };
-        };
-    };
-    StockController_removeRecipe: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    StockController_moves: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                stockItemId?: string;
-                storeId?: string;
-                type?: "OPENING" | "SALE" | "SALE_REVERSAL" | "PURCHASE" | "PURCHASE_RETURN" | "TRANSFER_OUT" | "TRANSFER_IN" | "WASTE" | "COUNT_ADJUSTMENT" | "PRODUCTION_IN" | "PRODUCTION_OUT";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StockMovePageDto"];
-                };
-            };
-        };
-    };
-    StockController_waste: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["RecordWasteDto"];
-            };
-        };
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    StockController_produce: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ProduceDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ProductionResultDto"];
-                };
-            };
-        };
-    };
-    ReorderController_suggest: {
-        parameters: {
-            query?: {
-                /** @description Days the new stock should last */
-                days?: number;
-                /** @description Busier than usual by this percent, for a festival or booking */
-                extraPercent?: number;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReorderSuggestionDto"][];
-                };
-            };
-        };
-    };
-    ExpiryController_list: {
-        parameters: {
-            query?: {
-                /** @description Batches good for no more than this many days */
-                days?: number;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ExpiringBatchDto"][];
-                };
-            };
-        };
-    };
-    AreasController_floor: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Areas with their tables and live status */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["AreaDto"][];
-                };
-            };
-        };
-    };
-    AreasController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateAreaDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["AreaSummaryDto"];
-                };
-            };
-        };
-    };
-    AreasController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AreasController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateAreaDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["AreaSummaryDto"];
-                };
-            };
-        };
-    };
-    TablesController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateTableDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TableDto"];
-                };
-            };
-        };
-    };
-    TablesController_layout: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["FloorLayoutDto"];
-            };
-        };
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TablesController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    TablesController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateTableDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TableDto"];
-                };
-            };
-        };
-    };
-    TablesController_status: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TableStatusDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TableDto"];
-                };
-            };
-        };
-    };
-    TablesController_rotateQr: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TableDto"];
-                };
-            };
-        };
-    };
-    DepositsController_held: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Deposits a guest can still spend on a bill */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["HeldDepositDto"][];
-                };
-            };
-        };
-    };
-    DepositsController_take: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["DepositMoneyDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReservationDto"];
-                };
-            };
-        };
-    };
-    DepositsController_giveBack: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["DepositMoneyDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReservationDto"];
-                };
-            };
-        };
-    };
-    DepositsController_keep: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["KeepDepositDto"];
-            };
-        };
-        responses: {
-            /** @description What is left becomes income of the business */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReservationDto"];
-                };
-            };
-        };
-    };
-    ReservationsController_list: {
-        parameters: {
-            query?: {
-                /** @description Kathmandu date; default today */
-                date?: string;
-                status?: "BOOKED" | "CONFIRMED" | "SEATED" | "COMPLETED" | "CANCELLED" | "NO_SHOW";
-                /** @description Every booking still holding a deposit, whatever its day */
-                hasDeposit?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReservationDto"][];
-                };
-            };
-        };
-    };
-    ReservationsController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateReservationDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReservationDto"];
-                };
-            };
-        };
-    };
-    ReservationsController_requests: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Online bookings nobody has answered yet */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReservationDto"][];
-                };
-            };
-        };
-    };
-    ReservationsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateReservationDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReservationDto"];
-                };
-            };
-        };
-    };
-    ReservationsController_status: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ReservationStatusDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ReservationDto"];
-                };
-            };
-        };
-    };
-    ExpenseStatsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ExpenseStatsDto"];
-                };
-            };
-        };
-    };
-    RepeatingExpensesController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RepeatingExpenseDto"][];
-                };
-            };
-        };
-    };
-    RepeatingExpensesController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveRepeatingExpenseDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RepeatingExpenseDto"];
-                };
-            };
-        };
-    };
-    RepeatingExpensesController_skip: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["RepeatingDueDto"];
-            };
-        };
-        responses: {
-            /** @description Moves one on to its next date without an expense */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RepeatingExpenseDto"][];
-                };
-            };
-        };
-    };
-    RepeatingExpensesController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveRepeatingExpenseDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RepeatingExpenseDto"];
-                };
-            };
-        };
-    };
-    RepeatingExpensesController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    CashController_current: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CashSessionDto"];
-                };
-            };
-        };
-    };
-    CashController_sessionList: {
-        parameters: {
-            query?: {
-                date?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CashSessionDto"][];
-                };
-            };
-        };
-    };
-    CashController_open: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["OpenSessionDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CashSessionDto"];
-                };
-            };
-        };
-    };
-    CashController_session: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CashSessionDto"];
-                };
-            };
-        };
-    };
-    CashController_move: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CashMovementDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CashSessionDto"];
-                };
-            };
-        };
-    };
-    CashController_close: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CloseSessionDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CashSessionDto"];
-                };
-            };
-        };
-    };
-    CashController_categories: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ExpenseCategoryDto"][];
-                };
-            };
-        };
-    };
-    CashController_createCategory: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveExpenseCategoryDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ExpenseCategoryDto"];
-                };
-            };
-        };
-    };
-    CashController_renameCategory: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveExpenseCategoryDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ExpenseCategoryDto"];
-                };
-            };
-        };
-    };
-    CashController_expenseList: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                from?: string;
-                to?: string;
-                categoryId?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ExpensePageDto"];
-                };
-            };
-        };
-    };
-    CashController_createExpense: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateExpenseDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ExpenseDto"];
-                };
-            };
-        };
-    };
-    CashController_removeExpense: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    CashController_updateExpense: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateExpenseDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ExpenseDto"];
-                };
-            };
-        };
-    };
-    CashController_preview: {
-        parameters: {
-            query?: {
-                /** @description Defaults to the current business day */
-                businessDate?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DayReportDto"];
-                };
-            };
-        };
-    };
-    CashController_history: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DayCloseDto"][];
-                };
-            };
-        };
-    };
-    CashController_closeDay: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["DayQueryDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DayCloseDto"];
-                };
-            };
-        };
-    };
-    TdsRatesController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TdsRateDto"][];
-                };
-            };
-        };
-    };
-    TdsRatesController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveTdsRateDto"];
-            };
-        };
-        responses: {
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TdsRateDto"];
-                };
-            };
-        };
-    };
-    TdsRatesController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveTdsRateDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TdsRateDto"];
-                };
-            };
-        };
-    };
-    ApprovalsController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                /** @description The approved ones instead */
-                approved?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ApprovalPageDto"];
-                };
-            };
-        };
-    };
-    ApprovalsController_limits: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ApprovalLimitsViewDto"];
-                };
-            };
-        };
-    };
-    ApprovalsController_saveLimits: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ApprovalLimitsDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ApprovalLimitsViewDto"];
-                };
-            };
-        };
-    };
-    ApprovalsController_approve: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ApproveDto"];
-            };
-        };
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     WaitingListController_list: {
         parameters: {
             query?: never;
@@ -28142,414 +31785,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["WaitingViewDto"];
-                };
-            };
-        };
-    };
-    PickupController_waiting: {
-        parameters: {
-            query?: {
-                type?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Today's orders, paid or not, with food still to hand over */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"][];
-                };
-            };
-        };
-    };
-    PickupController_handOver: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    DeliveryController_board: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Unsettled deliveries, and paid ones still on the way */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"][];
-                };
-            };
-        };
-    };
-    DeliveryController_riders: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Staff who can deliver */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RiderDto"][];
-                };
-            };
-        };
-    };
-    DeliveryController_step: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["DeliveryStepDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrdersController_list: {
-        parameters: {
-            query?: {
-                /** @description Default: open orders */
-                status?: "PENDING_APPROVAL" | "OPEN" | "BILLED" | "CLOSED" | "CANCELLED";
-                tableId?: string;
-                type?: "DINE_IN" | "TAKEAWAY" | "DELIVERY";
-                /** @description Only the current business day */
-                today?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"][];
-                };
-            };
-        };
-    };
-    OrdersController_open: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["OpenOrderDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrdersController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrdersController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateOrderDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrdersController_tables: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TablesDto"];
-            };
-        };
-        responses: {
-            /** @description Move or merge tables */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrdersController_move: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["MoveLinesDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrdersController_cancel: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CancelOrderDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrdersController_merge: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["MergeOrderDto"];
-            };
-        };
-        responses: {
-            /** @description The order it was merged into */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrderItemsController_add: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                orderId: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["AddLinesDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrderItemsController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                orderId: string;
-                itemId: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateLineDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrderItemsController_cancel: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                orderId: string;
-                itemId: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CancelLineDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrderItemsController_complimentary: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                orderId: string;
-                itemId: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ComplimentaryDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
                 };
             };
         };
@@ -29151,149 +32386,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    MembershipsController_listPlans: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MembershipPlanDto"][];
-                };
-            };
-        };
-    };
-    MembershipsController_createPlan: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateMembershipPlanDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MembershipPlanDto"];
-                };
-            };
-        };
-    };
-    MembershipsController_updatePlan: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateMembershipPlanDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MembershipPlanDto"];
-                };
-            };
-        };
-    };
-    MembershipsController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                /** @description ENDING: active, and over within 14 days */
-                state?: "ACTIVE" | "ENDING" | "ENDED";
-                customerId?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MembershipPageDto"];
-                };
-            };
-        };
-    };
-    MembershipsController_summary: {
-        parameters: {
-            query?: {
-                /** @description Business date, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                format?: "json" | "csv";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MembershipSummaryDto"];
-                };
-            };
-        };
-    };
-    MembershipsController_cancel: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CancelMembershipDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MembershipDto"];
                 };
             };
         };
@@ -30448,478 +33540,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["ChequeDto"];
-                };
-            };
-        };
-    };
-    PaymentsController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PaymentDto"][];
-                };
-            };
-        };
-    };
-    PaymentsController_take: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["TakePaymentDto"];
-            };
-        };
-        responses: {
-            /** @description All payments on the bill */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PaymentDto"][];
-                };
-            };
-        };
-    };
-    PaymentsController_refund: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["RefundDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RefundResultDto"];
-                };
-            };
-        };
-    };
-    PromotionsController_listPromotions: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PromotionDto"][];
-                };
-            };
-        };
-    };
-    PromotionsController_createPromotion: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreatePromotionDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PromotionDto"];
-                };
-            };
-        };
-    };
-    PromotionsController_updatePromotion: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdatePromotionDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PromotionDto"];
-                };
-            };
-        };
-    };
-    PromotionsController_listCoupons: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CouponDto"][];
-                };
-            };
-        };
-    };
-    PromotionsController_createCoupon: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateCouponDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CouponDto"];
-                };
-            };
-        };
-    };
-    PromotionsController_updateCoupon: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateCouponDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CouponDto"];
-                };
-            };
-        };
-    };
-    PromotionsController_listVouchers: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                code?: string;
-                customerId?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["VoucherPageDto"];
-                };
-            };
-        };
-    };
-    PromotionsController_sellVoucher: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SellVoucherDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["VoucherDto"];
-                };
-            };
-        };
-    };
-    PromotionsController_updateVoucher: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateVoucherDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["VoucherDto"];
-                };
-            };
-        };
-    };
-    LoyaltyController_program: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ProgramDto"];
-                };
-            };
-        };
-    };
-    LoyaltyController_saveProgram: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveProgramDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ProgramDto"];
-                };
-            };
-        };
-    };
-    LoyaltyController_tiers: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TierDto"][];
-                };
-            };
-        };
-    };
-    LoyaltyController_createTier: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateTierDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TierDto"];
-                };
-            };
-        };
-    };
-    LoyaltyController_removeTier: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    LoyaltyController_updateTier: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateTierDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TierDto"];
-                };
-            };
-        };
-    };
-    LoyaltyController_customer: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerLoyaltyDto"];
-                };
-            };
-        };
-    };
-    LoyaltyController_adjust: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["AdjustPointsDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerLoyaltyDto"];
-                };
-            };
-        };
-    };
-    RoomChargesController_guests: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RoomGuestDto"][];
                 };
             };
         };
@@ -32375,222 +34995,6 @@ export interface operations {
             };
         };
     };
-    KitchenController_list: {
-        parameters: {
-            query?: {
-                stationId?: string;
-                /** @description DONE lists the current business day, latest first */
-                status?: "OPEN" | "DONE" | "CANCELLED";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["KotDto"][];
-                };
-            };
-        };
-    };
-    KitchenController_bump: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["KotDto"];
-                };
-            };
-        };
-    };
-    KitchenController_recall: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["KotDto"];
-                };
-            };
-        };
-    };
-    KitchenController_lineStatus: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["LineStatusDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["KotDto"];
-                };
-            };
-        };
-    };
-    FireController_send: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["FireDto"];
-            };
-        };
-        responses: {
-            /** @description New tickets; empty if nothing was waiting */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["KotDto"][];
-                };
-            };
-        };
-    };
-    FireController_reprint: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["KotDto"];
-                };
-            };
-        };
-    };
-    FeedbackController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                /** @description Business date of the visit, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-                rating?: number;
-                /** @description Only low ratings nobody followed up on yet */
-                open?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["FeedbackPageDto"];
-                };
-            };
-        };
-    };
-    FeedbackController_summary: {
-        parameters: {
-            query?: {
-                /** @description Business date of the visit, default today */
-                from?: string;
-                /** @description Inclusive, default from */
-                to?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["FeedbackSummaryDto"];
-                };
-            };
-        };
-    };
-    FeedbackController_resolve: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ResolveFeedbackDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["FeedbackDto"];
-                };
-            };
-        };
-    };
     AttendanceController_sheet: {
         parameters: {
             query?: {
@@ -33845,209 +36249,6 @@ export interface operations {
             };
         };
     };
-    GuestController_view: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                token: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GuestTableDto"];
-                };
-            };
-        };
-    };
-    GuestController_status: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                token: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GuestStatusDto"];
-                };
-            };
-        };
-    };
-    GuestController_place: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                token: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["PlaceGuestOrderDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GuestStatusDto"];
-                };
-            };
-        };
-    };
-    GuestController_call: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                token: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["GuestCallDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GuestStatusDto"];
-                };
-            };
-        };
-    };
-    GuestController_rate: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                token: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["GiveFeedbackDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GuestStatusDto"];
-                };
-            };
-        };
-    };
-    OrderApprovalController_accept: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Opened and sent to the kitchen */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    OrderApprovalController_reject: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["RejectOrderDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OrderDto"];
-                };
-            };
-        };
-    };
-    TableCallsController_list: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Open calls, oldest first */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TableCallDto"][];
-                };
-            };
-        };
-    };
-    TableCallsController_done: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     KioskController_pair: {
         parameters: {
             query?: never;
@@ -34113,586 +36314,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["KioskOrderDto"];
-                };
-            };
-        };
-    };
-    OnlineSettingsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OnlineSettingsDto"];
-                };
-            };
-        };
-    };
-    OnlineSettingsController_save: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveOnlineSettingsDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OnlineSettingsDto"];
-                };
-            };
-        };
-    };
-    OnlineSettingsController_status: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OnlineStatusDto"];
-                };
-            };
-        };
-    };
-    OnlineSettingsController_pause: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["PauseOnlineOrdersDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OnlineStatusDto"];
-                };
-            };
-        };
-    };
-    ShopController_shop: {
-        parameters: {
-            query?: {
-                /** @description Prices can differ between the two */
-                type?: "TAKEAWAY" | "DELIVERY";
-            };
-            header?: never;
-            path: {
-                slug: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ShopDto"];
-                };
-            };
-        };
-    };
-    ShopController_order: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                slug: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["PlaceOnlineOrderDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["FollowLinkDto"];
-                };
-            };
-        };
-    };
-    ShopController_book: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                slug: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["PlaceBookingDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["FollowLinkDto"];
-                };
-            };
-        };
-    };
-    ShopController_followOrder: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                token: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OnlineOrderDto"];
-                };
-            };
-        };
-    };
-    ShopController_cancelOrder: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                token: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OnlineOrderDto"];
-                };
-            };
-        };
-    };
-    ShopController_followBooking: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                token: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OnlineBookingDto"];
-                };
-            };
-        };
-    };
-    ShopController_cancelBooking: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                token: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["OnlineBookingDto"];
-                };
-            };
-        };
-    };
-    BillsController_preview: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["BillPreviewDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BillPreviewResultDto"];
-                };
-            };
-        };
-    };
-    BillsController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                businessDate?: string;
-                /** @description First day */
-                from?: string;
-                /** @description Last day */
-                to?: string;
-                status?: "ISSUED" | "CANCELLED";
-                paymentStatus?: "UNPAID" | "PARTIAL" | "PAID";
-                orderId?: string;
-                customerId?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BillPageDto"];
-                };
-            };
-        };
-    };
-    BillsController_issue: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["IssueBillDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BillDto"];
-                };
-            };
-        };
-    };
-    BillsController_stats: {
-        parameters: {
-            query?: {
-                from?: string;
-                to?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BillStatsDto"];
-                };
-            };
-        };
-    };
-    BillsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BillDto"];
-                };
-            };
-        };
-    };
-    BillsController_credits: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CreditNoteDto"][];
-                };
-            };
-        };
-    };
-    BillsController_credit: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreditNoteInputDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CreditNoteDto"];
-                };
-            };
-        };
-    };
-    PrintController_printBill: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description The printable invoice; also queued for the bill printer */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PrintedTicketDto"];
-                };
-            };
-        };
-    };
-    PrintController_printCreditNote: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description The printable credit note; also queued for the bill printer */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PrintedTicketDto"];
-                };
-            };
-        };
-    };
-    NotificationsController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                unread?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotificationPageDto"];
-                };
-            };
-        };
-    };
-    NotificationsController_unread: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnreadCountDto"];
-                };
-            };
-        };
-    };
-    NotificationsController_readAll: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnreadCountDto"];
-                };
-            };
-        };
-    };
-    NotificationsController_registerPhone: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["RegisterPhoneDto"];
-            };
-        };
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    NotificationsController_removePhone: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["PhoneDto"];
-            };
-        };
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    NotificationsController_read: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnreadCountDto"];
                 };
             };
         };
@@ -38196,554 +39817,6 @@ export interface operations {
             };
         };
     };
-    CustomerStatsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerStatsDto"];
-                };
-            };
-        };
-    };
-    CustomerAgingController_get: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                /** @description At the end of this day; today */
-                date?: string;
-                /** @description Only those with a due paid late */
-                overdue?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["AgingDto"];
-                };
-            };
-        };
-    };
-    CustomersController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                /** @description Only customers who owe money */
-                owing?: boolean;
-                /** @description Birthday today or within this many days; 0 is today only */
-                birthdayWithin?: number;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerPageDto"];
-                };
-            };
-        };
-    };
-    CustomersController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateCustomerDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
-                };
-            };
-        };
-    };
-    CustomersController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
-                };
-            };
-        };
-    };
-    CustomersController_remove: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            204: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    CustomersController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateCustomerDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
-                };
-            };
-        };
-    };
-    CustomersController_statement: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["LedgerEntryDto"][];
-                };
-            };
-        };
-    };
-    CustomersController_settle: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SettleCreditDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
-                };
-            };
-        };
-    };
-    CustomersController_adjust: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["AdjustBalanceDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CustomerDto"];
-                };
-            };
-        };
-    };
-    QrSettingsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrSettingsDto"];
-                };
-            };
-        };
-    };
-    QrSettingsController_save: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveQrSettingsDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrSettingsDto"];
-                };
-            };
-        };
-    };
-    QrSettingsController_check: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrConnectionDto"];
-                };
-            };
-        };
-    };
-    QrPaymentsController_methods: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrMethodDto"][];
-                };
-            };
-        };
-    };
-    QrPaymentsController_list: {
-        parameters: {
-            query?: {
-                page?: number;
-                limit?: number;
-                search?: string;
-                from?: string;
-                to?: string;
-                /** @description Only the running business day */
-                today?: boolean;
-                /** @description NEEDS_REVIEW lists only what nobody has dealt with yet */
-                status?: "INITIATED" | "SUCCESS" | "FAILED" | "EXPIRED" | "CANCELLED" | "NEEDS_REVIEW";
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrPaymentPageDto"];
-                };
-            };
-        };
-    };
-    QrPaymentsController_start: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["StartQrPaymentDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrPaymentDto"];
-                };
-            };
-        };
-    };
-    QrPaymentsController_stats: {
-        parameters: {
-            query?: {
-                /** @description First day */
-                from?: string;
-                /** @description Last day */
-                to?: string;
-                /** @description Only the running business day */
-                today?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrPaymentStatsDto"];
-                };
-            };
-        };
-    };
-    QrPaymentsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrPaymentDto"];
-                };
-            };
-        };
-    };
-    QrPaymentsController_check: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrPaymentDto"];
-                };
-            };
-        };
-    };
-    QrPaymentsController_cancel: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description SUCCESS if the guest had already paid */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrPaymentDto"];
-                };
-            };
-        };
-    };
-    QrPaymentsController_resolve: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ResolveQrPaymentDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["QrPaymentDto"];
-                };
-            };
-        };
-    };
-    ImportsController_importMenu: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ImportMenuDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ImportResultDto"];
-                };
-            };
-        };
-    };
-    ImportsController_importStock: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ImportStockDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ImportResultDto"];
-                };
-            };
-        };
-    };
-    ImportsController_importCustomers: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ImportCustomersDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ImportResultDto"];
-                };
-            };
-        };
-    };
     ShelfController_get: {
         parameters: {
             query?: never;
@@ -40379,86 +41452,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["SyncBatchResultDto"];
-                };
-            };
-        };
-    };
-    CbmsController_get: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CbmsSettingsDto"];
-                };
-            };
-        };
-    };
-    CbmsController_save: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SaveCbmsSettingsDto"];
-            };
-        };
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CbmsSettingsDto"];
-                };
-            };
-        };
-    };
-    CbmsController_status: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CbmsStatusDto"];
-                };
-            };
-        };
-    };
-    CbmsController_retry: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CbmsStatusDto"];
                 };
             };
         };
