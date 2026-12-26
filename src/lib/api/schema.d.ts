@@ -580,6 +580,54 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/platform/starter-lists": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["StarterDeskController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/starter-lists/{list}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["StarterDeskController_add"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/starter-lists/{list}/{code}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put: operations["StarterDeskController_save"];
+        post?: never;
+        delete: operations["StarterDeskController_reset"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/accounting/accounts": {
         parameters: {
             query?: never;
@@ -4942,6 +4990,22 @@ export interface paths {
         get: operations["CurrenciesController_list"];
         put?: never;
         post: operations["CurrenciesController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/currencies/choices": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["CurrenciesController_choices"];
+        put?: never;
+        post?: never;
         delete?: never;
         options?: never;
         head?: never;
@@ -10969,6 +11033,11 @@ export interface components {
             package?: components["schemas"]["PlanPackage"];
             /** @example 601234567 */
             panNumber?: string;
+            /**
+             * @description Of messages and the lists it starts with; English if left out
+             * @enum {string}
+             */
+            language?: "en" | "ne";
             /** @example Ram Sharma */
             ownerName: string;
             /** @example owner@example.com */
@@ -11361,6 +11430,77 @@ export interface components {
             salaryTax: components["schemas"]["SalaryTaxNowDto"];
             taxDueDay: number;
             bookYears: number;
+        };
+        /** @enum {string} */
+        StarterList: "PAYMENT_METHODS" | "STATIONS" | "MENU_CATEGORIES" | "UNITS" | "EXPENSE_CATEGORIES" | "DELIVERY_PARTNERS" | "CHART" | "ASSET_GROUPS" | "CURRENCIES" | "HOLIDAYS" | "RECIPES";
+        StarterFieldDto: {
+            key: string;
+            /** @enum {string} */
+            kind: "choice" | "number" | "percent" | "text" | "per" | "flag" | "words" | "ingredients";
+            options?: string[];
+        };
+        StarterItemDto: {
+            nameEn: string;
+            nameNe: string;
+            /** @description What the list says about it, by the fields of the list */
+            details: {
+                [key: string]: unknown;
+            };
+            sortOrder: number;
+            isActive: boolean;
+            code: string;
+            /** @enum {string|null} */
+            package: "RESTAURANT" | "HOTEL" | null;
+            /** @description Only its name and place can change */
+            isNeeded: boolean;
+            /** @description Comes with Aangan */
+            isBuiltIn: boolean;
+            /** @description Differs from how it came */
+            isChanged: boolean;
+        };
+        StarterListDto: {
+            list: components["schemas"]["StarterList"];
+            fields: components["schemas"]["StarterFieldDto"][];
+            /** @description A new one needs a code typed by hand */
+            hasCode: boolean;
+            /**
+             * @description Copied into new businesses, or offered to every one
+             * @enum {string}
+             */
+            reaches: "NEW" | "EVERYONE";
+            items: components["schemas"]["StarterItemDto"][];
+        };
+        AddStarterItemDto: {
+            nameEn: string;
+            nameNe: string;
+            /** @description What the list says about it, by the fields of the list */
+            details: {
+                [key: string]: unknown;
+            };
+            /**
+             * @description Only for businesses that run this side
+             * @enum {string|null}
+             */
+            package?: "RESTAURANT" | "HOTEL" | null;
+            sortOrder: number;
+            isActive: boolean;
+            /** @description Where the code means something: accounts and currencies */
+            code?: string;
+        };
+        SaveStarterItemDto: {
+            nameEn: string;
+            nameNe: string;
+            /** @description What the list says about it, by the fields of the list */
+            details: {
+                [key: string]: unknown;
+            };
+            /**
+             * @description Only for businesses that run this side
+             * @enum {string|null}
+             */
+            package?: "RESTAURANT" | "HOTEL" | null;
+            sortOrder: number;
+            isActive: boolean;
         };
         /** @enum {string} */
         AccountType: "ASSET" | "LIABILITY" | "EQUITY" | "INCOME" | "EXPENSE";
@@ -16000,6 +16140,14 @@ export interface components {
             /** @description The day that rate was set for */
             rateOn: string;
         };
+        CurrencyChoiceDto: {
+            /** @example USD */
+            code: string;
+            name: string;
+            nameNe: string;
+            /** @description How many its rate is quoted for */
+            unit: number;
+        };
         CreateCurrencyDto: {
             /** @example USD */
             code: string;
@@ -16439,14 +16587,14 @@ export interface components {
             date: string;
             /** @example Vijaya Dashami */
             name: string;
-            /** @enum {string} */
-            code: "CONSTITUTION" | "PRITHVI" | "MAGHE_SANKRANTI" | "MARTYRS" | "DEMOCRACY" | "NEW_YEAR" | "REPUBLIC" | "CHRISTMAS" | "LABOUR";
+            code: string;
+            nameNe: string;
         };
         HolidayYearDto: {
             /** @example 2083 */
             year: number;
             holidays: components["schemas"]["HolidayDto"][];
-            /** @description Fixed-date public holidays not in the calendar yet */
+            /** @description Public holidays Aangan knows of that are not in the calendar yet */
             suggestions: components["schemas"]["SuggestedHolidayDto"][];
         };
         HolidayDayDto: {
@@ -21214,6 +21362,11 @@ export interface components {
             package?: components["schemas"]["PlanPackage"];
             /** @example 601234567 */
             panNumber?: string;
+            /**
+             * @description Of messages and the lists it starts with; English if left out
+             * @enum {string}
+             */
+            language?: "en" | "ne";
             /** @example Ram Sharma */
             ownerName: string;
             /** @example owner@example.com */
@@ -22322,7 +22475,7 @@ export interface operations {
                 search?: string;
                 adminId?: string;
                 businessId?: string;
-                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "subscription_offer" | "setting" | "legal_rate" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "subscription_offer" | "setting" | "legal_rate" | "starter_list" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
                 /** @description First day */
                 from?: string;
                 /** @description Last day */
@@ -22578,6 +22731,92 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["LawNowDto"];
                 };
+            };
+        };
+    };
+    StarterDeskController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["StarterListDto"][];
+                };
+            };
+        };
+    };
+    StarterDeskController_add: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                list: components["schemas"]["StarterList"];
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["AddStarterItemDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    StarterDeskController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                list: components["schemas"]["StarterList"];
+                code: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveStarterItemDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    StarterDeskController_reset: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                list: components["schemas"]["StarterList"];
+                code: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };
@@ -31058,6 +31297,25 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["CurrencyDto"];
+                };
+            };
+        };
+    };
+    CurrenciesController_choices: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CurrencyChoiceDto"][];
                 };
             };
         };
