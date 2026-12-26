@@ -516,6 +516,70 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/v1/platform/legal-rates": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["LegalDeskController_list"];
+        put?: never;
+        post: operations["LegalDeskController_save"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/legal-rates/vat/branches": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["LegalDeskController_vatBranches"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/platform/legal-rates/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post?: never;
+        delete: operations["LegalDeskController_remove"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/v1/legal-rates": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get: operations["LawNowController_now"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/v1/accounting/accounts": {
         parameters: {
             query?: never;
@@ -11160,6 +11224,97 @@ export interface components {
             value: number;
         };
         /** @enum {string} */
+        LegalKind: "vat" | "fullInvoice" | "irdSending" | "serviceCharge" | "luxuryFee" | "tds" | "taxDueDay" | "bookYears" | "socialSecurity" | "salaryTax";
+        LegalFieldDto: {
+            key: string;
+            /** @enum {string} */
+            unit: "percentBp" | "money" | "count" | "choice";
+            min: number;
+            max: number;
+        };
+        LegalYearDto: {
+            /** @example 2084/85 */
+            label: string;
+            /** Format: date */
+            startsOn: string;
+        };
+        LegalRateDto: {
+            /** @description None for what is built in */
+            id: string | null;
+            /** Format: date */
+            startsOn: string | null;
+            /** @description Percentages in hundredths, amounts in paisa */
+            value: {
+                [key: string]: unknown;
+            };
+            source: string | null;
+            adminName: string | null;
+            isInForce: boolean;
+            /** @description It has not started yet */
+            canRemove: boolean;
+        };
+        LegalKindDto: {
+            kind: components["schemas"]["LegalKind"];
+            fields: components["schemas"]["LegalFieldDto"][];
+            /**
+             * Format: date
+             * @description A new one can start from here
+             */
+            earliest: string;
+            /** @description It starts with one of these fiscal years; empty for any day */
+            years: components["schemas"]["LegalYearDto"][];
+            /** @description Newest first */
+            rates: components["schemas"]["LegalRateDto"][];
+        };
+        OwnVatBranchDto: {
+            businessId: string;
+            businessName: string;
+            branchName: string;
+            vatRateBp: number;
+        };
+        VatBranchesDto: {
+            /** @description Branches that move with the national rate */
+            following: number;
+            /** @description They stay as they are */
+            own: components["schemas"]["OwnVatBranchDto"][];
+        };
+        SaveLegalRateDto: {
+            kind: components["schemas"]["LegalKind"];
+            /** Format: date */
+            startsOn: string;
+            /** @description Percentages in hundredths, amounts in paisa */
+            value: {
+                [key: string]: unknown;
+            };
+            /** @description The law or notice it comes from */
+            source: string;
+        };
+        VatFromDto: {
+            /** Format: date */
+            startsOn: string | null;
+            bp: number;
+        };
+        TaxStepDto: {
+            /** @description None for the last */
+            upTo: number | null;
+            bp: number;
+        };
+        SalaryTaxNowDto: {
+            bands: components["schemas"]["TaxStepDto"][];
+            womensRebateBp: number;
+        };
+        LawNowDto: {
+            /** @description Oldest first */
+            vat: components["schemas"]["VatFromDto"][];
+            serviceChargeBp: number;
+            luxuryFeeBp: number;
+            ssfEmployeeBp: number;
+            ssfEmployerBp: number;
+            salaryTax: components["schemas"]["SalaryTaxNowDto"];
+            taxDueDay: number;
+            bookYears: number;
+        };
+        /** @enum {string} */
         AccountType: "ASSET" | "LIABILITY" | "EQUITY" | "INCOME" | "EXPENSE";
         /** @enum {string} */
         BalanceNature: "DEBIT" | "CREDIT";
@@ -12006,6 +12161,8 @@ export interface components {
             hasRestaurant?: boolean;
             id: string;
             isActive: boolean;
+            /** @description Its VAT rate changes when the law does */
+            followsNationalVat: boolean;
             /** Format: date-time */
             createdAt: string;
         };
@@ -20546,6 +20703,15 @@ export interface components {
             commissionBp?: number;
             isActive?: boolean;
         };
+        NextOfflineRulesDto: {
+            /**
+             * Format: date-time
+             * @description For bills made from this moment on
+             */
+            from: string;
+            vatBp: number;
+            abbreviatedLimit: number;
+        };
         OfflineRulesDto: {
             /** @description 0 when this branch charges no VAT */
             vatBp: number;
@@ -20556,6 +20722,8 @@ export interface components {
             rounding: "NONE" | "NEAREST_1" | "NEAREST_5" | "NEAREST_10";
             /** @description Above this, in paisa, a full tax invoice */
             abbreviatedLimit: number;
+            /** @description A change of the law that is already known */
+            next: components["schemas"]["NextOfflineRulesDto"] | null;
         };
         OfflineSellerDto: {
             name: string;
@@ -22029,7 +22197,7 @@ export interface operations {
                 search?: string;
                 adminId?: string;
                 businessId?: string;
-                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
+                entity?: "business" | "subscription" | "subscription_invoice" | "account_closure" | "user" | "plan" | "setting" | "legal_rate" | "module" | "role" | "role_template" | "permission_limit" | "support_ticket" | "problem" | "platform_admin" | "platform_role" | "support_visit" | "announcement";
                 /** @description First day */
                 from?: string;
                 /** @description Last day */
@@ -22187,6 +22355,103 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["SettingDto"][];
+                };
+            };
+        };
+    };
+    LegalDeskController_list: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LegalKindDto"][];
+                };
+            };
+        };
+    };
+    LegalDeskController_save: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SaveLegalRateDto"];
+            };
+        };
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LegalDeskController_vatBranches: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["VatBranchesDto"];
+                };
+            };
+        };
+    };
+    LegalDeskController_remove: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            204: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    LawNowController_now: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LawNowDto"];
                 };
             };
         };
